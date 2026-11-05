@@ -18,9 +18,26 @@ tags: [capes]
 	1. ~~Négation de « P ⟹ Q »~~ ✓ Raisonnement juste. À savoir écrire directement : **non(P ⟹ Q) ≡ P et (non Q)** (c'est la négation, pas l'implication elle-même, qui reste P ⟹ Q ≡ (non P) ou Q).
 	2. ~~Vrai ou faux : « pour tout réel x, x² > 4 ⟹ x > 2 »~~ ✓ avec aide (faux, contre-exemple x = −3). Erreurs : négation de « > » écrite « < » au lieu de « ≤ » ; parti sur non P au lieu de chercher P vrai et Q faux.
 	3. Contraposée de « si n² est pair, alors n est pair »
+	4. Rédiger la preuve de « x ∈ ]−∞, −4[ ⟹ x² + 3x − 4 > 0 » (Soit x… Supposons… donc…)
 - [ ] Quiz de fin de section 1 « Logique » (avant la section 2 « Raisonnements »)
 
 ## Séances
+
+### 05/11/2026
+- **Vu** : comment prouver une implication (exemples Exo7 p. 10) ; relecture de la table de vérité à partir de « (non P) ou Q ».
+- **Acquis** :
+	- Prouver P ⟹ Q vraie : « Soit x… Supposons P. … Donc Q. » ; chaque étape justifiée (ex. racine croissante sur [0, +∞[).
+	- Prouver qu'un « pour tout… P ⟹ Q » est faux : un seul contre-exemple avec P vrai et Q faux.
+	- Quand P est vrai, P ⟹ Q a exactement la valeur de Q.
+	- P ⟹ Q vraie et P vrai ⟹ Q vrai ✓ (modus ponens).
+	- P ⟹ Q vraie et Q vrai ⟹ on ne sait rien de P ✓ (ne pas confondre avec la réciproque).
+	- Réciproque de P ⟹ Q = Q ⟹ P ; aucun lien de vérité avec l'implication.
+	- = entre objets, ≡ / ⟺ entre formules logiques (même table), ⟹ / « donc » entre étapes. ⟹ = règle conditionnelle ; « donc » = l'appliquer à un cas où P est vrai.
+	- P ⟹ Q fausse ⟺ P vrai et Q faux (et seulement là).
+	- Première preuve rédigée seul : « x > 2 ⟹ x² > 4 » (bonne structure).
+- **À corriger** :
+	- Formulation « non P sera toujours vrai » → pas de « toujours » ; justifier par la table, pas seulement donner la réponse.
+	- Preuve x > 2 ⟹ x² > 4 : « x² > 4 est bien défini » (n'a pas de sens, x² existe toujours) ; il faut **strictement** croissante pour une inégalité stricte ; vérifier que x **et 2** sont dans [0, +∞[ ; écrire 2² = 4 et une phrase de conclusion.
 
 ### 04/11/2026
 - **Vu** : assertions ; connecteurs non, et, ou (inclusif) ; implication (définition « (non P) ou Q », table de vérité).
