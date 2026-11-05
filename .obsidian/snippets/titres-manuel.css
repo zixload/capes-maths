@@ -1,0 +1,149 @@
+/* Titres façon « manuel de maths » — style B choisi le 05/11/2026
+   #    = titre de la note (bandeau à barre rouge)
+   ##   = grandes parties  I, II, III  (rouge, filet)
+   ###  = sous-parties     I.1, I.2    (italique bleu encre, barre)
+   #### = points           a), b)      (petites capitales)
+   La numérotation n'apparaît qu'en mode lecture ; en édition, mêmes polices et couleurs sans numéros.
+   Ne pas taper « I. » à la main dans les titres. Va avec sepia.css. */
+
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Cormorant+Garamond:ital,wght@0,600;1,600&display=swap");
+
+body {
+  --manuel-titre: "Playfair Display", Georgia, serif;
+  --manuel-sous-titre: "Cormorant Garamond", Georgia, serif;
+}
+
+.theme-light {
+  --manuel-rouge: hsl(6 60% 42%);
+  --manuel-bleu: hsl(212 42% 32%);
+  --manuel-or: hsl(38 65% 34%);
+  --manuel-gris: hsl(30 15% 42%);
+  --manuel-bandeau: hsl(40 40% 84%);
+}
+
+.theme-dark {
+  --manuel-rouge: hsl(8 66% 62%);
+  --manuel-bleu: hsl(212 55% 72%);
+  --manuel-or: hsl(40 58% 63%);
+  --manuel-gris: hsl(34 12% 58%);
+  --manuel-bandeau: hsl(30 18% 15%);
+}
+
+/* ---------- Mode lecture ---------- */
+
+.markdown-rendered h1 {
+  font-family: var(--manuel-titre);
+  font-weight: 900;
+  font-size: 2em;
+  line-height: 1.2;
+  color: var(--text-normal);
+  padding: 0.35em 0.5em;
+  border-left: 6px solid var(--manuel-rouge);
+  background: var(--manuel-bandeau);
+  border-radius: 0 4px 4px 0;
+}
+
+.markdown-rendered h2 {
+  font-family: var(--manuel-titre);
+  font-weight: 700;
+  font-size: 1.55em;
+  color: var(--text-normal);
+  display: flex;
+  align-items: baseline;
+  gap: 0.5em;
+  padding-bottom: 0.15em;
+  border-bottom: 2px solid var(--manuel-rouge);
+  margin-top: 1.6em;
+}
+
+.markdown-rendered h3 {
+  font-family: var(--manuel-sous-titre);
+  font-style: italic;
+  font-weight: 600;
+  font-size: 1.4em;
+  color: var(--manuel-bleu);
+  padding-left: 0.45em;
+  border-left: 3px solid var(--manuel-bleu);
+  margin-top: 1.1em;
+}
+
+.markdown-rendered h4 {
+  font-family: var(--font-interface);
+  font-weight: 600;
+  font-size: 0.9em;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--manuel-gris);
+}
+
+/* Numérotation automatique (mode lecture).
+   Obsidian range chaque titre dans son propre <div> : les remises à zéro
+   se font donc sur ce <div>, pour couvrir les blocs qui suivent. */
+.markdown-preview-section { counter-reset: manuel-h2 manuel-h3 manuel-h4; }
+.markdown-preview-section > div:has(> h2) { counter-reset: manuel-h3 manuel-h4; }
+.markdown-preview-section > div:has(> h3) { counter-reset: manuel-h4; }
+
+.markdown-preview-section h2 { counter-increment: manuel-h2; }
+.markdown-preview-section h3 { counter-increment: manuel-h3; }
+.markdown-preview-section h4 { counter-increment: manuel-h4; }
+
+.markdown-preview-section h2::before {
+  content: counter(manuel-h2, upper-roman);
+  font-family: var(--manuel-titre);
+  font-weight: 900;
+  font-size: 1.3em;
+  color: var(--manuel-rouge);
+  min-width: 1.4em;
+}
+
+.markdown-preview-section h3::before {
+  content: counter(manuel-h2, upper-roman) "." counter(manuel-h3) "\00a0\00a0";
+  font-style: normal;
+  font-size: 0.75em;
+  color: var(--manuel-gris);
+}
+
+.markdown-preview-section h4::before {
+  content: counter(manuel-h4, lower-alpha) ")\00a0";
+  color: var(--manuel-or);
+}
+
+/* ---------- Mode édition (Live Preview et source) : mêmes styles, sans numéros ---------- */
+
+.markdown-source-view .cm-header-1 {
+  font-family: var(--manuel-titre);
+  font-weight: 900;
+  color: var(--text-normal);
+}
+.markdown-source-view .HyperMD-header-1 {
+  border-left: 6px solid var(--manuel-rouge);
+  padding: 0.1em 0 0.15em 0.5em !important;
+}
+
+.markdown-source-view .cm-header-2 {
+  font-family: var(--manuel-titre);
+  font-weight: 700;
+  color: var(--text-normal);
+}
+.markdown-source-view .HyperMD-header-2 {
+  border-bottom: 2px solid var(--manuel-rouge);
+}
+
+.markdown-source-view .cm-header-3 {
+  font-family: var(--manuel-sous-titre);
+  font-style: italic;
+  font-weight: 600;
+  color: var(--manuel-bleu);
+}
+.markdown-source-view .HyperMD-header-3 {
+  border-left: 3px solid var(--manuel-bleu);
+  padding-left: 0.45em !important;
+}
+
+.markdown-source-view .cm-header-4 {
+  font-family: var(--font-interface);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--manuel-gris);
+}

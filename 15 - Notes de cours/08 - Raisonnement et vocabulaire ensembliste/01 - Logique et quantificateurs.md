@@ -1,19 +1,145 @@
 ---
 theme: "[[10 - Thèmes/08 - Raisonnement et vocabulaire ensembliste|Raisonnement et vocabulaire ensembliste]]"
-source:
-statut: À faire
+source: "Exo7 Algèbre, ch. 1 « Logique et raisonnements », § 1.1 (pages PDF 9-10)"
+statut: En cours
 tags: [capes, notes]
 ---
 
-# Logique et quantificateurs
+# I. Logique et quantificateurs
 
 ## Définitions
+
+### Assertion
+
+Une **assertion** est une phrase soit vraie, soit fausse, pas les deux en même temps.
+Exemples : « $2 + 2 = 4$ » (vraie), « $2 \times 3 = 7$ » (fausse), « pour tout $x \in \mathbb{R}$, $x^2 \geq 0$ » (vraie).
+
+À partir de deux assertions $P$ et $Q$, on construit de nouvelles assertions avec les **connecteurs** ci-dessous. Chacun est défini par sa **table de vérité**, qui évite de dépendre du sens flou des mots français « et », « ou ».
+
+### « et »
+
+$P$ et $Q$ est vraie **si $P$ et $Q$ sont vraies toutes les deux**, fausse sinon.
+
+| $P \backslash Q$ | V | F |
+|---|---|---|
+| **V** | V | F |
+| **F** | F | F |
+
+*Exemple : $P$ = « la carte est un as », $Q$ = « la carte est un cœur » : « $P$ et $Q$ » n'est vraie que pour l'as de cœur.*
+
+### « ou » (inclusif)
+
+$P$ ou $Q$ est vraie **si au moins une des deux est vraie**, fausse seulement si les deux sont fausses.
+
+| $P \backslash Q$ | V | F |
+|---|---|---|
+| **V** | V | V |
+| **F** | V | F |
+
+*Même exemple : vraie pour tout as et tout cœur, **y compris** l'as de cœur. Le « ou » mathématique n'est pas le « ou » exclusif de « fromage ou dessert ».*
+
+### « non »
+
+non $P$ est vraie si $P$ est fausse, fausse si $P$ est vraie.
+
+| $P$ | V | F |
+|---|---|---|
+| **non $P$** | F | V |
+
+### Implication $P \Rightarrow Q$
+
+> [!important] Définition
+> L'assertion « $(\text{non } P) \text{ ou } Q$ » est notée $P \Rightarrow Q$. Elle se lit « $P$ implique $Q$ » ou « si $P$, alors $Q$ ».
+
+| $P \backslash Q$ | V | F |
+|---|---|---|
+| **V** | V | **F** |
+| **F** | V | V |
+
+- **Seul cas faux : $P$ vrai et $Q$ faux.** D'où : $\text{non}(P \Rightarrow Q) \iff P \text{ et } (\text{non } Q)$. La négation d'une implication n'est pas une implication.
+- **Lecture de la table avec le « ou »** : si $P$ est faux, non $P$ est vrai, donc « (non $P$) ou $Q$ » est vrai quel que soit $Q$. Si $P$ est vrai, non $P$ est faux, donc l'implication a **exactement la valeur de $Q$**.
+- En français : $P \Rightarrow Q$ vraie signifie « **chaque fois que $P$ est vrai, $Q$ est vrai** » ; le cas « $P$ vrai et $Q$ faux » n'arrive jamais.
+- Si $P$ est faux, $P \Rightarrow Q$ est vraie mais **n'apprend rien sur $Q$** : « $2 + 2 = 5 \Rightarrow \sqrt{2} = 2$ » est vraie, et $\sqrt{2} = 2$ reste faux.
+- $\Rightarrow$ n'est **ni une cause ni un « donc »** : c'est une règle conditionnelle. « $P$, donc $Q$ » dans une preuve, c'est autre chose : on sait que $P$ est vrai **et** que $P \Rightarrow Q$ est vraie, on en conclut $Q$.
+
+**Vocabulaire.**
+- **Réciproque** de $P \Rightarrow Q$ : l'implication $Q \Rightarrow P$ (on inverse les deux assertions). **Aucun lien de vérité** avec l'implication de départ : « $x > 2 \Rightarrow x^2 > 4$ » est vraie, sa réciproque « $x^2 > 4 \Rightarrow x > 2$ » est fausse ($x = -3$).
+- **Contraposée** de $P \Rightarrow Q$ : l'implication $(\text{non } Q) \Rightarrow (\text{non } P)$. Elle a toujours la même valeur que $P \Rightarrow Q$ (Proposition 1, point 8, page suivante du cours).
+
+*Exemples Exo7 :* « $0 \leq x \leq 25 \Rightarrow \sqrt{x} \leq 5$ » vraie (racine croissante) ; « $x \in\, ]-\infty, -4[\ \Rightarrow x^2 + 3x - 4 > 0$ » vraie (étudier le trinôme) ; « $\sin\theta = 0 \Rightarrow \theta = 0$ » fausse ($\theta = 2\pi$).
+
+### Équivalence $P \iff Q$
+
+> [!important] Définition
+> $P \iff Q$ est l'assertion « $(P \Rightarrow Q)$ et $(Q \Rightarrow P)$ ». Elle se lit « $P$ équivaut à $Q$ » ou « $P$ si et seulement si $Q$ ».
+
+| $P \backslash Q$ | V | F |
+|---|---|---|
+| **V** | V | F |
+| **F** | F | V |
+
+- Vraie **quand $P$ et $Q$ ont la même valeur** (vraies toutes les deux, ou fausses toutes les deux).
+- C'est une implication **et** sa réciproque, toutes les deux vraies.
+- Exemples Exo7 : pour $x, x' \in \mathbb{R}$, « $x \cdot x' = 0 \iff (x = 0 \text{ ou } x' = 0)$ » est vraie ; « $P \iff \text{non}(P)$ » est toujours fausse.
+
+> [!warning] Convention d'écriture
+> En dehors de ce chapitre, écrire « $P \Rightarrow Q$ » ou « $P \iff Q$ » sous-entend que l'assertion est **vraie**. Mais rien ne dit que $P$ et $Q$ sont vraies : $P \iff Q$ dit seulement qu'elles sont vraies en même temps ou fausses en même temps.
+
+### Trois signes à ne pas mélanger
+
+| Signe | Entre quoi | Ce qu'il dit | Exemple |
+|---|---|---|---|
+| $=$ | deux objets (nombres, fonctions…) | c'est le même objet | $\sqrt{25} = 5$ |
+| $\iff$ | deux assertions | même valeur de vérité (même table) | $(P \Rightarrow Q) \iff (\text{non } P \text{ ou } Q)$ |
+| $\Rightarrow$ ou « donc » | deux étapes d'un raisonnement | la première entraîne la seconde | $x \leq 25$ donc $\sqrt{x} \leq 5$ |
 
 ## Théorèmes et propriétés
 
 *Signaler les démonstrations à savoir refaire.*
 
 ## Méthodes
+
+### Démontrer ou réfuter une implication
+
+La façon de répondre dépend de la formulation de la question. Il y a trois cas.
+
+| Ce que dit l'énoncé                                                                                                              | Ce que tu sais déjà                 | Ce que tu fais                                                                          |
+| -------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------- | --------------------------------------------------------------------------------------- |
+| « **Montrer que** $P \Rightarrow Q$ »                                                                                            | c'est vrai, l'énoncé te le garantit | modèle A directement, sans tester de valeurs                                            |
+| « $P \Rightarrow Q$ **est-elle vraie ?** », « **Vrai ou faux** », « **la réciproque est-elle vraie ?** », « **déterminer si**… » | rien                                | tester au brouillon (chercher un $x$ avec $P$ vrai et $Q$ faux), puis modèle A **ou** B |
+| « **Montrer que** $P \Rightarrow Q$ **est fausse** »                                                                             | c'est faux                          | modèle B directement : un contre-exemple                                                |
+
+Deux remarques :
+
+- Dans le cas du milieu, répondre « vrai » ou « faux » sans justification ne rapporte rien. Il faut quand même la preuve (A) ou le contre-exemple (B). La seule différence, c'est que tu dois d'abord décider lequel des deux.
+- Au CAPES, la formulation « Montrer que… » est de loin la plus fréquente. Mais la question « la réciproque est-elle vraie ? » tombe très souvent juste après, et c'est le cas du milieu.
+
+Ce qui ne change jamais, c'est l'ossature de la preuve quand c'est vrai (Soit… Supposons… donc… Ainsi…) et celle du contre-exemple quand c'est faux.
+
+**Modèle A — l'implication est vraie**
+
+> Soit $x \in$ [ensemble]. Supposons [P].
+> [Étape], car [justification]…
+> Donc [Q].
+> Ainsi, pour tout $x \in$ [ensemble], [P] $\Rightarrow$ [Q].
+
+**Modèle B — l'implication est fausse**
+
+> L'implication est fausse. Contre-exemple : $x =$ [valeur].
+> On a [P] : [calcul qui montre que P est vrai].
+> Mais [Q] est faux : [calcul qui montre que Q est faux].
+> Donc l'assertion « pour tout $x$, P $\Rightarrow$ Q » est fausse.
+
+**Mon exemple (rédigé seul le 05/11/2026)** — Montrer que, pour tout réel $x$, $x \geq 5 \Rightarrow x^2 \geq 25$.
+
+> Soit $x$ un réel. Supposons que $x \geq 5$.
+> Alors $x \geq 5 > 0$, donc $x$ *et 5* appartiennent bien à $[0\,;+\infty[$.
+> La fonction carré est croissante sur $[0\,;+\infty[$. De $x \geq 5$, on peut en déduire que $x^2 \geq 5^2$, soit $x^2 \geq 25$.
+> *Ainsi, pour tout réel $x$,* $x \geq 5 \Rightarrow x^2 \geq 25$.
+
+![[2026-11-05 - preuve implication x2 25.jpg|400]]
+
+*En italique : les deux ajouts de la correction. La croissance compare deux nombres, les deux doivent être dans l'intervalle ; et c'est le « Soit $x$ un réel » qui donne le droit de conclure « pour tout ».* « Croissante » suffit car l'inégalité est large ; pour une inégalité stricte ($x > 2 \Rightarrow x^2 > 4$), il faut « **strictement** croissante ».
 
 ## Exemples et contre-exemples
 

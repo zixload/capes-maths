@@ -5,7 +5,7 @@ statut: À faire
 tags: [capes, notes]
 ---
 
-# Relations d'ordre et d'équivalence
+# IV. Relations d'ordre et d'équivalence
 
 ## Définitions
 

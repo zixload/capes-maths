@@ -5,7 +5,7 @@ statut: À faire
 tags: [capes, notes]
 ---
 
-# Types de raisonnement
+# II. Types de raisonnement
 
 ## Définitions
 

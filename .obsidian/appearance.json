@@ -1,5 +1,9 @@
 {
-  "theme": "obsidian",
+  "theme": "moonstone",
   "cssTheme": "Ink",
-  "accentColor": "#007bff"
+  "accentColor": "#007bff",
+  "enabledCssSnippets": [
+    "titres-manuel",
+    "sepia"
+  ]
 }

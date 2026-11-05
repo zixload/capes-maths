@@ -8,8 +8,9 @@ tags: [capes]
 
 > [!note] Où reprendre
 > **Fichier** : [[30 - Cours gratuits/01 - Exo7 - Algèbre (cours L1).pdf|01 - Exo7 - Algèbre (cours L1)]]
-> **Position** : chapitre 1 « Logique et raisonnements », section 1.1 « Assertions », page PDF 10
-> **Prochaine notion** : l'équivalence ⟺ (page 10), puis la Proposition 1 (page 11), puis 1.2 Quantificateurs (page 11)
+> **Position** : chapitre 1 « Logique et raisonnements », section 1.1 lue jusqu'à l'équivalence incluse (fin de la page PDF 10)
+> **Prochaine notion** : la Proposition 1 (lois logiques, page 11), puis 1.2 Quantificateurs (page 11)
+> **Exercices en cours** : b) réciproque de « x ≥ 3 ⟹ x² ≥ 9 » ; c) réfuter « sin θ = 0 ⟹ θ = 0 »
 > **Note de chapitre** : [[15 - Notes de cours/08 - Raisonnement et vocabulaire ensembliste/01 - Logique et quantificateurs|Logique et quantificateurs]]
 
 ## En attente de vérification
@@ -19,13 +20,15 @@ tags: [capes]
 	2. ~~Vrai ou faux : « pour tout réel x, x² > 4 ⟹ x > 2 »~~ ✓ avec aide (faux, contre-exemple x = −3). Erreurs : négation de « > » écrite « < » au lieu de « ≤ » ; parti sur non P au lieu de chercher P vrai et Q faux.
 	3. Contraposée de « si n² est pair, alors n est pair »
 	4. Rédiger la preuve de « x ∈ ]−∞, −4[ ⟹ x² + 3x − 4 > 0 » (Soit x… Supposons… donc…)
+	5. b) La réciproque de « x ≥ 3 ⟹ x² ≥ 9 » est-elle vraie ? (cas du milieu, rédaction complète)
+	6. c) Montrer que « pour tout réel θ, sin θ = 0 ⟹ θ = 0 » est fausse (contre-exemple rédigé)
 - [ ] Quiz de fin de section 1 « Logique » (avant la section 2 « Raisonnements »)
 
 ## Temps de révision
 
 | Date | Total | Par matière |
 |---|---|---|
-| 05/11/2026 | 13 min | Algèbre 13 min |
+| 05/11/2026 | 1 h 02 | Algèbre 1 h 02 |
 
 ## Séances
 
@@ -41,6 +44,9 @@ tags: [capes]
 	- = entre objets, ≡ / ⟺ entre formules logiques (même table), ⟹ / « donc » entre étapes. ⟹ = règle conditionnelle ; « donc » = l'appliquer à un cas où P est vrai.
 	- P ⟹ Q fausse ⟺ P vrai et Q faux (et seulement là).
 	- Première preuve rédigée seul : « x > 2 ⟹ x² > 4 » (bonne structure).
+	- Trois cas selon l'énoncé : « Montrer que » → preuve directe ; « vrai ou faux / la réciproque est-elle vraie » → tester puis preuve ou contre-exemple ; « montrer que c'est faux » → contre-exemple.
+	- ✓ **Preuve seul sur papier** : « x ≥ 5 ⟹ x² ≥ 25 » juste (croissante, pas strictement, bien choisi). Reste : dire que 5 aussi est dans [0, +∞[, et conclure par « pour tout réel x ».
+- **Blocage levé** : « tester au minimum » → c'est la croissance qui rend l'idée rigoureuse (de 3 ≤ x on déduit 3² ≤ x² pour tous les x d'un coup).
 - **À corriger** :
 	- Formulation « non P sera toujours vrai » → pas de « toujours » ; justifier par la table, pas seulement donner la réponse.
 	- Preuve x > 2 ⟹ x² > 4 : « x² > 4 est bien défini » (n'a pas de sens, x² existe toujours) ; il faut **strictement** croissante pour une inégalité stricte ; vérifier que x **et 2** sont dans [0, +∞[ ; écrire 2² = 4 et une phrase de conclusion.

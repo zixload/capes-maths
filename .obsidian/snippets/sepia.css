@@ -1,0 +1,91 @@
+/* Palette sépia pour le coffre CAPES — clair (papier ancien) et sombre (sépia nuit).
+   Remplace les gris du thème Ink. Les !important sur l'accent passent devant
+   la couleur d'accent choisie dans Réglages › Apparence. */
+
+/* ---------- Clair : papier ancien ---------- */
+.theme-light {
+  --color-base-00: hsl(42 48% 92%);
+  --color-base-05: hsl(41 42% 88%);
+  --color-base-10: hsl(40 38% 85%);
+  --color-base-15: hsl(39 34% 81%);
+  --color-base-20: hsl(38 30% 77%);
+  --color-base-25: hsl(37 27% 72%);
+  --color-base-30: hsl(36 24% 67%);
+  --color-base-35: hsl(35 21% 62%);
+  --color-base-40: hsl(34 18% 56%);
+  --color-base-45: hsl(33 17% 50%);
+  --color-base-50: hsl(32 17% 45%);
+  --color-base-55: hsl(31 18% 40%);
+  --color-base-60: hsl(30 19% 35%);
+  --color-base-65: hsl(30 20% 31%);
+  --color-base-70: hsl(29 22% 27%);
+  --color-base-75: hsl(28 24% 23%);
+  --color-base-80: hsl(28 26% 19%);
+  --color-base-85: hsl(27 28% 16%);
+  --color-base-90: hsl(27 30% 13%);
+  --color-base-95: hsl(26 32% 10%);
+  --color-base-100: hsl(26 34% 8%);
+
+  --background-primary: hsl(42 48% 92%);
+  --background-primary-alt: hsl(41 42% 88%);
+  --background-secondary: hsl(40 40% 86%);
+  --background-secondary-alt: hsl(39 35% 82%);
+  --background-modifier-border: hsl(37 28% 74%);
+  --background-modifier-hover: hsla(30 30% 30% / 0.08);
+  --background-modifier-form-field: hsl(43 50% 95%);
+
+  --text-normal: hsl(28 30% 17%);
+  --text-muted: hsl(30 20% 36%);
+  --text-faint: hsl(33 16% 52%);
+  --text-selection: hsla(12 60% 45% / 0.18);
+  --text-highlight-bg: hsla(45 90% 55% / 0.35);
+  --caret-color: hsl(12 58% 40%);
+
+  --accent-h: 12 !important;
+  --accent-s: 55% !important;
+  --accent-l: 42% !important;
+}
+
+/* ---------- Sombre : sépia nuit ---------- */
+.theme-dark {
+  --color-base-00: hsl(32 20% 10%);
+  --color-base-05: hsl(32 19% 11%);
+  --color-base-10: hsl(32 18% 13%);
+  --color-base-15: hsl(32 17% 14%);
+  --color-base-20: hsl(32 16% 15%);
+  --color-base-25: hsl(32 15% 17%);
+  --color-base-30: hsl(32 14% 21%);
+  --color-base-35: hsl(32 13% 25%);
+  --color-base-40: hsl(33 12% 32%);
+  --color-base-45: hsl(33 12% 37%);
+  --color-base-50: hsl(34 12% 42%);
+  --color-base-55: hsl(34 13% 50%);
+  --color-base-60: hsl(35 15% 58%);
+  --color-base-65: hsl(36 17% 64%);
+  --color-base-70: hsl(37 20% 70%);
+  --color-base-75: hsl(38 23% 75%);
+  --color-base-80: hsl(39 26% 79%);
+  --color-base-85: hsl(40 28% 82%);
+  --color-base-90: hsl(40 30% 84%);
+  --color-base-95: hsl(41 32% 86%);
+  --color-base-100: hsl(42 34% 88%);
+
+  --background-primary: hsl(32 20% 10%);
+  --background-primary-alt: hsl(32 18% 13%);
+  --background-secondary: hsl(32 18% 12%);
+  --background-secondary-alt: hsl(32 16% 15%);
+  --background-modifier-border: hsl(32 14% 22%);
+  --background-modifier-hover: hsla(40 30% 80% / 0.06);
+  --background-modifier-form-field: hsl(32 16% 14%);
+
+  --text-normal: hsl(40 30% 84%);
+  --text-muted: hsl(36 16% 64%);
+  --text-faint: hsl(34 12% 46%);
+  --text-selection: hsla(12 60% 60% / 0.25);
+  --text-highlight-bg: hsla(45 80% 50% / 0.25);
+  --caret-color: hsl(10 65% 64%);
+
+  --accent-h: 10 !important;
+  --accent-s: 60% !important;
+  --accent-l: 62% !important;
+}
