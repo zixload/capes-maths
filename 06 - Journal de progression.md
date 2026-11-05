@@ -21,6 +21,12 @@ tags: [capes]
 	4. Rédiger la preuve de « x ∈ ]−∞, −4[ ⟹ x² + 3x − 4 > 0 » (Soit x… Supposons… donc…)
 - [ ] Quiz de fin de section 1 « Logique » (avant la section 2 « Raisonnements »)
 
+## Temps de révision
+
+| Date | Total | Par matière |
+|---|---|---|
+| 05/11/2026 | 13 min | Algèbre 13 min |
+
 ## Séances
 
 ### 05/11/2026
