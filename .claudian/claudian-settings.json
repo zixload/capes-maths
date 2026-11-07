@@ -22,7 +22,9 @@
   "locale": "en",
   "providerConfigs": {
     "claude": {
-      "installationMethodsByHost": {},
+      "installationMethodsByHost": {
+        "device-f284223059eb28b0a8919502597b6e103768dc993c3137351f7740774ffdd67d": "native-windows"
+      },
       "wslDistroOverridesByHost": {},
       "enabled": true,
       "outputStyle": null,
@@ -83,7 +85,9 @@
       "selectedModels": []
     },
     "deepseek": {
-      "installationMethodsByHost": {},
+      "installationMethodsByHost": {
+        "device-f284223059eb28b0a8919502597b6e103768dc993c3137351f7740774ffdd67d": "native-windows"
+      },
       "wslDistroOverridesByHost": {},
       "enabled": false,
       "codeMode": false,
@@ -98,7 +102,9 @@
       "selectedModels": []
     },
     "grok": {
-      "installationMethodsByHost": {},
+      "installationMethodsByHost": {
+        "device-f284223059eb28b0a8919502597b6e103768dc993c3137351f7740774ffdd67d": "native-windows"
+      },
       "wslDistroOverridesByHost": {},
       "sessionEnvironmentHash": "",
       "cliPath": "",
@@ -112,7 +118,9 @@
       "selectedModelsByHost": {}
     },
     "opencode": {
-      "installationMethodsByHost": {},
+      "installationMethodsByHost": {
+        "device-f284223059eb28b0a8919502597b6e103768dc993c3137351f7740774ffdd67d": "native-windows"
+      },
       "wslDistroOverridesByHost": {},
       "cliPath": "",
       "cliPathsByHost": {},
@@ -126,7 +134,9 @@
       "selectedModels": []
     },
     "pi": {
-      "installationMethodsByHost": {},
+      "installationMethodsByHost": {
+        "device-f284223059eb28b0a8919502597b6e103768dc993c3137351f7740774ffdd67d": "native-windows"
+      },
       "wslDistroOverridesByHost": {},
       "cliPath": "",
       "cliPathsByHost": {},
