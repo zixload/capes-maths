@@ -8,10 +8,11 @@ tags: [capes]
 
 > [!note] Où reprendre
 > **Fichier** : [[30 - Cours gratuits/01 - Exo7 - Algèbre (cours L1).pdf|01 - Exo7 - Algèbre (cours L1)]]
-> **Position** : chapitre 1 « Logique et raisonnements », section 1.1 lue jusqu'à l'équivalence incluse (fin de la page PDF 10)
-> **Prochaine notion** : la Proposition 1 (lois logiques, page 11), puis 1.2 Quantificateurs (page 11)
-> **Exercices en cours** : b) réciproque de « x ≥ 3 ⟹ x² ≥ 9 » ; c) réfuter « sin θ = 0 ⟹ θ = 0 »
-> **Note de chapitre** : [[15 - Notes de cours/08 - Raisonnement et vocabulaire ensembliste/01 - Logique et quantificateurs|Logique et quantificateurs]]
+> **Position** : chapitre 1 terminé (lu jusqu'à 2.6 Récurrence). Début du **chapitre 2 « Ensembles et applications »**, page PDF 19 (§ 1.1 « Définir des ensembles »)
+> **Prochaine notion** : 1.1 Définir des ensembles → 1.2 Inclusion, union, intersection, complémentaire → 1.3 Règles de calcul → 1.4 Produit cartésien (pages PDF 19-21), puis 2. Applications (page 22)
+> **Exercices en cours** : hérédité de « 3ⁿ > n » ; b) réciproque de « x ≥ 3 ⟹ x² ≥ 9 » ; c) réfuter « sin θ = 0 ⟹ θ = 0 »
+> **Note de chapitre** : [[15 - Notes de cours/08 - Raisonnement et vocabulaire ensembliste/03 - Ensembles et applications|Ensembles et applications]]
+> **Copies** : photos dans Downloads\Remote PC (la plus récente = celle à vérifier)
 
 ## En attente de vérification
 
@@ -28,9 +29,16 @@ tags: [capes]
 
 | Date | Total | Par matière |
 |---|---|---|
+| 08/11/2026 | 32 min | Algèbre 32 min |
 | 05/11/2026 | 1 h 02 | Algèbre 1 h 02 |
 
 ## Séances
+
+### 08/11/2026
+- **Vu** : fin du chapitre 1 jusqu'à 2.6 Récurrence (Exo7 p. 16).
+- **Blocage levé** : dans l'hérédité de 2ⁿ > n, d'où vient « n + 2ⁿ » → on coupe 2ⁿ⁺¹ = 2ⁿ + 2ⁿ, l'hypothèse s'applique à un seul morceau, l'autre (≥ 1) fabrique le « +1 ».
+- **Copie vérifiée** (hérédité de 2ⁿ > n) : idée juste et plus directe que le livre (additionner membre à membre 2ⁿ > n et 2ⁿ ≥ 1). À corriger : « car P(n) » placé à côté d'une égalité de calcul ; ligne inutile « n + 1 = n + 1 » (annoncer la cible en mots) ; justifier 2ⁿ ≥ 1 ; revenir à 2ⁿ⁺¹ ; **pas de conclusion de récurrence**.
+- **Reste du chapitre 1 non vérifié par moi** : Proposition 1, quantificateurs, raisonnements 2.1-2.5 (lus seul) → quiz du chapitre 1 à faire.
 
 ### 05/11/2026
 - **Vu** : comment prouver une implication (exemples Exo7 p. 10) ; relecture de la table de vérité à partir de « (non P) ou Q ».
