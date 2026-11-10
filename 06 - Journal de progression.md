@@ -39,6 +39,7 @@ tags: [capes]
 - **Graphe** : expliqué ((x, y) ∈ Γ_f ⟺ y = f(x), sous-ensemble de E × F). Question de vérification sans réponse : f(x) = 2x + 1, (1, 3) ∈ Γ_f ? (0, 0) ? écrire Γ_f.
 - **Composition** ✓ : g ∘ f = « g après f », se lit de droite à gauche (g ∘ f(x) = g(f(x))). Trouvé seul (x + 1)² et x² + 1 ; puis f ∘ g(x) = 2(x + 3), g ∘ f(x) = 2x + 3, valeurs en 1 : 8 ≠ 5.
 - **Erreur corrigée** : avoir **multiplié** g et f ((x + 3)·2x) au lieu de composer ; ne pas écrire « gf(x) ». Notation : f'(x) = dérivée, ne pas l'utiliser pour f(x).
+- **Ardoise** (appli de correction, raccourci sur le Bureau) : 8 exercices + les 25 mini-exercices Exo7 du ch. 1 et du ch. 2 jusqu'au § 3 sont dans `70 - Ardoise/exercices`. Copies et corrections dans `70 - Ardoise/copies`.
 
 ### 08/11/2026
 - **Vu** : fin du chapitre 1 jusqu'à 2.6 Récurrence (Exo7 p. 16).
