@@ -8,9 +8,10 @@ tags: [capes]
 
 > [!note] Où reprendre
 > **Fichier** : [[30 - Cours gratuits/01 - Exo7 - Algèbre (cours L1).pdf|01 - Exo7 - Algèbre (cours L1)]]
-> **Position** : chapitre 2 « Ensembles et applications », lu jusqu'à la Définition 5 (bijection), page PDF 26
-> **Prochaine notion** : Proposition 1 (bijection ⟺ réciproque, f⁻¹) et Proposition 2 ((g ∘ f)⁻¹ = f⁻¹ ∘ g⁻¹), pages PDF 26-27 ; puis mini-exercices de la section 3 (page 27) et ceux de la section 2 (page 24, sautés)
-> **Exercices en cours** : hérédité de « 3ⁿ > n » ; b) réciproque de « x ≥ 3 ⟹ x² ≥ 9 » ; c) réfuter « sin θ = 0 ⟹ θ = 0 »
+> **Position** : chapitres 1 et 2 lus en entier et réécrits dans le cahier (10/11)
+> **En cours** : les 43 exercices d'Ardoise (ch. 1 et 2, mini-exercices compris) : chacun une fois, refaire le lendemain ceux en orange/rouge, environ 2 séances, sans viser 100 %
+> **Critère pour passer à la suite** : sortis seul au moins une fois : négation avec quantificateurs, contraposée/réciproque, récurrence complète, injective/surjective, image directe/réciproque, réciproque d'une bijection
+> **Ensuite** : Systèmes linéaires (Exo7 Algèbre, page 87 du livre)
 > **Note de chapitre** : [[15 - Notes de cours/08 - Raisonnement et vocabulaire ensembliste/03 - Ensembles et applications|Ensembles et applications]]
 > **Copies** : photos dans Downloads\Remote PC (la plus récente = celle à vérifier)
 
@@ -40,6 +41,7 @@ tags: [capes]
 - **Composition** ✓ : g ∘ f = « g après f », se lit de droite à gauche (g ∘ f(x) = g(f(x))). Trouvé seul (x + 1)² et x² + 1 ; puis f ∘ g(x) = 2(x + 3), g ∘ f(x) = 2x + 3, valeurs en 1 : 8 ≠ 5.
 - **Erreur corrigée** : avoir **multiplié** g et f ((x + 3)·2x) au lieu de composer ; ne pas écrire « gf(x) ». Notation : f'(x) = dérivée, ne pas l'utiliser pour f(x).
 - **Ardoise** (appli de correction, raccourci sur le Bureau) : 8 exercices + les 25 mini-exercices Exo7 du ch. 1 et du ch. 2 jusqu'au § 3 sont dans `70 - Ardoise/exercices`. Copies et corrections dans `70 - Ardoise/copies`.
+- **Fin du chapitre 2** lue et réécrite (§ 4 ensembles finis, dénombrement, binôme ; § 5 relations d'équivalence, ℤ/nℤ) → 10 mini-exercices ajoutés dans Ardoise (m2-4-01 à 06, m2-5-01 à 04). Ardoise a maintenant un bouton Indice (aide avant « J'ai fini ») et des questions après la correction.
 
 ### 08/11/2026
 - **Vu** : fin du chapitre 1 jusqu'à 2.6 Récurrence (Exo7 p. 16).
