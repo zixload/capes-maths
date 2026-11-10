@@ -34,6 +34,12 @@ tags: [capes]
 
 ## Séances
 
+### 10/11/2026
+- **Vu** : chapitre 2, § 2 Applications : graphe Γ_f, composition.
+- **Graphe** : expliqué ((x, y) ∈ Γ_f ⟺ y = f(x), sous-ensemble de E × F). Question de vérification sans réponse : f(x) = 2x + 1, (1, 3) ∈ Γ_f ? (0, 0) ? écrire Γ_f.
+- **Composition** ✓ : g ∘ f = « g après f », se lit de droite à gauche (g ∘ f(x) = g(f(x))). Trouvé seul (x + 1)² et x² + 1 ; puis f ∘ g(x) = 2(x + 3), g ∘ f(x) = 2x + 3, valeurs en 1 : 8 ≠ 5.
+- **Erreur corrigée** : avoir **multiplié** g et f ((x + 3)·2x) au lieu de composer ; ne pas écrire « gf(x) ». Notation : f'(x) = dérivée, ne pas l'utiliser pour f(x).
+
 ### 08/11/2026
 - **Vu** : fin du chapitre 1 jusqu'à 2.6 Récurrence (Exo7 p. 16).
 - **Blocage levé** : dans l'hérédité de 2ⁿ > n, d'où vient « n + 2ⁿ » → on coupe 2ⁿ⁺¹ = 2ⁿ + 2ⁿ, l'hypothèse s'applique à un seul morceau, l'autre (≥ 1) fabrique le « +1 ».

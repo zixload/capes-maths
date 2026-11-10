@@ -49,22 +49,7 @@
       "environmentVariables": "",
       "environmentHash": "runtime-input:v1:22dcac56bce77f648469a33dd34fec1f0bc6d8338c74671742e4cf108b5ce070",
       "sessionEnvironmentHash": "runtime-input:v1:ebc4ebc6ad9f613efdcf6ec714d83795d5000ef0a5a8d9955baf5dbec8f4fa98",
-      "selectedModels": [
-        {
-          "value": "opus",
-          "label": "Opus 5.5",
-          "description": "For complex work and everyday tasks",
-          "resolvedModel": "claude-opus-5-5",
-          "reasoningMetadataResolved": true,
-          "supportedEffortLevels": [
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
-          ]
-        }
-      ]
+      "selectedModels": []
     },
     "codex": {
       "enabled": false,
