@@ -8,8 +8,8 @@ tags: [capes]
 
 > [!note] Où reprendre
 > **Fichier** : [[30 - Cours gratuits/01 - Exo7 - Algèbre (cours L1).pdf|01 - Exo7 - Algèbre (cours L1)]]
-> **Position** : chapitre 1 terminé (lu jusqu'à 2.6 Récurrence). Début du **chapitre 2 « Ensembles et applications »**, page PDF 19 (§ 1.1 « Définir des ensembles »)
-> **Prochaine notion** : 1.1 Définir des ensembles → 1.2 Inclusion, union, intersection, complémentaire → 1.3 Règles de calcul → 1.4 Produit cartésien (pages PDF 19-21), puis 2. Applications (page 22)
+> **Position** : chapitre 2 « Ensembles et applications », lu jusqu'à la Définition 5 (bijection), page PDF 26
+> **Prochaine notion** : Proposition 1 (bijection ⟺ réciproque, f⁻¹) et Proposition 2 ((g ∘ f)⁻¹ = f⁻¹ ∘ g⁻¹), pages PDF 26-27 ; puis mini-exercices de la section 3 (page 27) et ceux de la section 2 (page 24, sautés)
 > **Exercices en cours** : hérédité de « 3ⁿ > n » ; b) réciproque de « x ≥ 3 ⟹ x² ≥ 9 » ; c) réfuter « sin θ = 0 ⟹ θ = 0 »
 > **Note de chapitre** : [[15 - Notes de cours/08 - Raisonnement et vocabulaire ensembliste/03 - Ensembles et applications|Ensembles et applications]]
 > **Copies** : photos dans Downloads\Remote PC (la plus récente = celle à vérifier)
