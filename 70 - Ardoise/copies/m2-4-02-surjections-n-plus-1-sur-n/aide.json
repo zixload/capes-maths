@@ -1,0 +1,8 @@
+[
+  {
+    "type": "indice",
+    "date": "2026-11-10T22:34:34.899Z",
+    "numero": 1,
+    "reponse": "Commence par un tout petit cas, $n = 2$ : un ensemble $E$ à 3 éléments, un ensemble $F = \\{a, b\\}$ à 2 éléments. Essaie d'écrire une surjection de $E$ dans $F$, puis regarde combien d'éléments de $E$ « arrivent » sur $a$ et sur $b$.\n\nEnsuite, reviens à la définition de surjectivité : que dit-elle sur le nombre d'antécédents de chaque élément de $F$ ? Combine ça avec le fait qu'il y a $n+1$ éléments au départ, et demande-toi comment les $n+1$ éléments de $E$ peuvent se répartir entre les $n$ éléments de $F$."
+  }
+]

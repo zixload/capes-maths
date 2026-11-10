@@ -1,5 +1,5 @@
 ---
-titre: Négation de «  \Rightarrow Q$ »
+titre: Négation de « $P \Rightarrow Q$ »
 chapitre: 1 · Logique et raisonnements (mini-exercices)
 ordre: 3
 ---

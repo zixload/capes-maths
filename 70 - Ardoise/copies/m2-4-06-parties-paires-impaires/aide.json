@@ -1,0 +1,8 @@
+[
+  {
+    "type": "indice",
+    "date": "2026-11-10T22:34:07.188Z",
+    "numero": 1,
+    "reponse": "Commence par écrire la formule du binôme de Newton pour $(a+b)^n$, puis remplace $a$ et $b$ par $-1$ et $1$. Regarde ce que vaut le membre de gauche, $(-1+1)^n$, et ce que devient la somme à droite : quels signes apparaissent devant les $\\binom{n}{k}$ ?\n\nGarde aussi en tête ce que compte $\\binom{n}{k}$ dans un ensemble à $n$ éléments : ce sera le lien avec les parties."
+  }
+]
