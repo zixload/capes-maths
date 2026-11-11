@@ -1,0 +1,14 @@
+[
+  {
+    "type": "indice",
+    "date": "2026-11-11T12:23:26.109Z",
+    "numero": 1,
+    "reponse": "Pour réfuter une assertion du type « pour tout $\\theta$, $P(\\theta) \\Rightarrow Q(\\theta)$ », demande-toi d'abord ce que signifie qu'elle est fausse : comment s'écrit sa négation ?\n\nTu verras qu'il suffit alors de trouver **un** réel $\\theta$ bien choisi. Pour cela, pars de l'hypothèse $\\sin\\theta = 0$ : quelles sont les valeurs de $\\theta$ que tu connais pour lesquelles elle est vraie ?"
+  },
+  {
+    "type": "question",
+    "date": "2026-11-11T12:25:02.582Z",
+    "question": "je capte mais je coprends pas ce que represente sinus du teta en soit",
+    "reponse": "Bonne question : c'est la base de tout l'exercice.\n\nImagine un cercle de rayon 1, et un point qui part de la droite du cercle (le point « à 3 heures ») et tourne dessus en sens inverse des aiguilles d'une montre. L'angle $\\theta$ est la distance parcourue sur le cercle, mesurée en radians. $\\sin\\theta$ est alors la **hauteur** de ce point, c'est-à-dire son ordonnée.\n\nPour $\\theta = 0$, le point n'a pas bougé : il est à hauteur $0$, donc $\\sin 0 = 0$.\n\nÀ toi : en tournant à partir de là, à quels autres endroits du cercle le point se retrouve-t-il à hauteur $0$ ? Cela te donne des valeurs de $\\theta$ pour lesquelles $\\sin\\theta = 0$."
+  }
+]
