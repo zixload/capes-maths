@@ -161,11 +161,11 @@
  },
  "c1-2-raisonnements:1ywenk4": {
   "boite": 1,
-  "prochaine": "2026-11-12",
-  "vues": 1,
+  "prochaine": "2026-11-13",
+  "vues": 2,
   "ratees": 1,
   "premiere": "2026-11-12",
-  "derniere": "2026-11-12T19:21:23.093Z"
+  "derniere": "2026-11-12T21:45:12.025Z"
  },
  "c7-1-systemes:jz2mt4": {
   "boite": 1,
@@ -225,10 +225,58 @@
  },
  "c7-1-systemes:v7ndo8": {
   "boite": 1,
+  "prochaine": "2026-11-13",
+  "vues": 2,
+  "ratees": 1,
+  "premiere": "2026-11-12",
+  "derniere": "2026-11-12T21:45:40.064Z"
+ },
+ "c1-1-logique:7vgelk": {
+  "boite": 1,
+  "prochaine": "2026-11-13",
+  "vues": 1,
+  "ratees": 0,
+  "premiere": "2026-11-12",
+  "derniere": "2026-11-12T21:46:11.016Z"
+ },
+ "c1-2-raisonnements:16bctl5": {
+  "boite": 1,
+  "prochaine": "2026-11-13",
+  "vues": 1,
+  "ratees": 0,
+  "premiere": "2026-11-12",
+  "derniere": "2026-11-12T21:46:28.327Z"
+ },
+ "c1-2-raisonnements:kogdtk": {
+  "boite": 1,
   "prochaine": "2026-11-12",
   "vues": 1,
   "ratees": 1,
   "premiere": "2026-11-12",
-  "derniere": "2026-11-12T19:23:34.752Z"
+  "derniere": "2026-11-12T21:46:48.102Z"
+ },
+ "c1-2-raisonnements:4nshhg": {
+  "boite": 1,
+  "prochaine": "2026-11-13",
+  "vues": 1,
+  "ratees": 0,
+  "premiere": "2026-11-12",
+  "derniere": "2026-11-12T21:46:56.394Z"
+ },
+ "c1-2-raisonnements:lpz99c": {
+  "boite": 1,
+  "prochaine": "2026-11-12",
+  "vues": 1,
+  "ratees": 1,
+  "premiere": "2026-11-12",
+  "derniere": "2026-11-12T21:47:15.526Z"
+ },
+ "c1-2-raisonnements:1efmowt": {
+  "boite": 1,
+  "prochaine": "2026-11-13",
+  "vues": 1,
+  "ratees": 0,
+  "premiere": "2026-11-12",
+  "derniere": "2026-11-12T21:47:53.620Z"
  }
 }
