@@ -1,0 +1,28 @@
+{
+ "c1-1-logique:quqvfz": [
+  {
+   "date": "2026-11-12T12:19:48.936Z",
+   "question": "J'arrive pas à comprendre la question quand on dit ca , ce qui est équivalent pourqoi déjà c'est non q => non p jcapte pas",
+   "reponse": "**L'idée :** « $P \\Rightarrow Q$ » dit : dès que $P$ est vraie, $Q$ l'est aussi. Autrement dit, **il est impossible d'avoir $P$ vraie et $Q$ fausse**.\n\nLa contraposée dit la même chose vue de l'autre côté : si $Q$ est fausse, alors $P$ ne peut pas être vraie (sinon $Q$ le serait). Donc $P$ est fausse.\n\n**Exemple :**\n- $P$ : « il pleut », $Q$ : « le sol est mouillé ».\n- $P \\Rightarrow Q$ : « s'il pleut, le sol est mouillé ».\n- $(\\text{non } Q) \\Rightarrow (\\text{non } P)$ : « si le sol n'est pas mouillé, alors il ne pleut pas ».\n\nCes deux phrases disent exactement la même chose. Si le sol est sec et qu'il pleuvait, la première phrase serait fausse.\n\n**Vérification avec la table de vérité** : la seule ligne où $P \\Rightarrow Q$ est fausse est « $P$ vraie, $Q$ fausse ». Or c'est aussi la seule ligne où $(\\text{non } Q) \\Rightarrow (\\text{non } P)$ est fausse, car il faut alors $\\text{non } Q$ vraie et $\\text{non } P$ fausse. Les deux assertions sont donc fausses dans les mêmes cas, ce qui les rend équivalentes.\n\n**Pour ta réponse « $P$ et non $Q$ » :** c'est justement le cas unique où $P \\Rightarrow Q$ est fausse. C'est donc sa négation, pas une assertion équivalente. Elle dit le contraire de $P \\Rightarrow Q$.\n\n**Pour ne pas confondre :**\n- La réciproque $Q \\Rightarrow P$ n'est pas équivalente. Le sol peut être mouillé sans qu'il pleuve, par exemple si on l'a arrosé.\n- On peut seulement **inverser et nier les deux** : $P \\Rightarrow Q$ devient $(\\text{non } Q) \\Rightarrow (\\text{non } P)$. Si tu nies sans inverser, tu obtiens $(\\text{non } P) \\Rightarrow (\\text{non } Q)$, qui est faux en général : « s'il ne pleut pas, le sol est sec » est faux, à cause de l'arrosage.",
+   "revele": true
+  },
+  {
+   "date": "2026-11-12T12:21:47.721Z",
+   "question": "donc y'a 2 equivalents vrais à cette assertion??",
+   "reponse": "Non, il n'y en a qu'un seul parmi les quatre : **la contraposée** $(\\text{non } Q) \\Rightarrow (\\text{non } P)$.\n\nLes deux autres propositions « fausses » ne sont pas équivalentes à $P \\Rightarrow Q$, mais elles le sont entre elles :\n\n- $Q \\Rightarrow P$ (la réciproque) et $(\\text{non } P) \\Rightarrow (\\text{non } Q)$ (la contraposée de la réciproque) sont équivalentes l'une à l'autre. Mais aucune des deux n'est équivalente à $P \\Rightarrow Q$.\n- $P$ et $(\\text{non } Q)$ est la négation de $P \\Rightarrow Q$ : elle est vraie exactement quand $P \\Rightarrow Q$ est fausse.\n\nIl y a donc deux « familles » :\n\n1. $P \\Rightarrow Q$ et sa contraposée $(\\text{non } Q) \\Rightarrow (\\text{non } P)$.\n2. La réciproque $Q \\Rightarrow P$ et sa contraposée $(\\text{non } P) \\Rightarrow (\\text{non } Q)$.\n\nDans chaque famille, les deux assertions disent la même chose. Mais les deux familles sont indépendantes : on peut avoir $P \\Rightarrow Q$ vraie et $Q \\Rightarrow P$ fausse (il pleut $\\Rightarrow$ le sol est mouillé, mais pas l'inverse).\n\nIl y a bien une autre assertion équivalente à $P \\Rightarrow Q$ : « $(\\text{non } P)$ ou $Q$ ». Elle n'était pas proposée dans le quiz, donc la question n'avait qu'une bonne réponse.",
+   "revele": true
+  },
+  {
+   "date": "2026-11-12T12:22:08.689Z",
+   "question": "qu'est ce que une contrapposé par rapport à une reciproque?$",
+   "reponse": "Les deux partent de $P \\Rightarrow Q$, mais ne font pas la même opération.\n\n- **Réciproque** : tu **inverses** seulement l'ordre, ce qui donne $Q \\Rightarrow P$.\n- **Contraposée** : tu **inverses l'ordre et tu nies les deux**, ce qui donne $(\\text{non } Q) \\Rightarrow (\\text{non } P)$.\n\n**Exemple :** « s'il pleut, le sol est mouillé ».\n- Réciproque : « si le sol est mouillé, il pleut ». C'est faux en général, car on a pu arroser.\n- Contraposée : « si le sol est sec, il ne pleut pas ». C'est vrai dès que la phrase de départ l'est.\n\nLa contraposée redit la même chose que $P \\Rightarrow Q$ sous une autre forme : elle est équivalente. La réciproque dit autre chose, et elle peut être fausse alors que $P \\Rightarrow Q$ est vraie.\n\n**Pour t'en souvenir :** la contraposée est la phrase de départ **retournée**, à la manière d'un contrepoids. Si tu inverses le sens de la flèche, il faut aussi mettre des « non » pour que la phrase reste vraie. Si tu inverses sans rien nier, tu obtiens la réciproque, qui est une autre assertion.",
+   "revele": true
+  },
+  {
+   "date": "2026-11-12T12:22:49.204Z",
+   "question": "donc la contraposée est equivalent à l'assertion e base",
+   "reponse": "Oui, c'est exactement ça : $P \\Rightarrow Q$ et $(\\text{non } Q) \\Rightarrow (\\text{non } P)$ sont **équivalentes**. L'une est vraie exactement quand l'autre est vraie, et fausse exactement quand l'autre est fausse. Elles disent la même chose avec des mots différents.\n\nC'est pour ça qu'on s'en sert en raisonnement : si prouver $P \\Rightarrow Q$ directement est difficile, tu peux prouver la contraposée à la place. Tu auras prouvé la même chose.\n\nExemple : pour montrer « si $n^2$ est pair, alors $n$ est pair », il est plus simple de montrer « si $n$ est impair, alors $n^2$ est impair ».\n\nÀ ne pas confondre avec la réciproque $Q \\Rightarrow P$, qui n'est pas équivalente à l'assertion de départ.",
+   "revele": true
+  }
+ ]
+}

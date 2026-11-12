@@ -8,8 +8,9 @@ tags: [capes]
 
 > [!note] Où reprendre
 > **Fichier** : [[30 - Cours gratuits/01 - Exo7 - Algèbre (cours L1).pdf|01 - Exo7 - Algèbre (cours L1)]]
-> **Position** : chapitres 1 et 2 lus en entier et réécrits dans le cahier (10/11)
+> **Position** : chapitres 1 et 2 lus en entier et réécrits dans le cahier (10/11) ; Systèmes linéaires commencé le 12/11 (section exacte à préciser)
 > **En cours** : les 43 exercices d'Ardoise (ch. 1 et 2, mini-exercices compris) : chacun une fois, refaire le lendemain ceux en orange/rouge, environ 2 séances, sans viser 100 %
+> **Chaque jour** : onglet Fiches d'Ardoise → « Révision du jour » (10-15 min, avant les exercices)
 > **Critère pour passer à la suite** : sortis seul au moins une fois : négation avec quantificateurs, contraposée/réciproque, récurrence complète, injective/surjective, image directe/réciproque, réciproque d'une bijection
 > **Ensuite** : Systèmes linéaires (Exo7 Algèbre, page 87 du livre)
 > **Note de chapitre** : [[15 - Notes de cours/08 - Raisonnement et vocabulaire ensembliste/03 - Ensembles et applications|Ensembles et applications]]
@@ -34,6 +35,12 @@ tags: [capes]
 | 05/11/2026 | 1 h 02 | Algèbre 1 h 02 |
 
 ## Séances
+
+### 12/11/2026
+- **Vu** : début de Systèmes linéaires. Ressenti : « beaucoup moins de mal » qu'avec ensembles et raisonnements.
+- **Ardoise** : 4 exercices corrigés sur 43 (1 juste, 1 à reprendre, 2 faux : contraposée n² pair, récurrence 3ⁿ). Fiches : 15 vues, 7 ratées au moins une fois.
+- **Blocage** : 4 questions à l'assistant sur la même fiche → **contraposée ≠ réciproque** encore floue (« y a 2 équivalents ? »). À revérifier de tête.
+- **Conseil donné** : avancer en Systèmes linéaires, mais en gardant chaque jour les fiches + 3 ou 4 exercices d'Ardoise ch. 1-2.
 
 ### 10/11/2026
 - **Vu** : chapitre 2, § 2 Applications : graphe Γ_f, composition.
