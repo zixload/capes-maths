@@ -7,6 +7,10 @@ tags: [capes, notes]
 
 # II. Types de raisonnement
 
+> [!tip] Fiches de rédaction
+> Une fiche par raisonnement (quand l'utiliser, squelette à recopier, exemple rédigé, pièges) : commence par [[Fiches raisonnements/00 - Choisir son raisonnement|Choisir son raisonnement]].
+> [[Fiches raisonnements/01 - Raisonnement direct|Direct]] · [[Fiches raisonnements/02 - Disjonction de cas|Cas par cas]] · [[Fiches raisonnements/03 - Contraposée|Contraposée]] · [[Fiches raisonnements/04 - Absurde|Absurde]] · [[Fiches raisonnements/05 - Contre-exemple|Contre-exemple]] · [[Fiches raisonnements/06 - Récurrence|Récurrence]] · [[Fiches raisonnements/07 - Équivalence|Équivalence]] · [[Fiches raisonnements/08 - Double inclusion|Double inclusion]]
+
 ## Définitions
 
 ## Théorèmes et propriétés
