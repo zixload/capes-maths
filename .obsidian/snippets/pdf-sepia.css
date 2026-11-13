@@ -1,7 +1,7 @@
 /* Pages PDF accordées à la palette sépia (voir sepia.css).
    Clair : le blanc de la page devient papier ancien, le noir reste noir
            (fusion « multiply » : les couleurs du cours sont conservées).
-   Sombre : couleurs inversées puis teintées → fond brun sépia, texte crème.
+   Sombre : couleurs inversées puis teintées → fond hsl(38 11% 14%) = fond de sepia.css.
    Seules les pages sont touchées, pas l'interface ni les miniatures. */
 
 /* ---------- Clair : papier ancien ---------- */
@@ -36,4 +36,8 @@
   box-shadow: none !important;
   border-color: transparent !important;
   border-image: none !important;
+}
+:is(.pdf-viewer, .pdfViewer) .page,
+:is(.pdf-viewer, .pdfViewer) .page .canvasWrapper {
+  outline: none !important;
 }

@@ -46,43 +46,45 @@
   --accent-l: 42% !important;
 }
 
-/* ---------- Sombre : sépia sombre (encre brune, accent ocre) ---------- */
+/* ---------- Sombre : calé sur le fond des pages PDF ----------
+   Le fond principal est exactement la couleur que prennent les pages PDF
+   en mode sombre (voir pdf-sepia.css) : brun-gris chaud, texte crème. */
 .theme-dark {
-  --color-base-00: hsl(28 30% 11%);
-  --color-base-05: hsl(28 29% 12%);
-  --color-base-10: hsl(28 28% 14%);
-  --color-base-15: hsl(28 27% 15%);
-  --color-base-20: hsl(29 26% 17%);
-  --color-base-25: hsl(29 25% 19%);
-  --color-base-30: hsl(29 23% 23%);
-  --color-base-35: hsl(30 21% 28%);
-  --color-base-40: hsl(30 19% 35%);
-  --color-base-45: hsl(31 18% 40%);
-  --color-base-50: hsl(31 18% 46%);
-  --color-base-55: hsl(32 20% 53%);
-  --color-base-60: hsl(33 23% 60%);
-  --color-base-65: hsl(34 26% 66%);
-  --color-base-70: hsl(35 29% 71%);
-  --color-base-75: hsl(36 32% 75%);
-  --color-base-80: hsl(37 35% 79%);
-  --color-base-85: hsl(38 38% 82%);
-  --color-base-90: hsl(38 40% 84%);
-  --color-base-95: hsl(39 42% 86%);
-  --color-base-100: hsl(40 44% 88%);
+  --color-base-00: hsl(38 11% 10%);
+  --color-base-05: hsl(38 11% 11%);
+  --color-base-10: hsl(38 11% 12%);
+  --color-base-15: hsl(38 11% 14%);
+  --color-base-20: hsl(38 10% 16%);
+  --color-base-25: hsl(38 10% 18%);
+  --color-base-30: hsl(38 9% 22%);
+  --color-base-35: hsl(39 9% 27%);
+  --color-base-40: hsl(39 9% 33%);
+  --color-base-45: hsl(40 9% 39%);
+  --color-base-50: hsl(40 10% 45%);
+  --color-base-55: hsl(41 12% 52%);
+  --color-base-60: hsl(42 15% 59%);
+  --color-base-65: hsl(42 19% 65%);
+  --color-base-70: hsl(43 23% 70%);
+  --color-base-75: hsl(44 27% 74%);
+  --color-base-80: hsl(44 31% 78%);
+  --color-base-85: hsl(45 35% 81%);
+  --color-base-90: hsl(45 38% 84%);
+  --color-base-95: hsl(46 40% 86%);
+  --color-base-100: hsl(46 42% 88%);
 
-  --background-primary: hsl(28 30% 11%);
-  --background-primary-alt: hsl(28 28% 14%);
-  --background-secondary: hsl(27 32% 9%);
-  --background-secondary-alt: hsl(28 28% 13%);
-  --background-modifier-border: hsl(29 22% 22%);
-  --background-modifier-hover: hsla(38 50% 80% / 0.07);
-  --background-modifier-form-field: hsl(28 26% 15%);
+  --background-primary: hsl(38 11% 14%);
+  --background-primary-alt: hsl(38 10% 17%);
+  --background-secondary: hsl(38 11% 11%);
+  --background-secondary-alt: hsl(38 11% 13%);
+  --background-modifier-border: hsl(38 9% 22%);
+  --background-modifier-hover: hsla(45 40% 85% / 0.06);
+  --background-modifier-form-field: hsl(38 10% 16%);
 
-  --text-normal: hsl(38 40% 82%);
-  --text-muted: hsl(34 24% 62%);
-  --text-faint: hsl(31 16% 44%);
+  --text-normal: hsl(45 40% 84%);
+  --text-muted: hsl(42 18% 63%);
+  --text-faint: hsl(40 10% 45%);
   --text-selection: hsla(30 70% 55% / 0.25);
-  --text-highlight-bg: hsla(42 85% 50% / 0.28);
+  --text-highlight-bg: hsla(45 85% 50% / 0.28);
   --caret-color: hsl(30 75% 60%);
 
   --accent-h: 30 !important;

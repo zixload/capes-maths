@@ -36,6 +36,15 @@ tags: [capes]
 
 ## Séances
 
+### 13/11/2026
+- **Vu** : §1 Systèmes linéaires — repère (Oxy)/(Oxyz), droites et plans, les trois cas ; « infinité de solutions » ≠ même chose selon le **nombre de paramètres libres** (droite = 1, plan = 2).
+- **Exercice (Excalidraw)** : x + y + z = 4, x − y + z = 2. ✓ L₁ ← L₁ − L₂ bien choisi, y = 1 juste, idée de paramètre libre.
+- **À corriger** :
+	- Erreur de signe en remplaçant y = 1 : x + z = 1 au lieu de 3 (x − 1 + z = 2 ⟹ x + z = 3).
+	- Ensemble des solutions **circulaire** : x en fonction de z ET z en fonction de x. Choisir UN paramètre et tout exprimer avec lui : S = {(3 − z, 1, z) | z ∈ ℝ}.
+	- Le « | z ∈ ℝ » manquait dans S ; texte « pour tout x » alors que le paramètre est z ; phrase inachevée.
+	- Pas de vérification (un seul point testé aurait montré l'erreur).
+
 ### 12/11/2026
 - **Vu** : début de Systèmes linéaires. Ressenti : « beaucoup moins de mal » qu'avec ensembles et raisonnements.
 - **Ardoise** : 4 exercices corrigés sur 43 (1 juste, 1 à reprendre, 2 faux : contraposée n² pair, récurrence 3ⁿ). Fiches : 15 vues, 7 ratées au moins une fois.

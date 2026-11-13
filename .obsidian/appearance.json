@@ -5,6 +5,7 @@
   "enabledCssSnippets": [
     "sepia",
     "pdf-sepia",
+    "explorateur",
     "titres-manuel"
   ],
   "showRibbon": true
