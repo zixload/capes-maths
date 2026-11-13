@@ -3,8 +3,9 @@
   "cssTheme": "Ink",
   "accentColor": "#007bff",
   "enabledCssSnippets": [
-    "titres-manuel",
-    "sepia"
+    "sepia",
+    "pdf-sepia",
+    "titres-manuel"
   ],
   "showRibbon": true
 }

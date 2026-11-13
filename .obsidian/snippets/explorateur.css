@@ -1,0 +1,180 @@
+/* Explorateur de fichiers — une couleur et une icône par grande section.
+   Va avec sepia.css. Pour changer une couleur,
+   modifier les variables --sec-xx ci-dessous (clair puis sombre).
+   - Section (10 -, 15 -…) : icône + nom dans sa couleur.
+   - Tout ce qu'elle contient reprend cette couleur : trait de guidage,
+     survol, fichier ouvert, pastille PDF, icône des sous-dossiers.
+   - Notes à la racine (00 - Accueil…) : tableau de bord en terracotta,
+     séparé des dossiers par un filet. */
+
+body.theme-light {
+  --sec-10: hsl(352 48% 38%); /* Thèmes */
+  --sec-15: hsl(212 42% 36%); /* Notes de cours */
+  --sec-20: hsl(150 32% 30%); /* Annales PDF */
+  --sec-30: hsl(30 70% 36%); /* Cours gratuits */
+  --sec-40: hsl(285 28% 40%); /* Programmes officiels */
+  --sec-50: hsl(205 16% 40%); /* Inscription */
+  --sec-60: hsl(180 38% 30%); /* Liseuse */
+  --sec-70: hsl(220 10% 32%); /* Ardoise */
+  --sec-90: hsl(30 14% 46%); /* Modèles */
+  --sec-99: hsl(30 14% 46%); /* Outils */
+  --sec-racine: hsl(12 55% 42%); /* notes de la racine */
+}
+
+body.theme-dark {
+  --sec-10: hsl(352 58% 68%); /* Thèmes */
+  --sec-15: hsl(212 58% 72%); /* Notes de cours */
+  --sec-20: hsl(150 38% 62%); /* Annales PDF */
+  --sec-30: hsl(36 72% 62%); /* Cours gratuits */
+  --sec-40: hsl(285 38% 72%); /* Programmes officiels */
+  --sec-50: hsl(205 20% 66%); /* Inscription */
+  --sec-60: hsl(178 42% 60%); /* Liseuse */
+  --sec-70: hsl(220 10% 68%); /* Ardoise */
+  --sec-90: hsl(32 14% 55%); /* Modèles */
+  --sec-99: hsl(32 14% 55%); /* Outils */
+  --sec-racine: hsl(10 65% 64%);
+}
+
+/* ---------- Couleur et icône de chaque section ---------- */
+.nav-folder:has(> .nav-folder-title[data-path^="10 -"]:not([data-path*="/"])) { /* Thèmes */
+  --section: var(--sec-10);
+  --section-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolygon points='12 2 2 7 12 12 22 7 12 2'/%3E%3Cpolyline points='2 17 12 22 22 17'/%3E%3Cpolyline points='2 12 12 17 22 12'/%3E%3C/svg%3E");
+}
+.nav-folder:has(> .nav-folder-title[data-path^="15 -"]:not([data-path*="/"])) { /* Notes de cours */
+  --section: var(--sec-15);
+  --section-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z'/%3E%3Cpath d='M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z'/%3E%3C/svg%3E");
+}
+.nav-folder:has(> .nav-folder-title[data-path^="20 -"]:not([data-path*="/"])) { /* Annales PDF */
+  --section: var(--sec-20);
+  --section-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2'/%3E%3Crect x='8' y='2' width='8' height='4' rx='1'/%3E%3Cpath d='M9 12h6M9 16h4'/%3E%3C/svg%3E");
+}
+.nav-folder:has(> .nav-folder-title[data-path^="30 -"]:not([data-path*="/"])) { /* Cours gratuits */
+  --section: var(--sec-30);
+  --section-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m16 6 4 14'/%3E%3Cpath d='M12 6v14'/%3E%3Cpath d='M8 8v12'/%3E%3Cpath d='M4 4v16'/%3E%3C/svg%3E");
+}
+.nav-folder:has(> .nav-folder-title[data-path^="40 -"]:not([data-path*="/"])) { /* Programmes officiels */
+  --section: var(--sec-40);
+  --section-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 22h18'/%3E%3Cpath d='M6 18v-7M10 18v-7M14 18v-7M18 18v-7'/%3E%3Cpolygon points='12 2 20 7 4 7'/%3E%3C/svg%3E");
+}
+.nav-folder:has(> .nav-folder-title[data-path^="50 -"]:not([data-path*="/"])) { /* Inscription */
+  --section: var(--sec-50);
+  --section-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20h9'/%3E%3Cpath d='M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z'/%3E%3C/svg%3E");
+}
+.nav-folder:has(> .nav-folder-title[data-path^="60 -"]:not([data-path*="/"])) { /* Liseuse */
+  --section: var(--sec-60);
+  --section-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4' y='2' width='16' height='20' rx='2'/%3E%3Cpath d='M12 18h.01'/%3E%3C/svg%3E");
+}
+.nav-folder:has(> .nav-folder-title[data-path^="70 -"]:not([data-path*="/"])) { /* Ardoise */
+  --section: var(--sec-70);
+  --section-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 3h20'/%3E%3Cpath d='M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3'/%3E%3Cpath d='m7 21 5-5 5 5'/%3E%3C/svg%3E");
+}
+.nav-folder:has(> .nav-folder-title[data-path^="90 -"]:not([data-path*="/"])) { /* Modèles */
+  --section: var(--sec-90);
+  --section-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='9' y='9' width='13' height='13' rx='2'/%3E%3Cpath d='M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1'/%3E%3C/svg%3E");
+}
+.nav-folder:has(> .nav-folder-title[data-path^="99 -"]:not([data-path*="/"])) { /* Outils */
+  --section: var(--sec-99);
+  --section-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z'/%3E%3C/svg%3E");
+}
+
+.nav-file:has(> .nav-file-title[data-path^="00 -"]:not([data-path*="/"])) { /* Accueil */
+  --section: var(--sec-racine);
+  --section-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'/%3E%3Cpath d='M9 22V12h6v10'/%3E%3C/svg%3E");
+}
+.nav-file:has(> .nav-file-title[data-path^="01 -"]:not([data-path*="/"])) { /* Plan de révision */
+  --section: var(--sec-racine);
+  --section-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='18' rx='2'/%3E%3Cpath d='M16 2v4M8 2v4M3 10h18'/%3E%3C/svg%3E");
+}
+.nav-file:has(> .nav-file-title[data-path^="02 -"]:not([data-path*="/"])) { /* Annales */
+  --section: var(--sec-racine);
+  --section-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 10 12 5 2 10l10 5 10-5z'/%3E%3Cpath d='M6 12v5c3 3 9 3 12 0v-5'/%3E%3Cpath d='M22 10v6'/%3E%3C/svg%3E");
+}
+.nav-file:has(> .nav-file-title[data-path^="03 -"]:not([data-path*="/"])) { /* Ressources */
+  --section: var(--sec-racine);
+  --section-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z'/%3E%3C/svg%3E");
+}
+.nav-file:has(> .nav-file-title[data-path^="04 -"]:not([data-path*="/"])) { /* Méthode de travail */
+  --section: var(--sec-racine);
+  --section-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpolygon points='16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76'/%3E%3C/svg%3E");
+}
+.nav-file:has(> .nav-file-title[data-path^="05 -"]:not([data-path*="/"])) { /* Index des exercices-types */
+  --section: var(--sec-racine);
+  --section-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01'/%3E%3C/svg%3E");
+}
+.nav-file:has(> .nav-file-title[data-path^="06 -"]:not([data-path*="/"])) { /* Journal de progression */
+  --section: var(--sec-racine);
+  --section-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='22 7 13.5 15.5 8.5 10.5 2 17'/%3E%3Cpolyline points='16 7 22 7 22 13'/%3E%3C/svg%3E");
+}
+
+/* ---------- Ambiance de chaque arborescence ---------- */
+.nav-folder:not(.mod-root),
+.nav-file {
+  --nav-indentation-guide-color: color-mix(in srgb, var(--section, var(--text-faint)) 40%, transparent);
+  --nav-item-background-hover: color-mix(in srgb, var(--section, var(--text-faint)) 10%, transparent);
+  --nav-item-background-active: color-mix(in srgb, var(--section, var(--text-faint)) 17%, transparent);
+  --nav-item-color-active: var(--section, var(--text-normal));
+}
+
+/* ---------- Icônes ---------- */
+.nav-folder:not(.mod-root) > .nav-folder-title[data-path]:not([data-path*="/"]) .nav-folder-title-content::before,
+.nav-file-title[data-path]:not([data-path*="/"]) .nav-file-title-content::before,
+.nav-folder:not(.mod-root) .nav-folder > .nav-folder-title .nav-folder-title-content::before {
+  content: "";
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  margin-right: 7px;
+  vertical-align: -2.5px;
+  background-color: var(--section, var(--text-faint));
+  -webkit-mask: var(--section-icon) center / contain no-repeat;
+  mask: var(--section-icon) center / contain no-repeat;
+}
+
+/* Sous-dossiers : petit dossier, ouvert ou fermé, un peu plus pâle */
+.nav-folder:not(.mod-root) .nav-folder > .nav-folder-title .nav-folder-title-content::before {
+  --section-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2'/%3E%3C/svg%3E");
+  width: 13px;
+  height: 13px;
+  opacity: 0.75;
+}
+.nav-folder:not(.mod-root) .nav-folder.is-collapsed > .nav-folder-title .nav-folder-title-content::before {
+  --section-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z'/%3E%3C/svg%3E");
+}
+
+/* ---------- Textes ---------- */
+/* Sections : nom dans leur couleur */
+.nav-folder:not(.mod-root) > .nav-folder-title[data-path]:not([data-path*="/"]) {
+  color: var(--section);
+  font-weight: 600;
+  margin-top: 3px;
+}
+.nav-folder:not(.mod-root) > .nav-folder-title[data-path]:not([data-path*="/"]) .collapse-icon {
+  color: var(--section);
+  opacity: 0.7;
+}
+.nav-folder:not(.mod-root) .nav-folder > .nav-folder-title {
+  font-weight: 500;
+}
+
+/* Fichier ouvert : fond teinté, texte dans la couleur de la section */
+.nav-file-title.is-active {
+  font-weight: 600;
+}
+
+/* Pastille PDF teintée */
+.nav-file-tag {
+  color: var(--section, var(--text-faint));
+  background: color-mix(in srgb, var(--section, var(--text-faint)) 12%, transparent);
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+/* ---------- Notes de la racine : un bloc à part ---------- */
+.mod-root > .nav-folder-children > .nav-folder + .nav-file {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--background-modifier-border);
+}
+.nav-file-title[data-path]:not([data-path*="/"]) {
+  color: var(--text-normal);
+}

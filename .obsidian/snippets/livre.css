@@ -1,0 +1,232 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap");
+
+/* « Livre » — esthétique sobre façon Apple Books.
+   Snippet autonome : palette, interface, titres et PDF.
+   À utiliser SEUL (désactiver sepia, pdf-sepia, classeur, titres-manuel).
+   Principes : peu de couleurs, pas de bordures, des séparations par
+   nuances très proches et ombres douces, une police de lecture (Literata)
+   et une police d'interface (Inter, proche de SF Pro). */
+
+/* ================= Polices ================= */
+body {
+  --font-interface-theme: "Inter", -apple-system, "SF Pro Text", "Segoe UI Variable Text", system-ui, sans-serif;
+  --font-text-theme: "Literata", "New York", "Iowan Old Style", Georgia, serif;
+  --livre-titres: "Inter", -apple-system, "SF Pro Display", "Segoe UI Variable Display", system-ui, sans-serif;
+  --line-height-normal: 1.7;
+  --nav-item-size: 13.5px;
+  --nav-item-weight-active: 600;
+}
+
+/* ================= Clair : papier ================= */
+body.theme-light {
+  --livre-page: hsl(38 50% 97%);
+  --livre-cote: hsl(36 26% 93%);
+  --livre-bureau: hsl(35 18% 88%);
+  --livre-trait: hsla(30 20% 20% / 0.07);
+  --livre-ombre: hsla(30 30% 20% / 0.10);
+
+  --background-primary: var(--livre-page);
+  --background-primary-alt: hsl(37 36% 94%);
+  --background-secondary: var(--livre-cote);
+  --background-secondary-alt: hsl(35 22% 90%);
+  --background-modifier-border: hsl(34 18% 86%);
+  --background-modifier-hover: hsla(30 20% 20% / 0.05);
+  --background-modifier-form-field: hsl(38 50% 98%);
+
+  --text-normal: hsl(26 14% 16%);
+  --text-muted: hsl(28 8% 45%);
+  --text-faint: hsl(30 8% 64%);
+  --text-selection: hsla(28 90% 55% / 0.18);
+  --text-highlight-bg: hsla(42 95% 60% / 0.35);
+  --caret-color: hsl(27 90% 50%);
+
+  --accent-h: 27 !important;
+  --accent-s: 88% !important;
+  --accent-l: 50% !important;
+}
+
+/* ================= Sombre : nuit chaude ================= */
+body.theme-dark {
+  --livre-page: hsl(30 8% 10%);
+  --livre-cote: hsl(30 7% 13%);
+  --livre-bureau: hsl(30 8% 7%);
+  --livre-trait: hsla(35 30% 90% / 0.07);
+  --livre-ombre: hsla(0 0% 0% / 0.45);
+
+  --background-primary: var(--livre-page);
+  --background-primary-alt: hsl(30 7% 13%);
+  --background-secondary: var(--livre-cote);
+  --background-secondary-alt: hsl(30 7% 16%);
+  --background-modifier-border: hsl(30 6% 20%);
+  --background-modifier-hover: hsla(35 30% 90% / 0.06);
+  --background-modifier-form-field: hsl(30 7% 14%);
+
+  --text-normal: hsl(36 22% 87%);
+  --text-muted: hsl(32 9% 60%);
+  --text-faint: hsl(30 6% 42%);
+  --text-selection: hsla(30 90% 60% / 0.25);
+  --text-highlight-bg: hsla(42 90% 55% / 0.25);
+  --caret-color: hsl(30 95% 62%);
+
+  --accent-h: 30 !important;
+  --accent-s: 92% !important;
+  --accent-l: 60% !important;
+}
+
+/* ================= Structure de la fenêtre ================= */
+body.theme-light,
+body.theme-dark {
+  --ribbon-background: var(--livre-cote);
+  --ribbon-background-collapsed: var(--livre-cote);
+  --titlebar-background: var(--livre-cote);
+  --titlebar-background-focused: var(--livre-cote);
+  --tab-container-background: var(--livre-cote);
+  --tab-background-active: var(--livre-page);
+  --status-bar-background: var(--livre-cote);
+  --divider-color: var(--livre-trait);
+  --tab-outline-color: transparent;
+  --tab-divider-color: transparent;
+  --tab-curve: 0px;
+  --tab-radius-active: 8px;
+  --nav-indentation-guide-color: transparent;
+  --nav-item-background-active: var(--background-modifier-hover);
+  --nav-item-color-active: var(--text-normal);
+}
+
+/* Onglets : petites cartes arrondies, l'actif posé avec une ombre légère */
+.workspace-tab-header.is-active {
+  box-shadow: 0 1px 2px var(--livre-ombre), 0 0 0 0.5px var(--livre-trait);
+}
+.workspace-tab-header.is-active::before,
+.workspace-tab-header.is-active::after {
+  display: none;
+}
+
+/* ================= Explorateur : façon barre latérale macOS ================= */
+.nav-folder-title,
+.nav-file-title {
+  border-radius: 7px;
+}
+
+/* Sections du coffre : simples intitulés, un peu plus d'air entre elles */
+.nav-folder:not(.mod-root) > .nav-folder-title[data-path]:not([data-path*="/"]) {
+  margin-top: 6px;
+  font-weight: 600;
+  color: var(--text-normal);
+}
+.nav-folder-children .nav-folder-title {
+  font-weight: 500;
+  color: var(--text-normal);
+}
+.nav-file-title {
+  color: var(--text-muted);
+}
+.nav-file-title.is-active {
+  color: var(--text-normal);
+  background: var(--background-modifier-hover);
+}
+.nav-file-tag {
+  background: transparent;
+  color: var(--text-faint);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+/* ================= Titres ================= */
+.markdown-rendered h1,
+.markdown-rendered h2,
+.markdown-rendered h3,
+.markdown-rendered h4,
+.markdown-source-view .cm-header {
+  font-family: var(--livre-titres);
+  color: var(--text-normal);
+}
+
+.markdown-rendered h1 {
+  font-size: 2.1em;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  margin-bottom: 0.8em;
+}
+.markdown-rendered h2 {
+  font-size: 1.45em;
+  font-weight: 650;
+  letter-spacing: -0.018em;
+  margin-top: 2em;
+}
+.markdown-rendered h3 {
+  font-size: 1.15em;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin-top: 1.5em;
+}
+.markdown-rendered h4 {
+  font-size: 0.78em;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-muted);
+  margin-top: 1.4em;
+}
+
+/* Numérotation automatique, discrète (mode lecture) : 1 · 1.1 · a) */
+.markdown-preview-section { counter-reset: livre-h2 livre-h3 livre-h4; }
+.markdown-preview-section > div:has(> h2) { counter-reset: livre-h3 livre-h4; }
+.markdown-preview-section > div:has(> h3) { counter-reset: livre-h4; }
+.markdown-preview-section h2 { counter-increment: livre-h2; }
+.markdown-preview-section h3 { counter-increment: livre-h3; }
+.markdown-preview-section h4 { counter-increment: livre-h4; }
+
+.markdown-preview-section h2::before {
+  content: counter(livre-h2) "\2003";
+  color: var(--text-faint);
+  font-weight: 500;
+}
+.markdown-preview-section h3::before {
+  content: counter(livre-h2) "." counter(livre-h3) "\2003";
+  color: var(--text-faint);
+  font-weight: 500;
+}
+.markdown-preview-section h4::before {
+  content: counter(livre-h4, lower-alpha) ")\00a0\00a0";
+  color: var(--color-accent);
+}
+
+/* Mode édition : mêmes polices */
+.markdown-source-view .cm-header-1 { font-weight: 700; letter-spacing: -0.025em; }
+.markdown-source-view .cm-header-2 { font-weight: 650; letter-spacing: -0.018em; }
+.markdown-source-view .cm-header-3 { font-weight: 600; }
+.markdown-source-view .cm-header-4 {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-muted);
+}
+
+/* ================= PDF : pages posées sur le bureau ================= */
+.pdf-viewer-container {
+  background-color: var(--livre-bureau) !important;
+}
+.pdf-sidebar-container,
+.pdf-toolbar {
+  background-color: var(--livre-cote) !important;
+}
+
+/* Clair : le blanc devient papier, le texte reste net */
+.theme-light :is(.pdf-viewer, .pdfViewer) .page,
+.theme-light :is(.pdf-viewer, .pdfViewer) .page .canvasWrapper {
+  background-color: var(--livre-page) !important;
+}
+.theme-light :is(.pdf-viewer, .pdfViewer) .page canvas {
+  mix-blend-mode: multiply;
+}
+.theme-light :is(.pdf-viewer, .pdfViewer) .page {
+  border-radius: 3px;
+  box-shadow: 0 1px 2px hsla(30 30% 20% / 0.08), 0 10px 30px hsla(30 30% 20% / 0.12);
+}
+
+/* Sombre : page inversée, gris chaud doux plutôt que blanc éclatant */
+.theme-dark :is(.pdf-viewer, .pdfViewer) .page {
+  filter: invert(0.88) hue-rotate(180deg) sepia(0.15) brightness(0.92);
+}

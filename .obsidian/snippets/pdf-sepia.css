@@ -1,0 +1,39 @@
+/* Pages PDF accordées à la palette sépia (voir sepia.css).
+   Clair : le blanc de la page devient papier ancien, le noir reste noir
+           (fusion « multiply » : les couleurs du cours sont conservées).
+   Sombre : couleurs inversées puis teintées → fond brun sépia, texte crème.
+   Seules les pages sont touchées, pas l'interface ni les miniatures. */
+
+/* ---------- Clair : papier ancien ---------- */
+.theme-light :is(.pdf-viewer, .pdfViewer) .page,
+.theme-light :is(.pdf-viewer, .pdfViewer) .page .canvasWrapper {
+  background-color: hsl(42 48% 92%) !important;
+}
+
+.theme-light :is(.pdf-viewer, .pdfViewer) .page canvas {
+  mix-blend-mode: multiply;
+}
+
+/* ---------- Sombre : sépia sombre ---------- */
+.theme-dark :is(.pdf-viewer, .pdfViewer) .page {
+  filter: invert(0.86) hue-rotate(180deg) sepia(0.6) brightness(0.92);
+}
+
+/* ---------- À plat : une seule surface ----------
+   Barre d'outils, fond autour des pages et sommaire prennent la couleur
+   de la page : pas de bandes, de marges grises ni de cadres superposés. */
+.workspace-leaf-content[data-type="pdf"] .view-content,
+.pdf-container,
+.pdf-content-container,
+.pdf-toolbar,
+.pdf-viewer-container,
+.pdf-sidebar-container {
+  background-color: var(--background-primary) !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+:is(.pdf-viewer, .pdfViewer) .page {
+  box-shadow: none !important;
+  border-color: transparent !important;
+  border-image: none !important;
+}
