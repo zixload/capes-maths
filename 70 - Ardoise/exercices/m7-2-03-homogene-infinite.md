@@ -1,7 +1,7 @@
 ---
 titre: Système homogène avec une solution non nulle
 chapitre: 7 · Systèmes linéaires (mini-exercices)
-ordre: 8
+ordre: 11
 ---
 ## Énoncé
 *Exo7, chapitre 7, mini-exercices du § 2, n° 4.*

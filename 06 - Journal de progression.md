@@ -8,7 +8,8 @@ tags: [capes]
 
 > [!note] Où reprendre
 > **Fichier** : [[30 - Cours gratuits/01 - Exo7 - Algèbre (cours L1).pdf|01 - Exo7 - Algèbre (cours L1)]]
-> **Position** : chapitres 1 et 2 lus en entier et réécrits dans le cahier (10/11) ; Systèmes linéaires commencé le 12/11 (section exacte à préciser)
+> **Position** : chapitres 1 et 2 lus en entier et réécrits dans le cahier (10/11) ; chapitre 7 Systèmes linéaires **lu en entier** (12/11 → 17/11)
+> **Prochain chapitre** : Matrices (Exo7 Algèbre, chapitre 8), une fois les exercices m7-3 du pivot faits
 > **En cours** : les 43 exercices d'Ardoise (ch. 1 et 2, mini-exercices compris) : chacun une fois, refaire le lendemain ceux en orange/rouge, environ 2 séances, sans viser 100 %
 > **Chaque jour** : onglet Fiches d'Ardoise → « Révision du jour » (10-15 min, avant les exercices)
 > **Critère pour passer à la suite** : sortis seul au moins une fois : négation avec quantificateurs, contraposée/réciproque, récurrence complète, injective/surjective, image directe/réciproque, réciproque d'une bijection
@@ -35,6 +36,11 @@ tags: [capes]
 | 05/11/2026 | 1 h 02 | Algèbre 1 h 02 |
 
 ## Séances
+
+### 17/11/2026
+- **Vu** : fin du chapitre 7 (pivot de Gauss, systèmes échelonnés/réduits, opérations élémentaires, homogènes).
+- **Déposé dans Ardoise** : 10 exercices (§ 2 n° 3 en trois systèmes = les trois cas ; § 3 : refaire l'exemple du cours, n° 1 à 5) + paquet de fiches « pivot de Gauss » (19 fiches, 5 quiz).
+- **Fiches** : aucune révision depuis le 13/11 → du retard à rattraper avant les nouvelles.
 
 ### 13/11/2026
 - **Vu** : §1 Systèmes linéaires — repère (Oxy)/(Oxyz), droites et plans, les trois cas ; « infinité de solutions » ≠ même chose selon le **nombre de paramètres libres** (droite = 1, plan = 2).
