@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cercle trigonométrique interactif</title>
+<style>
+:root{--border:#aab7c5;--foreground:#192534;--muted-foreground:#687787;--viz-series-1:#1664bd;--viz-series-2:#b44714}
+body{margin:0;background:#fff;color:var(--foreground);font:17px/1.5 system-ui,sans-serif}
+section{max-width:620px;margin:24px auto;padding:0 18px}
+.form-label{display:block;font-weight:600}
+input[type=range]{display:block;width:100%;margin:12px 0;accent-color:#1664bd}
+.viz-row{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;font-variant-numeric:tabular-nums}
+svg{cursor:crosshair}
+</style></head><body>
+<section id="aiguille-mobile">
+<label class="form-label">Angle A · <output>30°</output><input class="form-range" type="range" min="0" max="360" value="30"></label>
+<svg viewBox="-150 -140 300 280" role="img" aria-label="Aiguille de longueur un et projections sur les axes" style="display:block;width:100%;max-width:420px;margin:auto;touch-action:none" fill="none">
+<circle r="108" stroke="var(--border)" stroke-width="2"/>
+<path d="M-122 0H122 M0 122V-122" stroke="var(--muted-foreground)"/>
+<g fill="var(--foreground)" font-size="12"><text x="128" y="4">x</text><text x="-3" y="-128">y</text><text x="-9" y="15">0</text><text x="106" y="16">1</text><text x="5" y="-106">1</text></g>
+<path class="guides" stroke="var(--muted-foreground)" stroke-dasharray="3 4"/>
+<path class="arc" stroke="var(--muted-foreground)" stroke-width="2"/>
+<line class="horizontal" stroke="var(--viz-series-1)" stroke-width="6"/>
+<line class="vertical" stroke="var(--viz-series-2)" stroke-width="6"/>
+<line class="needle" stroke="var(--foreground)" stroke-width="2.5"/>
+<circle class="tip" r="5" fill="var(--foreground)"/>
+</svg>
+<div class="viz-row tabular-nums" aria-live="polite">
+<span><b style="color:var(--viz-series-1)">━</b> Horizontal · cos A = <span class="cos"></span></span>
+<span><b style="color:var(--viz-series-2)">┃</b> Vertical · sin A = <span class="sin"></span></span>
+<span>Pente · tan A = <span class="tan"></span></span></div>
+</section>
+<script>
+(()=>{
+ const root=document.getElementById('aiguille-mobile');
+ const el=s=>root.querySelector(s);
+ const slider=el('input'), svg=el('svg');
+ const format=n=>Number(n.toFixed(3)).toLocaleString('fr-FR');
+ function end(selector,x,y){
+   el(selector).setAttribute('x2',x);el(selector).setAttribute('y2',y);
+ }
+ function draw(){
+   const angle=Number(slider.value), a=angle*Math.PI/180;
+   const c=Math.cos(a), s=Math.sin(a), x=108*c, y=-108*s;
+   end('.horizontal',x,0);end('.vertical',0,y);end('.needle',x,y);
+   el('.guides').setAttribute('d','M0 '+y+'H'+x+'V0');
+   el('.arc').setAttribute('d',angle===360?'M22 0a22 22 0 1 0 -44 0a22 22 0 1 0 44 0':'M22 0 A22 22 0 '+Number(angle>180)+' 0 '+22*c+' '+(-22*s));
+   el('.tip').setAttribute('cx',x);el('.tip').setAttribute('cy',y);
+   el('output').textContent=angle+'°';el('.cos').textContent=format(c);
+   el('.sin').textContent=format(s);el('.tan').textContent=Math.abs(c)<1e-10?'non définie':format(s/c);
+ }
+ function turn(event){
+   const p=new DOMPoint(event.clientX,event.clientY).matrixTransform(svg.getScreenCTM().inverse());
+   if(Math.hypot(p.x,p.y)<6)return;
+   slider.value=Math.round((Math.atan2(-p.y,p.x)*180/Math.PI+360)%360);
+   draw();
+ }
+ svg.addEventListener('pointerdown',event=>{svg.setPointerCapture(event.pointerId);turn(event)});
+ svg.addEventListener('pointermove',event=>{if(svg.hasPointerCapture(event.pointerId))turn(event)});
+ slider.addEventListener('input',draw);draw();
+})();
+</script>
+</body></html>
