@@ -8,8 +8,10 @@ tags: [capes]
 
 > [!note] Où reprendre
 > **Fichier** : [[30 - Cours gratuits/01 - Exo7 - Algèbre (cours L1).pdf|01 - Exo7 - Algèbre (cours L1)]]
-> **Position** : chapitres 1 et 2 lus en entier et réécrits dans le cahier (10/11) ; chapitre 7 Systèmes linéaires **lu en entier** (12/11 → 17/11)
-> **Prochain chapitre** : Matrices (Exo7 Algèbre, chapitre 8), une fois les exercices m7-3 du pivot faits
+> **Position** : chapitres 1 et 2 lus en entier et réécrits dans le cahier (10/11) ; chapitre 7 Systèmes linéaires **lu en entier** (12/11 → 17/11) ; chapitre 8 Matrices **lu en entier** (18/11)
+> **À faire d'abord** : exercices m7 (aucun corrigé dans Ardoise au 18/11) puis m8 ; fiches en retard depuis le 13/11
+> **Prochain chapitre** : L'espace vectoriel ℝⁿ (Exo7 Algèbre, chapitre 9, p. 123 du livre), **lu seulement dans les transports** (décision du 18/11)
+> **Au bureau (à partir du 18/11)** : uniquement les exercices des 4 chapitres vus (1, 2, 7, 8) ; pas de nouveau chapitre au bureau tant que ce n'est pas fait
 > **En cours** : les 43 exercices d'Ardoise (ch. 1 et 2, mini-exercices compris) : chacun une fois, refaire le lendemain ceux en orange/rouge, environ 2 séances, sans viser 100 %
 > **Chaque jour** : onglet Fiches d'Ardoise → « Révision du jour » (10-15 min, avant les exercices)
 > **Critère pour passer à la suite** : sortis seul au moins une fois : négation avec quantificateurs, contraposée/réciproque, récurrence complète, injective/surjective, image directe/réciproque, réciproque d'une bijection
@@ -36,6 +38,12 @@ tags: [capes]
 | 05/11/2026 | 1 h 02 | Algèbre 1 h 02 |
 
 ## Séances
+
+### 18/11/2026
+- **Vu** : chapitre 8 Matrices en entier (définitions, produit, inverse, méthode de Gauss (A | I), matrices élémentaires, triangulaires, transposée, trace, symétriques). Question sur 𝕂 dans Mₙ(𝕂) : 𝕂 = corps des coefficients (ℝ ou ℂ), 𝓜 = l'ensemble, pas une matrice.
+- **Déposé dans Ardoise** : 20 exercices m8 (tous les mini-exercices des § 1 à 6, corrigés vérifiés par calcul exact) + 3 paquets de fiches (§ 1-2 : 22 ; § 3-5 : 22 ; § 6 : 15 ; 9 quiz), envoyés sur le téléphone.
+- **Coquilles du livre** signalées dans m8-5-01 : systèmes 2 (deux lignes identiques, matrice non inversible) et 3 (pas de z, 4 équations pour 3 inconnues).
+- **Retards** : aucun exercice m7 corrigé dans Ardoise ; fiches pas révisées depuis le 13/11.
 
 ### 17/11/2026
 - **Vu** : fin du chapitre 7 (pivot de Gauss, systèmes échelonnés/réduits, opérations élémentaires, homogènes).
