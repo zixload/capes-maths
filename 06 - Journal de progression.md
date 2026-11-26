@@ -39,6 +39,12 @@ tags: [capes]
 
 ## Séances
 
+### 26/11 → 27/11/2026
+- **Fait seul, sur cahier** : chapitres d'exercices en cours, lecture du ch. 9 (ℝⁿ) ; gêne sur les **notations** du ch. 9 → lexique donné (→ vs ↦, Mat(f) à n lignes / p colonnes, eᵢ, ⟨u|v⟩).
+- **Créé** : note `07 - Entraînement sur les chapitres faits`, sujet d'entraînement n° 1 (3 h 30, avec corrigé) et recueil PDF de 122 pages (exercices d'Ardoise + fiches Exo7 21-26 + annales 2011-2021), dans `80 - Sujets d'entraînement`.
+- **Annale pas à pas commencée** : 2013 épreuve 2, problème 1 (parties A et B). Rappels lus et compris (suite de matrices convergente = chaque coefficient converge). **Reprendre à la question 1 de la partie A** ; question de vérification en attente : $B_n = \begin{pmatrix} 2 & 0 \\ n & 1 \end{pmatrix}$ converge-t-elle ?
+- **À revoir** : ordre des ensembles inversé (il a écrit ℂ ⊂ … ⊂ ℕ) et « appartient » au lieu de « est inclus » entre ensembles → **ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ ⊂ ℂ** ; $\in$ = élément, $\subset$ = ensemble ; une limite est un élément ($\ell \in \mathbb{C}$).
+
 ### 18/11/2026
 - **Vu** : chapitre 8 Matrices en entier (définitions, produit, inverse, méthode de Gauss (A | I), matrices élémentaires, triangulaires, transposée, trace, symétriques). Question sur 𝕂 dans Mₙ(𝕂) : 𝕂 = corps des coefficients (ℝ ou ℂ), 𝓜 = l'ensemble, pas une matrice.
 - **Déposé dans Ardoise** : 20 exercices m8 (tous les mini-exercices des § 1 à 6, corrigés vérifiés par calcul exact) + 3 paquets de fiches (§ 1-2 : 22 ; § 3-5 : 22 ; § 6 : 15 ; 9 quiz), envoyés sur le téléphone.

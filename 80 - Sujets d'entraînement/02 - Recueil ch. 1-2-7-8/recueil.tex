@@ -1,0 +1,2901 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[french]{babel}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{newunicodechar}
+\usepackage{pdfpages}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\setlist{itemsep=2pt,topsep=3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\small\thepage}
+\newcommand{\exo}[2]{\par\medskip\noindent\textbf{Exercice #1}\hfill{\small\hyperref[c-#2]{corrigé p.\,\pageref*{c-#2}}}\label{e-#2}\par\nopagebreak}
+
+\newunicodechar{✓}{\ensuremath{\checkmark}}
+\newunicodechar{·}{\textperiodcentered{}}
+\newunicodechar{…}{\ldots{}}
+\newunicodechar{×}{\ensuremath{\times}}
+\newunicodechar{→}{\ensuremath{\to}}
+\newunicodechar{↔}{\ensuremath{\leftrightarrow}}
+\newunicodechar{−}{\ensuremath{-}}
+\newunicodechar{≠}{\ensuremath{\neq}}
+\newunicodechar{⊂}{\ensuremath{\subset}}
+\newunicodechar{²}{\ensuremath{^2}}
+\newunicodechar{θ}{\ensuremath{\theta}}
+\newunicodechar{ᵀ}{\ensuremath{^{T}}}
+\newunicodechar{°}{\textsuperscript{o}}
+\newunicodechar{⟹}{\ensuremath{\Longrightarrow}}
+\newunicodechar{⟺}{\ensuremath{\Longleftrightarrow}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{∈}{\ensuremath{\in}}
+\newunicodechar{ℝ}{\ensuremath{\mathbb{R}}}
+\newunicodechar{ℕ}{\ensuremath{\mathbb{N}}}
+\newunicodechar{ℤ}{\ensuremath{\mathbb{Z}}}
+
+
+\begin{document}
+
+\begin{titlepage}\centering
+\vspace*{3cm}
+{\large\textsc{Capes externe de mathématiques}}\\[10pt]
+{\Huge\textbf{Recueil d'entraînement}}\\[14pt]
+{\Large ch.~1, ch.~2, ch.~7, ch.~8}\\[6pt]
+Logique et raisonnements · Ensembles et applications · Systèmes linéaires · Matrices\\[2cm]
+\begin{minipage}{0.8\textwidth}
+\textbf{Partie 1} --- Les 81 exercices d'Ardoise (mini-exercices du livre Exo7 et exercices complémentaires) : énoncés, puis corrigés détaillés à part.\par\medskip
+\textbf{Partie 2} --- Les fiches d'exercices Exo7 corrigées (indications et corrections à la fin de chaque fiche).\par\medskip
+\textbf{Partie 3} --- Les problèmes d'annales 2011-2021 dont certaines questions sont faisables maintenant (corrections : rapports du jury, dossier \emph{20 - Annales PDF}).
+\end{minipage}
+\vfill
+{\small Ordre conseillé : partie 1, puis 2, puis 3.}
+\end{titlepage}
+\tableofcontents
+\newpage
+
+
+\section{Exercices du livre (Ardoise) --- énoncés}
+
+\subsection{Chapitre 1 : Logique et raisonnements}
+
+\exo{1.1}{m1-1-01-ou-exclusif}
+
+\emph{Exo7, chapitre 1, mini-exercices du § 1, n° 1.}
+
+Écrire la table de vérité du « ou exclusif » (le « ou » de « fromage ou dessert » : l'un ou l'autre, mais pas les deux).
+
+
+\exo{1.2}{m1-1-02-non-p-et-q}
+
+\emph{Exo7, chapitre 1, mini-exercices du § 1, n° 2.}
+
+Écrire la table de vérité de « non $(P \text{ et } Q)$ ». Que remarquez-vous ?
+
+
+\exo{1.3}{m1-1-03-negation-implication}
+
+\emph{Exo7, chapitre 1, mini-exercices du § 1, n° 3.}
+
+Écrire la négation de « $P \Rightarrow Q$ ». Justifier.
+
+
+\exo{1.4}{m1-1-04-proposition-1}
+
+\emph{Exo7, chapitre 1, mini-exercices du § 1, n° 4.}
+
+Soient $P$, $Q$, $R$ trois assertions. Démontrer les équivalences de la Proposition 1 que le cours n'a pas démontrées :
+
+\begin{enumerate}
+\item $P \iff \text{non}(\text{non}(P))$
+\item $(P \text{ et } Q) \iff (Q \text{ et } P)$
+\item $(P \text{ ou } Q) \iff (Q \text{ ou } P)$
+\item $\text{non}(P \text{ ou } Q) \iff (\text{non } P) \text{ et } (\text{non } Q)$
+\item $P \text{ ou } (Q \text{ et } R) \iff (P \text{ ou } Q) \text{ et } (P \text{ ou } R)$
+\item $(P \Rightarrow Q) \iff (\text{non}(Q) \Rightarrow \text{non}(P))$
+\end{enumerate}
+
+\exo{1.5}{m1-1-05-negation-et-ou}
+
+\emph{Exo7, chapitre 1, mini-exercices du § 1, n° 5.}
+
+Écrire la négation de « $P \text{ et } (Q \text{ ou } R)$ ».
+
+
+\exo{1.6}{m1-1-06-quantificateurs-carre}
+
+\emph{Exo7, chapitre 1, mini-exercices du § 1, n° 6.}
+
+Écrire à l'aide des quantificateurs la phrase : « Pour tout nombre réel, son carré est positif ». Puis écrire sa négation.
+
+
+\exo{1.7}{m1-1-07-quantificateurs-deux-phrases}
+
+\emph{Exo7, chapitre 1, mini-exercices du § 1, n° 7.}
+
+Écrire à l'aide des quantificateurs, puis nier :
+
+\begin{enumerate}
+\item « Pour chaque réel, je peux trouver un entier relatif tel que leur produit soit strictement plus grand que 1. »
+\item « Pour tout entier $n$, il existe un unique réel $x$ tel que $\exp(x)$ égale $n$. »
+\end{enumerate}
+
+\exo{1.8}{m1-2-01-moyennes}
+
+\emph{Exo7, chapitre 1, mini-exercices du § 2, n° 1 (raisonnement direct).}
+
+Soient $a, b \in \mathbb{R}_+$. Montrer que si $a \leq b$, alors
+
+\[a \leq \frac{a+b}{2} \leq b \qquad \text{et} \qquad a \leq \sqrt{ab} \leq b.\]
+
+\exo{1.9}{m1-2-02-cas-par-cas}
+
+\emph{Exo7, chapitre 1, mini-exercices du § 2, n° 2 (cas par cas).}
+
+Montrer que pour tout $n \in \mathbb{N}$, $n(n+1)$ est divisible par $2$ (distinguer les $n$ pairs des $n$ impairs).
+
+
+\exo{1.10}{m1-2-03-racine-2-irrationnel}
+
+\emph{Exo7, chapitre 1, mini-exercices du § 2, n° 3 (contraposée ou absurde).}
+
+Soient $a, b \in \mathbb{Q}$. Montrer que si $b \neq 0$, alors $a + b\sqrt{2} \notin \mathbb{Q}$. (On utilisera que $\sqrt{2} \notin \mathbb{Q}$.)
+
+
+\exo{1.11}{m1-2-04-racine-n2-plus-1}
+
+\emph{Exo7, chapitre 1, mini-exercices du § 2, n° 4 (absurde).}
+
+Soit $n \in \mathbb{N}^*$. Montrer que $\sqrt{n^2 + 1}$ n'est pas un entier.
+
+
+\exo{1.12}{m1-2-05-contre-exemple}
+
+\emph{Exo7, chapitre 1, mini-exercices du § 2, n° 5 (contre-exemple).}
+
+Est-ce que pour tout $x \in \mathbb{R}$, on a $x < 2 \Rightarrow x^2 < 4$ ? Justifier.
+
+
+\exo{1.13}{m1-2-06-somme-entiers}
+
+\emph{Exo7, chapitre 1, mini-exercices du § 2, n° 6 (récurrence).}
+
+Montrer que pour tout $n \geq 1$ : $1 + 2 + \cdots + n = \dfrac{n(n+1)}{2}$.
+
+
+\exo{1.14}{m1-2-07-bernoulli}
+
+\emph{Exo7, chapitre 1, mini-exercices du § 2, n° 7 (récurrence).}
+
+Fixons un réel $x \geq 0$. Montrer que pour tout entier $n \geq 1$ : $(1 + x)^n \geq 1 + nx$.
+
+
+\paragraph{Exercices complémentaires}\mbox{}
+
+\exo{1.15}{ch1-01-reciproque-x-3}
+
+On sait que l'assertion « pour tout réel $x$, $x \geq 3 \Rightarrow x^2 \geq 9$ » est vraie.
+
+\begin{enumerate}
+\item Écrire sa \textbf{réciproque}.
+\item Cette réciproque est-elle vraie ? Justifier par une rédaction complète.
+\end{enumerate}
+
+\exo{1.16}{ch1-02-sin-theta}
+
+Montrer que l'assertion suivante est \textbf{fausse} :
+
+« Pour tout réel $\theta$, $\sin\theta = 0 \Rightarrow \theta = 0$. »
+
+
+\exo{1.17}{ch1-03-contraposee-n2-pair}
+
+Soit $n$ un entier naturel.
+
+\begin{enumerate}
+\item Écrire la \textbf{contraposée} de l'implication « si $n^2$ est pair, alors $n$ est pair ».
+\item Démontrer, par contraposition, que pour tout $n \in \mathbb{N}$ : si $n^2$ est pair, alors $n$ est pair.
+\end{enumerate}
+
+\exo{1.18}{ch1-04-preuve-x-moins-4}
+
+Montrer que pour tout réel $x$ :
+
+\[x \in \left]-\infty, -4\right[ \implies x^2 + 3x - 4 > 0.\]
+Rédiger avec le modèle « Soit $x$… Supposons… donc… ».
+
+
+\exo{1.19}{ch1-05-recurrence-3n}
+
+Montrer par récurrence que pour tout $n \in \mathbb{N}$ : $3^n > n$.
+
+Écrire les trois étapes (initialisation, hérédité, conclusion).
+
+
+\subsection{Chapitre 2 : Ensembles et applications}
+
+\exo{2.1}{m2-1-01-a-different-de-b}
+
+\emph{Exo7, chapitre 2, mini-exercices du § 1, n° 1.}
+
+En utilisant les définitions, montrer : $A \neq B$ si et seulement s'il existe $a \in A \setminus B$ ou $b \in B \setminus A$.
+
+
+\exo{2.2}{m2-1-02-parties}
+
+\emph{Exo7, chapitre 2, mini-exercices du § 1, n° 2.}
+
+Énumérer $\mathcal{P}(\{1, 2, 3, 4\})$, l'ensemble des parties de $\{1, 2, 3, 4\}$.
+
+
+\exo{2.3}{m2-1-03-distributivite-morgan}
+
+\emph{Exo7, chapitre 2, mini-exercices du § 1, n° 3.}
+
+Soient $A, B, C$ des parties d'un ensemble $E$. Montrer :
+
+\begin{enumerate}
+\item $A \cup (B \cap C) = (A \cup B) \cap (A \cup C)$ ;
+\item $\complement(A \cap B) = \complement A \cup \complement B$ (complémentaires dans $E$).
+\end{enumerate}
+
+\exo{2.4}{m2-1-04-produit-cartesien}
+
+\emph{Exo7, chapitre 2, mini-exercices du § 1, n° 4.}
+
+Énumérer $\{1, 2, 3\} \times \{1, 2, 3, 4\}$.
+
+
+\exo{2.5}{m2-1-05-parties-du-plan}
+
+\emph{Exo7, chapitre 2, mini-exercices du § 1, n° 5.}
+
+Représenter les sous-ensembles de $\mathbb{R}^2$ suivants :
+
+\begin{enumerate}
+\item $\big(\left]0, 1\right[ \cup \left[2, 3\right[\big) \times [-1, 1]$ ;
+\item $\big(\mathbb{R} \setminus (\left]0, 1\right[ \cup \left[2, 3\right[)\big) \times \big((\mathbb{R} \setminus [-1, 1]) \cap [0, 2]\big)$.
+\end{enumerate}
+Faire le dessin dans ton cahier et préciser quels bords sont inclus.
+
+
+\exo{2.6}{m2-2-01-negation-egalite-applications}
+
+\emph{Exo7, chapitre 2, mini-exercices du § 2, n° 1.}
+
+Pour deux applications $f, g : E \to F$, quelle est la négation de $f = g$ ?
+
+
+\exo{2.7}{m2-2-02-graphe-4-sur-n-plus-1}
+
+\emph{Exo7, chapitre 2, mini-exercices du § 2, n° 2.}
+
+Représenter le graphe de $f : \mathbb{N} \to \mathbb{R}$ définie par $f(n) = \dfrac{4}{n+1}$.
+
+Écrire $\Gamma_f$, calculer les premiers points, puis faire le dessin dans ton cahier.
+
+
+\exo{2.8}{m2-2-03-composition}
+
+\emph{Exo7, chapitre 2, mini-exercices du § 2, n° 3.}
+
+Soient $f, g, h : \mathbb{R} \to \mathbb{R}$ définies par
+
+\[f(x) = x^2, \qquad g(x) = 2x + 1, \qquad h(x) = x^3 - 1.\]
+\begin{enumerate}
+\item Calculer $f \circ (g \circ h)(x)$ pour tout réel $x$.
+\item Calculer $(f \circ g) \circ h(x)$ pour tout réel $x$.
+\item Que constate-t-on ?
+\end{enumerate}
+
+\exo{2.9}{m2-2-04-images-carre}
+
+\emph{Exo7, chapitre 2, mini-exercices du § 2, n° 4.}
+
+Pour la fonction $f : \mathbb{R} \to \mathbb{R}$ définie par $f(x) = x^2$, représenter et calculer :
+
+$f(\left[0, 1\right[)$, $\ f(\mathbb{R})$, $\ f(\left]-1, 2\right[)$, $\ f^{-1}(\left[1, 2\right[)$, $\ f^{-1}([-1, 1])$, $\ f^{-1}(\{3\})$, $\ f^{-1}(\mathbb{R} \setminus \mathbb{N})$.
+
+
+\exo{2.10}{m2-3-01-injective-surjective}
+
+\emph{Exo7, chapitre 2, mini-exercices du § 3, n° 1.}
+
+Les fonctions suivantes sont-elles injectives, surjectives, bijectives ? Justifier.
+
+\begin{enumerate}
+\item $f_1 : \mathbb{R} \to [0, +\infty[$, $x \mapsto x^2$.
+\item $f_2 : [0, +\infty[ \to [0, +\infty[$, $x \mapsto x^2$.
+\item $f_3 : \mathbb{N} \to \mathbb{N}$, $x \mapsto x^2$.
+\item $f_4 : \mathbb{Z} \to \mathbb{Z}$, $x \mapsto x - 7$.
+\item $f_5 : \mathbb{R} \to [0, +\infty[$, $x \mapsto |x|$.
+\end{enumerate}
+
+\exo{2.11}{m2-3-02-bijection-reciproque}
+
+\emph{Exo7, chapitre 2, mini-exercices du § 3, n° 2.}
+
+Montrer que la fonction $f : \left]1, +\infty\right[ \to \left]0, +\infty\right[$ définie par $f(x) = \dfrac{1}{x - 1}$ est bijective. Calculer sa bijection réciproque.
+
+
+\exo{2.12}{m2-4-01-injections-n-dans-n-plus-1}
+
+\emph{Exo7, chapitre 2, mini-exercices du § 4, n° 1.}
+
+Combien y a-t-il d'applications injectives d'un ensemble à $n$ éléments dans un ensemble à $n + 1$ éléments ?
+
+
+\exo{2.13}{m2-4-02-surjections-n-plus-1-sur-n}
+
+\emph{Exo7, chapitre 2, mini-exercices du § 4, n° 2.}
+
+Combien y a-t-il d'applications surjectives d'un ensemble à $n + 1$ éléments dans un ensemble à $n$ éléments ?
+
+
+\exo{2.14}{m2-4-03-cinq-cartes}
+
+\emph{Exo7, chapitre 2, mini-exercices du § 4, n° 3.}
+
+Calculer le nombre de façons de choisir 5 cartes dans un jeu de 32 cartes.
+
+
+\exo{2.15}{m2-4-04-listes-k-elements}
+
+\emph{Exo7, chapitre 2, mini-exercices du § 4, n° 4.}
+
+Calculer le nombre de listes à $k$ éléments dans un ensemble à $n$ éléments (les listes sont ordonnées : par exemple $(1, 2, 3) \neq (1, 3, 2)$).
+
+
+\exo{2.16}{m2-4-05-developper-binome}
+
+\emph{Exo7, chapitre 2, mini-exercices du § 4, n° 5.}
+
+Développer $(a - b)^4$ et $(a + b)^5$.
+
+
+\exo{2.17}{m2-4-06-parties-paires-impaires}
+
+\emph{Exo7, chapitre 2, mini-exercices du § 4, n° 6.}
+
+Que donne la formule du binôme pour $a = -1$, $b = +1$ ? En déduire que dans un ensemble à $n$ éléments il y a autant de parties de cardinal pair que de cardinal impair.
+
+
+\exo{2.18}{m2-5-01-relation-2x-plus-y}
+
+\emph{Exo7, chapitre 2, mini-exercices du § 5, n° 1.}
+
+Montrer que la relation définie sur $\mathbb{N}$ par
+
+\[x \,\mathcal{R}\, y \iff \frac{2x + y}{3} \in \mathbb{N}\]
+est une relation d'équivalence. Montrer qu'il y a 3 classes d'équivalence.
+
+
+\exo{2.19}{m2-5-02-relation-plan-droites}
+
+\emph{Exo7, chapitre 2, mini-exercices du § 5, n° 2.}
+
+Dans $\mathbb{R}^2$, montrer que la relation définie par
+
+\[(x, y) \,\mathcal{R}\, (x', y') \iff x + y' = x' + y\]
+est une relation d'équivalence. Montrer que deux points $(x, y)$ et $(x', y')$ sont dans une même classe si et seulement s'ils appartiennent à une même droite dont vous déterminerez la direction.
+
+
+\exo{2.20}{m2-5-03-tables-z6z}
+
+\emph{Exo7, chapitre 2, mini-exercices du § 5, n° 3 (première partie).}
+
+On définit une addition sur $\mathbb{Z}/n\mathbb{Z}$ par $\overline{p} + \overline{q} = \overline{p + q}$. Calculer la table d'addition dans $\mathbb{Z}/6\mathbb{Z}$ (c'est-à-dire toutes les sommes $\overline{p} + \overline{q}$ pour $\overline{p}, \overline{q} \in \mathbb{Z}/6\mathbb{Z}$). Même chose avec la multiplication $\overline{p} \times \overline{q} = \overline{p \times q}$.
+
+\emph{Conseil : sur ton cahier puis photo, c'est plus confortable qu'à la souris.}
+
+
+\exo{2.21}{m2-5-04-tables-z5z-z8z}
+
+\emph{Exo7, chapitre 2, mini-exercices du § 5, n° 3 (suite).}
+
+Mêmes questions que pour $\mathbb{Z}/6\mathbb{Z}$ avec $\mathbb{Z}/5\mathbb{Z}$, puis $\mathbb{Z}/8\mathbb{Z}$ : calculer la table d'addition $\overline{p} + \overline{q} = \overline{p + q}$ et la table de multiplication $\overline{p} \times \overline{q} = \overline{p \times q}$.
+
+\emph{Conseil : sur ton cahier puis photo, c'est plus confortable qu'à la souris.}
+
+
+\paragraph{Exercices complémentaires}\mbox{}
+
+\exo{2.22}{ch2-01-graphe-2x-plus-1}
+
+Soit $f : \mathbb{R} \to \mathbb{R}$ définie par $f(x) = 2x + 1$.
+
+\begin{enumerate}
+\item Le couple $(1, 3)$ appartient-il au graphe $\Gamma_f$ ? Et le couple $(0, 0)$ ? Justifier.
+\item Écrire $\Gamma_f$ comme un ensemble. De quel ensemble est-il une partie ?
+\end{enumerate}
+
+\exo{2.23}{ch2-03-image-directe-carre}
+
+Soit $f : \mathbb{R} \to \mathbb{R}$ définie par $f(x) = x^2$.
+
+\begin{enumerate}
+\item Déterminer $f([1, 3])$.
+\item Déterminer $f([-2, 1])$. Attention au piège.
+\end{enumerate}
+Justifier chaque réponse.
+
+
+\exo{2.24}{ch2-04-cardinal-union}
+
+Soient $A = \{1, 2, 3, 4, 5, 6\}$ et $B = \{2, 4, 6, 8, 10\}$.
+
+\begin{enumerate}
+\item Déterminer $A \cap B$ et son cardinal.
+\item Calculer $\operatorname{Card}(A \cup B)$ avec la formule du cours.
+\item Vérifier en écrivant $A \cup B$ en extension.
+\end{enumerate}
+
+\subsection{Chapitre 7 : Systèmes linéaires}
+
+\exo{7.1}{m7-1-01-systeme-trois-methodes}
+
+\emph{Exo7, chapitre 7, mini-exercices du § 1, n° 1 (premier système).}
+
+Tracer les droites d'équations $x - 2y = -1$ et $-x + 3y = 3$, puis résoudre le système
+
+\[\begin{cases} x - 2y = -1 \\ -x + 3y = 3 \end{cases}\]
+de trois façons différentes : par substitution, par la méthode de Cramer, puis avec l'inverse d'une matrice.
+
+
+\exo{7.2}{m7-1-02-systeme-solution-fractionnaire}
+
+\emph{Exo7, chapitre 7, mini-exercices du § 1, n° 1 (second système).}
+
+Tracer les droites d'équations $2x - y = 4$ et $3x + 3y = -5$, puis résoudre le système
+
+\[\begin{cases} 2x - y = 4 \\ 3x + 3y = -5 \end{cases}\]
+par substitution, par la méthode de Cramer, puis avec l'inverse d'une matrice.
+
+
+\exo{7.3}{m7-1-03-parametre-t-carre}
+
+\emph{Exo7, chapitre 7, mini-exercices du § 1, n° 2.}
+
+Résoudre, suivant la valeur du paramètre $t \in \mathbb{R}$ :
+
+\[\begin{cases} 2x - y = t^2 \\ 4x - 3y = t \end{cases}\]
+
+\exo{7.4}{m7-1-04-discuter-parametre-a}
+
+\emph{Exo7, chapitre 7, mini-exercices du § 1, n° 3 (premier système).}
+
+Discuter et résoudre suivant la valeur du paramètre $t \in \mathbb{R}$ :
+
+\[\begin{cases} (t - 1)x + y = 1 \\ 2x + t y = -1 \end{cases}\]
+
+\exo{7.5}{m7-1-05-discuter-parametre-b}
+
+\emph{Exo7, chapitre 7, mini-exercices du § 1, n° 3 (second système).}
+
+Discuter et résoudre suivant la valeur du paramètre $t \in \mathbb{R}$ :
+
+\[\begin{cases} t x - y = 1 \\ x + (t - 2) y = -1 \end{cases}\]
+
+\exo{7.6}{m7-2-01-construire-systemes-4x3}
+
+\emph{Exo7, chapitre 7, mini-exercices du § 2, n° 1.}
+
+Écrire un système linéaire de 4 équations et 3 inconnues qui n'a aucune solution. Idem avec une infinité de solutions. Idem avec une solution unique. Justifier à chaque fois.
+
+
+\exo{7.7}{m7-2-02-systeme-n-equations-cascade}
+
+\emph{Exo7, chapitre 7, mini-exercices du § 2, n° 2.}
+
+Soit $n \geqslant 2$. Résoudre le système à $n$ équations et $n$ inconnues $x_1, \dots, x_n$ dont les équations sont
+
+\[(L_i) : x_i - x_{i+1} = 1 \quad \text{pour } i = 1, \dots, n - 1, \qquad\text{et}\qquad (L_n) : x_n = 1.\]
+
+\exo{7.8}{m7-2-04-trois-systemes-a}
+
+\emph{Exo7, chapitre 7, mini-exercices du § 2, n° 3 (premier système).}
+
+Résoudre le système
+
+\[\begin{cases} x_1 + 2x_2 + 3x_3 + 4x_4 = 0 \\ \phantom{x_1 + {}} x_2 + 2x_3 + 3x_4 = 9 \\ \phantom{x_1 + x_2 + {}} x_3 + 2x_4 = 0 \end{cases}\]
+et donner l'ensemble des solutions.
+
+
+\exo{7.9}{m7-2-05-trois-systemes-b}
+
+\emph{Exo7, chapitre 7, mini-exercices du § 2, n° 3 (deuxième système).}
+
+Résoudre par la méthode du pivot de Gauss :
+
+\[\begin{cases} x_1 + 2x_2 + 3x_3 = 1 \\ x_1 + x_2 + x_3 = 2 \\ x_1 - x_2 + x_3 = 3 \end{cases}\]
+
+\exo{7.10}{m7-2-06-trois-systemes-c}
+
+\emph{Exo7, chapitre 7, mini-exercices du § 2, n° 3 (troisième système).}
+
+Résoudre :
+
+\[\begin{cases} x_1 + x_2 = 1 \\ x_2 + x_3 = 2 \\ x_3 + x_4 = 3 \\ x_1 + 2x_2 + 2x_3 + x_4 = 0 \end{cases}\]
+
+\exo{7.11}{m7-2-03-homogene-infinite}
+
+\emph{Exo7, chapitre 7, mini-exercices du § 2, n° 4.}
+
+Montrer que si un système linéaire homogène a une solution $(x_1, \dots, x_p) \neq (0, \dots, 0)$, alors il admet une infinité de solutions.
+
+
+\exo{7.12}{m7-3-01-refaire-exemple-pivot}
+
+\emph{Exo7, chapitre 7, § 3.3 (l'exemple du cours, à refaire sans regarder).}
+
+Résoudre par la méthode du pivot de Gauss, en écrivant chaque opération élémentaire :
+
+\[\begin{cases} \phantom{x_1} - x_2 + 2x_3 + 13x_4 = 5 \\ x_1 - 2x_2 + 3x_3 + 17x_4 = 4 \\ -x_1 + 3x_2 - 3x_3 - 20x_4 = -1 \end{cases}\]
+Aller jusqu'à la forme échelonnée \textbf{réduite}, puis donner l'ensemble des solutions.
+
+
+\exo{7.13}{m7-3-02-ecrire-systemes-echelonnes}
+
+\emph{Exo7, chapitre 7, mini-exercices du § 3, n° 1.}
+
+Écrire un système linéaire à 4 équations et 5 inconnues qui soit échelonné mais pas réduit. Idem avec échelonné, non réduit, dont tous les coefficients sont 0 ou $+1$. Idem avec échelonné et réduit. Justifier à chaque fois.
+
+
+\exo{7.14}{m7-3-03-resoudre-echelonnes}
+
+\emph{Exo7, chapitre 7, mini-exercices du § 3, n° 2.}
+
+Résoudre les systèmes échelonnés suivants :
+
+\[\text{(a)}\ \begin{cases} 2x_1 - x_2 + x_4 = 1 \\ x_2 + x_3 - 2x_4 = 3 \\ 2x_3 + x_4 = 4 \\ x_4 = -2 \end{cases} \qquad \text{(b)}\ \begin{cases} x_1 + x_2 + x_4 = 0 \\ x_2 + x_3 = 0 \\ 2x_3 + x_4 = 0 \end{cases} \qquad \text{(c)}\ \begin{cases} x_1 + 2x_2 + x_4 = 0 \\ 2x_3 - 3x_4 = 0 \end{cases}\]
+
+\exo{7.15}{m7-3-04-operation-inverse}
+
+\emph{Exo7, chapitre 7, mini-exercices du § 3, n° 3.}
+
+Si l'on passe d'un système $(S)$ par une des trois opérations élémentaires à un système $(S')$, quelle opération permet de passer de $(S')$ à $(S)$ ? Traiter les trois opérations, et expliquer ce que cela entraîne pour les solutions de $(S)$ et $(S')$.
+
+
+\exo{7.16}{m7-3-05-pivot-3x3}
+
+\emph{Exo7, chapitre 7, mini-exercices du § 3, n° 4 (premier système).}
+
+Résoudre par la méthode du pivot de Gauss :
+
+\[\begin{cases} 2x + y + z = 3 \\ x - y + 3z = 8 \\ x + 2y - z = -3 \end{cases}\]
+
+\exo{7.17}{m7-3-06-pivot-3x4}
+
+\emph{Exo7, chapitre 7, mini-exercices du § 3, n° 4 (second système).}
+
+Résoudre par la méthode du pivot de Gauss :
+
+\[\begin{cases} 2x_1 + 4x_2 - 6x_3 - 2x_4 = 2 \\ 3x_1 + 6x_2 - 7x_3 + 4x_4 = 2 \\ 5x_1 + 10x_2 - 11x_3 + 6x_4 = 3 \end{cases}\]
+
+\exo{7.18}{m7-3-07-discuter-a-b}
+
+\emph{Exo7, chapitre 7, mini-exercices du § 3, n° 5.}
+
+Résoudre le système suivant, selon les valeurs de $a, b \in \mathbb{R}$ :
+
+\[\begin{cases} x + y - z = a \\ -x + 2z = b \\ 2y + 2z = 4 \end{cases}\]
+
+\subsection{Chapitre 8 : Matrices}
+
+\exo{8.1}{m8-1-01-sommes-de-matrices}
+
+\emph{Exo7, chapitre 8, mini-exercices du § 1, n° 1.}
+
+Soient
+
+\[A = \begin{pmatrix} -7 & 2 \\ 0 & -1 \\ 1 & -4 \end{pmatrix},\quad B = \begin{pmatrix} 1 & 2 & 3 \\ 2 & 3 & 1 \\ 3 & 2 & 1 \end{pmatrix},\quad C = \begin{pmatrix} 21 & -6 \\ 0 & 3 \\ -3 & 12 \end{pmatrix},\quad D = \frac{1}{2}\begin{pmatrix} 1 & 0 & 1 \\ 0 & 1 & 0 \\ 1 & 1 & 1 \end{pmatrix},\quad E = \begin{pmatrix} 1 & 2 \\ -3 & 0 \\ -8 & 6 \end{pmatrix}.\]
+\begin{enumerate}
+\item Calculer toutes les sommes possibles de deux de ces matrices.
+\item Calculer $3A + 2C$ et $5B - 4D$.
+\item Trouver $\alpha$ tel que $A - \alpha C$ soit la matrice nulle.
+\end{enumerate}
+
+\exo{8.2}{m8-1-02-regles-de-calcul}
+
+\emph{Exo7, chapitre 8, mini-exercices du § 1, n° 2 et 3.}
+
+Soient $A, B \in M_{n,p}(\mathbb{K})$ et $\alpha, \beta \in \mathbb{K}$.
+
+\begin{enumerate}
+\item Montrer que si $A + B = A$, alors $B$ est la matrice nulle.
+\item Que vaut $0 \cdot A$ ? et $1 \cdot A$ ?
+\item Justifier : $\alpha(\beta A) = (\alpha\beta)A$.
+\item Justifier : $nA = A + A + \cdots + A$ ($n$ fois $A$), pour $n \in \mathbb{N}^*$.
+\end{enumerate}
+
+\exo{8.3}{m8-2-01-produits-possibles}
+
+\emph{Exo7, chapitre 8, mini-exercices du § 2, n° 1.}
+
+Soient
+
+\[A = \begin{pmatrix} 0 & 2 & -2 \\ 6 & -4 & 0 \end{pmatrix},\quad B = \begin{pmatrix} 2 & 1 & 0 \\ 0 & 1 & 0 \\ 2 & -2 & -3 \end{pmatrix},\quad C = \begin{pmatrix} 8 & 2 \\ -3 & 2 \\ -5 & 5 \end{pmatrix},\quad D = \begin{pmatrix} 5 \\ 2 \\ -1 \end{pmatrix},\quad E = \begin{pmatrix} x & y & z \end{pmatrix}.\]
+Quels produits de deux de ces matrices sont possibles ? Les calculer.
+
+
+\exo{8.4}{m8-2-02-carres-et-produits}
+
+\emph{Exo7, chapitre 8, mini-exercices du § 2, n° 2.}
+
+Soient $A = \begin{pmatrix} 0 & 0 & 1 \\ 0 & 1 & 0 \\ 1 & 1 & 2 \end{pmatrix}$ et $B = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 0 & 2 \\ 1 & -1 & 0 \end{pmatrix}$. Calculer $A^2$, $B^2$, $AB$ et $BA$.
+
+
+\exo{8.5}{m8-2-03-puissances-binome}
+
+\emph{Exo7, chapitre 8, mini-exercices du § 2, n° 3.}
+
+Soient $A = \begin{pmatrix} 2 & 0 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 2 \end{pmatrix}$ et $B = \begin{pmatrix} 0 & 0 & 0 \\ 2 & 0 & 0 \\ 3 & 1 & 0 \end{pmatrix}$.
+
+\begin{enumerate}
+\item Calculer $A^p$ et $B^p$ pour tout $p \geqslant 0$.
+\item Montrer que $AB = BA$.
+\item Calculer $(A + B)^p$.
+\end{enumerate}
+
+\exo{8.6}{m8-3-01-inverses-et-produits}
+
+\emph{Exo7, chapitre 8, mini-exercices du § 3, n° 1.}
+
+Soient $A = \begin{pmatrix} -1 & -2 \\ 3 & 4 \end{pmatrix}$ et $B = \begin{pmatrix} 2 & 1 \\ 5 & 3 \end{pmatrix}$. Calculer $A^{-1}$, $B^{-1}$, $(AB)^{-1}$, $(BA)^{-1}$, $A^{-2}$.
+
+
+\exo{8.7}{m8-3-02-inverse-3x3-systeme}
+
+\emph{Exo7, chapitre 8, mini-exercices du § 3, n° 2.}
+
+Calculer l'inverse de $A = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 2 & 0 \\ 1 & 0 & 3 \end{pmatrix}$.
+
+
+\exo{8.8}{m8-3-03-inverse-sans-calcul}
+
+\emph{Exo7, chapitre 8, mini-exercices du § 3, n° 3.}
+
+Soit $A = \begin{pmatrix} -1 & -2 & 0 \\ 2 & 3 & 0 \\ 0 & 0 & 1 \end{pmatrix}$. Calculer $2A - A^2$. Sans calculs, en déduire $A^{-1}$.
+
+
+\exo{8.9}{m8-4-01-inverses-2x2}
+
+\emph{Exo7, chapitre 8, mini-exercices du § 4, n° 1.}
+
+Si possible, calculer l'inverse des matrices :
+
+\[\begin{pmatrix} 3 & 1 \\ 7 & 2 \end{pmatrix},\qquad \begin{pmatrix} 2 & -3 \\ -5 & 4 \end{pmatrix},\qquad \begin{pmatrix} 0 & 2 \\ 3 & 0 \end{pmatrix},\qquad \begin{pmatrix} \alpha + 1 & 1 \\ 2 & \alpha \end{pmatrix}.\]
+
+\exo{8.10}{m8-4-02-inverse-rotation}
+
+\emph{Exo7, chapitre 8, mini-exercices du § 4, n° 2.}
+
+Soit $A(\theta) = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}$. Calculer $A(\theta)^{-1}$.
+
+
+\exo{8.11}{m8-4-03-inverses-3x3-gauss}
+
+\emph{Exo7, chapitre 8, mini-exercices du § 4, n° 3 (deux premières matrices).}
+
+Calculer l'inverse des matrices
+
+\[A = \begin{pmatrix} 1 & 3 & 0 \\ 2 & 1 & -1 \\ -2 & 1 & 1 \end{pmatrix} \qquad\text{et}\qquad B = \begin{pmatrix} 2 & -2 & 1 \\ 3 & 0 & 5 \\ 1 & 1 & 2 \end{pmatrix}.\]
+
+\exo{8.12}{m8-4-04-inverses-4x4}
+
+\emph{Exo7, chapitre 8, mini-exercices du § 4, n° 3 (troisième et quatrième matrices).}
+
+Calculer l'inverse des matrices
+
+\[C = \begin{pmatrix} 1 & 0 & 1 & 0 \\ 0 & 2 & -2 & 0 \\ -1 & 2 & 0 & 1 \\ 0 & 2 & 1 & 3 \end{pmatrix} \qquad\text{et}\qquad D = \begin{pmatrix} 2 & 1 & 1 & 1 \\ 1 & 0 & 0 & 1 \\ 0 & 1 & -1 & 2 \\ 0 & 1 & 1 & 0 \end{pmatrix}.\]
+
+\exo{8.13}{m8-4-05-inverse-5x5-blocs}
+
+\emph{Exo7, chapitre 8, mini-exercices du § 4, n° 3 (dernière matrice).}
+
+Calculer l'inverse de
+
+\[E = \begin{pmatrix} 1 & 1 & 1 & 0 & 0 \\ 0 & 1 & 2 & 0 & 0 \\ -1 & 1 & 2 & 0 & 0 \\ 0 & 0 & 0 & 2 & 1 \\ 0 & 0 & 0 & 5 & 3 \end{pmatrix}.\]
+
+\exo{8.14}{m8-5-01-systemes-forme-matricielle}
+
+\emph{Exo7, chapitre 8, mini-exercices du § 5, n° 1.}
+
+Écrire les systèmes suivants sous la forme $AX = B$, puis les résoudre en inversant la matrice $A$ \textbf{quand c'est possible}. Si ça ne l'est pas, expliquer pourquoi et résoudre autrement.
+
+\[\text{(1)}\ \begin{cases} 2x + 4y = 7 \\ -2x + 3y = -14 \end{cases} \qquad \text{(2)}\ \begin{cases} x + z = 1 \\ -2y + 3z = 1 \\ x + z = 1 \end{cases} \qquad \text{(3)}\ \begin{cases} x + t = \alpha \\ x - 2y = \beta \\ x + y + t = 2 \\ y + t = 4 \end{cases}\]
+
+\exo{8.15}{m8-5-02-matrices-elementaires}
+
+\emph{Exo7, chapitre 8, mini-exercices du § 5, n° 2.}
+
+\begin{enumerate}
+\item Écrire les matrices $4 \times 4$ correspondant aux opérations élémentaires $L_2 \leftarrow \frac13 L_2$, $L_3 \leftarrow L_3 - \frac14 L_2$, $L_1 \leftrightarrow L_4$.
+\item Sans calculs, écrire leurs inverses.
+\item Écrire la matrice $4 \times 4$ de l'opération $L_1 \leftarrow L_1 - 2L_3 + 3L_4$.
+\end{enumerate}
+
+\exo{8.16}{m8-5-03-echelonnee-reduite}
+
+\emph{Exo7, chapitre 8, mini-exercices du § 5, n° 3.}
+
+Écrire les matrices suivantes sous forme échelonnée, puis échelonnée réduite :
+
+\[M_1 = \begin{pmatrix} 1 & 2 & 3 \\ 1 & 4 & 0 \\ -2 & -2 & -3 \end{pmatrix},\qquad M_2 = \begin{pmatrix} 1 & 0 & 2 \\ 1 & -1 & 1 \\ 2 & -2 & 3 \end{pmatrix},\qquad M_3 = \begin{pmatrix} 2 & 0 & -2 & 0 \\ 0 & -1 & 1 & 0 \\ 1 & -2 & 1 & 4 \\ -1 & 2 & -1 & -2 \end{pmatrix}.\]
+
+\exo{8.17}{m8-6-01-triangulaires}
+
+\emph{Exo7, chapitre 8, mini-exercices du § 6, n° 1 et 2.}
+
+Soient $A, B \in M_n(\mathbb{K})$.
+
+\begin{enumerate}
+\item Montrer que si $A$ et $B$ sont triangulaires supérieures, alors $A + B$ l'est aussi. Montrer que c'est aussi vrai pour $AB$.
+\item Montrer que si $A$ est triangulaire supérieure, alors $A^T$ est triangulaire inférieure. Et si $A$ est diagonale ?
+\end{enumerate}
+
+\exo{8.18}{m8-6-02-transposee-et-trace}
+
+\emph{Exo7, chapitre 8, mini-exercices du § 6, n° 3 et 4.}
+
+\begin{enumerate}
+\item Soit $A = \begin{pmatrix} x_1 \\ x_2 \\ \vdots \\ x_n \end{pmatrix}$. Calculer $A^T A$, puis $A A^T$.
+\item Soit $A = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$. Calculer $\operatorname{tr}(A A^T)$.
+\end{enumerate}
+
+\exo{8.19}{m8-6-03-inverse-symetrique}
+
+\emph{Exo7, chapitre 8, mini-exercices du § 6, n° 5.}
+
+Soit $A$ une matrice $2 \times 2$ inversible. Montrer que si $A$ est symétrique, alors $A^{-1}$ aussi. Et si $A$ est antisymétrique ?
+
+
+\exo{8.20}{m8-6-04-unicite-decomposition}
+
+\emph{Exo7, chapitre 8, mini-exercices du § 6, n° 6.}
+
+Le cours montre que toute matrice carrée $A$ s'écrit $A = S + T$ avec $S$ symétrique et $T$ antisymétrique (exemple 24). Montrer que cette décomposition est \textbf{unique}.
+
+
+\newpage\section{Exercices du livre (Ardoise) --- corrigés}
+
+\subsection{Chapitre 1 : Logique et raisonnements}
+
+\par\medskip\noindent\textbf{Exercice 1.1} --- Table de vérité du « ou exclusif »\hfill{\small\hyperref[e-m1-1-01-ou-exclusif]{énoncé p.\,\pageref*{e-m1-1-01-ou-exclusif}}}\label{c-m1-1-01-ou-exclusif}\par\nopagebreak
+
+Le « ou exclusif » de $P$ et $Q$ est vrai quand \textbf{exactement une} des deux assertions est vraie.
+
+\begin{center}
+\begin{tabular}{|c|c|c|}
+\hline
+$P$ & $Q$ & $P$ ou exclusif $Q$ \\ \hline\hline
+V & V & F \\ \hline
+V & F & V \\ \hline
+F & V & V \\ \hline
+F & F & F \\ \hline
+\end{tabular}
+\end{center}
+Il diffère du « ou » mathématique (inclusif) uniquement sur la première ligne. On peut l'écrire « $(P \text{ ou } Q)$ et non$(P \text{ et } Q)$ ».
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Les quatre lignes doivent y être, dans un ordre clair.
+\item Bien distinguer du « ou » inclusif des maths, qui est vrai sur la première ligne.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 1.2} --- Table de vérité de « non (P et Q) »\hfill{\small\hyperref[e-m1-1-02-non-p-et-q]{énoncé p.\,\pageref*{e-m1-1-02-non-p-et-q}}}\label{c-m1-1-02-non-p-et-q}\par\nopagebreak
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|}
+\hline
+$P$ & $Q$ & $P$ et $Q$ & non $(P$ et $Q)$ \\ \hline\hline
+V & V & V & F \\ \hline
+V & F & F & V \\ \hline
+F & V & F & V \\ \hline
+F & F & F & V \\ \hline
+\end{tabular}
+\end{center}
+On remarque que c'est exactement la table de « $(\text{non } P)$ ou $(\text{non } Q)$ » : faux seulement quand $P$ et $Q$ sont vraies. C'est une \textbf{loi de Morgan} : non$(P$ et $Q) \iff (\text{non } P)$ ou $(\text{non } Q)$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Passer par la colonne intermédiaire « $P$ et $Q$ ».
+\item Formuler la remarque comme une équivalence (même table), pas seulement « c'est l'inverse ».
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 1.3} --- Négation de « $P \Rightarrow Q$ »\hfill{\small\hyperref[e-m1-1-03-negation-implication]{énoncé p.\,\pageref*{e-m1-1-03-negation-implication}}}\label{c-m1-1-03-negation-implication}\par\nopagebreak
+
+Par définition, $P \Rightarrow Q$ est équivalente à « $(\text{non } P)$ ou $Q$ ».
+
+Sa négation est donc non$\big((\text{non } P) \text{ ou } Q\big)$, c'est-à-dire, par la loi de Morgan, $\text{non}(\text{non } P)$ et $(\text{non } Q)$, soit :
+
+\[\text{non}(P \Rightarrow Q) \iff P \text{ et } (\text{non } Q).\]
+C'est cohérent avec la table de vérité : $P \Rightarrow Q$ n'est fausse que lorsque $P$ est vraie et $Q$ fausse.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item La négation d'une implication \textbf{n'est pas une implication} (ni « $P \Rightarrow \text{non } Q$ », ni la réciproque).
+\item Justifier par la définition « $(\text{non } P)$ ou $Q$ » ou par la table, pas seulement donner la réponse.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 1.4} --- Démontrer les équivalences de la Proposition 1\hfill{\small\hyperref[e-m1-1-04-proposition-1]{énoncé p.\,\pageref*{e-m1-1-04-proposition-1}}}\label{c-m1-1-04-proposition-1}\par\nopagebreak
+
+Deux assertions sont équivalentes quand elles ont la même table de vérité.
+
+\begin{enumerate}
+\item Si $P$ est vraie, non $P$ est fausse et non(non $P$) est vraie ; si $P$ est fausse, non $P$ est vraie et non(non $P$) est fausse. Même table que $P$.
+\item et 3. « et » est vrai seulement quand les deux sont vraies, « ou » est faux seulement quand les deux sont fausses : ces définitions ne dépendent pas de l'ordre, donc les tables de $P$ et $Q$ / $Q$ et $P$ (resp. ou) sont identiques.
+\item | $P$ | $Q$ | non$(P$ ou $Q)$ | non $P$ et non $Q$ |
+\end{enumerate}
+\begin{center}
+\begin{tabular}{|c|c|c|c|}
+\hline
+V & V & F & F \\ \hline\hline
+V & F & F & F \\ \hline
+F & V & F & F \\ \hline
+F & F & V & V \\ \hline
+\end{tabular}
+\end{center}
+\begin{enumerate}[start=7]
+\item Cas par cas sur $P$. Si $P$ est vraie, les deux membres sont vrais (un « ou » avec $P$ vraie est vrai). Si $P$ est fausse, le membre de gauche vaut « $Q$ et $R$ » et celui de droite « $Q$ et $R$ » aussi. Les deux membres ont toujours la même valeur.
+\item $P \Rightarrow Q$ équivaut à « $(\text{non } P)$ ou $Q$ ». De même, non $Q \Rightarrow$ non $P$ équivaut à « non(non $Q$) ou (non $P$) », c'est-à-dire « $Q$ ou (non $P$) » par 1., puis à « (non $P$) ou $Q$ » par 3. Les deux assertions sont donc équivalentes.
+\end{enumerate}
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Une table de vérité complète a 4 lignes pour 2 assertions, 8 lignes pour 3 (ou un raisonnement cas par cas propre).
+\item Pour 8., citer les équivalences déjà prouvées que l'on utilise.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 1.5} --- Négation de « P et (Q ou R) »\hfill{\small\hyperref[e-m1-1-05-negation-et-ou]{énoncé p.\,\pageref*{e-m1-1-05-negation-et-ou}}}\label{c-m1-1-05-negation-et-ou}\par\nopagebreak
+
+Par la loi de Morgan sur le « et » : non$\big(P \text{ et } (Q \text{ ou } R)\big) \iff (\text{non } P) \text{ ou } \text{non}(Q \text{ ou } R)$.
+
+Puis par la loi de Morgan sur le « ou » : $\text{non}(Q \text{ ou } R) \iff (\text{non } Q) \text{ et } (\text{non } R)$.
+
+D'où : $\text{non}\big(P \text{ et } (Q \text{ ou } R)\big) \iff (\text{non } P) \text{ ou } \big((\text{non } Q) \text{ et } (\text{non } R)\big)$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item La négation change « et » en « ou » \textbf{et} « ou » en « et » : les deux, à chaque niveau.
+\item Garder les parenthèses.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 1.6} --- Quantifier « tout réel a un carré positif », puis nier\hfill{\small\hyperref[e-m1-1-06-quantificateurs-carre]{énoncé p.\,\pageref*{e-m1-1-06-quantificateurs-carre}}}\label{c-m1-1-06-quantificateurs-carre}\par\nopagebreak
+
+La phrase s'écrit : $\forall x \in \mathbb{R}, \ x^2 \geq 0$ (« positif » signifie $\geq 0$).
+
+Sa négation : $\exists x \in \mathbb{R}, \ x^2 < 0$.
+
+(L'assertion est vraie, sa négation est donc fausse.)
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Nier : $\forall$ devient $\exists$, et la propriété est niée.
+\item La négation de « $\geq$ » est « $<$ », pas « $\leq$ ».
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 1.7} --- Quantifier deux phrases, puis les nier\hfill{\small\hyperref[e-m1-1-07-quantificateurs-deux-phrases]{énoncé p.\,\pageref*{e-m1-1-07-quantificateurs-deux-phrases}}}\label{c-m1-1-07-quantificateurs-deux-phrases}\par\nopagebreak
+
+\begin{enumerate}
+\item $\forall x \in \mathbb{R}, \ \exists n \in \mathbb{Z}, \ xn > 1$. Négation : $\exists x \in \mathbb{R}, \ \forall n \in \mathbb{Z}, \ xn \leq 1$. (C'est la négation qui est vraie : $x = 0$ convient, car $0 \times n = 0 \leq 1$ pour tout $n$.)
+\item $\forall n \in \mathbb{N}, \ \exists!\, x \in \mathbb{R}, \ \exp(x) = n$. « Il existe un unique » se nie en « il n'en existe aucun, ou il en existe au moins deux » : $\exists n \in \mathbb{N}, \ \big(\forall x \in \mathbb{R}, \ \exp(x) \neq n\big) \text{ ou } \big(\exists x, x' \in \mathbb{R}, \ x \neq x', \ \exp(x) = \exp(x') = n\big)$. (La négation est vraie : pour $n = 0$, aucun réel n'a une exponentielle nulle.)
+\end{enumerate}
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item L'ordre des quantificateurs compte : « $\forall x\ \exists n$ » (le $n$ dépend de $x$).
+\item Nier chaque quantificateur dans l'ordre, puis la propriété : $>$ devient $\leq$.
+\item $\exists!$ ne se nie pas seulement en « il en existe plusieurs » : il y a deux cas.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 1.8} --- Encadrer les moyennes arithmétique et géométrique\hfill{\small\hyperref[e-m1-2-01-moyennes]{énoncé p.\,\pageref*{e-m1-2-01-moyennes}}}\label{c-m1-2-01-moyennes}\par\nopagebreak
+
+Soient $a, b \in \mathbb{R}_+$. Supposons $a \leq b$.
+
+\textbf{Moyenne arithmétique.} En ajoutant $a$ aux deux membres de $a \leq b$ : $2a \leq a + b$. En ajoutant $b$ : $a + b \leq 2b$. Donc $2a \leq a + b \leq 2b$, et en divisant par $2 > 0$ : $a \leq \frac{a+b}{2} \leq b$.
+
+\textbf{Moyenne géométrique.} Comme $a \geq 0$, multiplier $a \leq b$ par $a$ conserve le sens : $a^2 \leq ab$. Comme $b \geq 0$, multiplier $a \leq b$ par $b$ donne $ab \leq b^2$. Donc $a^2 \leq ab \leq b^2$, trois nombres de $[0, +\infty[$. La fonction racine carrée est croissante sur $[0, +\infty[$, donc $\sqrt{a^2} \leq \sqrt{ab} \leq \sqrt{b^2}$. Comme $a, b \geq 0$, $\sqrt{a^2} = a$ et $\sqrt{b^2} = b$ : $a \leq \sqrt{ab} \leq b$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Multiplier une inégalité par un nombre : dire qu'il est \textbf{positif} (ici $a \geq 0$, $b \geq 0$).
+\item Pour appliquer la croissance de la racine, vérifier que les nombres sont dans $[0, +\infty[$.
+\item $\sqrt{a^2} = a$ seulement parce que $a \geq 0$.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 1.9} --- $n(n+1)$ est divisible par 2 (cas par cas)\hfill{\small\hyperref[e-m1-2-02-cas-par-cas]{énoncé p.\,\pageref*{e-m1-2-02-cas-par-cas}}}\label{c-m1-2-02-cas-par-cas}\par\nopagebreak
+
+Soit $n \in \mathbb{N}$. Tout entier est pair ou impair ; on traite les deux cas.
+
+\begin{itemize}
+\item \textbf{$n$ pair} : il existe $k \in \mathbb{N}$ tel que $n = 2k$. Alors $n(n+1) = 2\,k(2k+1)$, avec $k(2k+1) \in \mathbb{N}$ : c'est un multiple de $2$.
+\item \textbf{$n$ impair} : il existe $k \in \mathbb{N}$ tel que $n = 2k + 1$. Alors $n + 1 = 2k + 2 = 2(k+1)$ et $n(n+1) = 2\,(2k+1)(k+1)$ : c'est un multiple de $2$.
+\end{itemize}
+Dans tous les cas, $n(n+1)$ est divisible par $2$, et ce pour tout $n \in \mathbb{N}$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Annoncer le découpage (« tout entier est pair ou impair ») : les cas doivent couvrir toutes les possibilités.
+\item Quantifier $k$ (« il existe $k \in \mathbb{N}$ »).
+\item Conclure pour tous les cas.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 1.10} --- $a + b\sqrt{2}$ n'est pas rationnel\hfill{\small\hyperref[e-m1-2-03-racine-2-irrationnel]{énoncé p.\,\pageref*{e-m1-2-03-racine-2-irrationnel}}}\label{c-m1-2-03-racine-2-irrationnel}\par\nopagebreak
+
+Soient $a, b \in \mathbb{Q}$ avec $b \neq 0$. Raisonnons par l'absurde : supposons $a + b\sqrt{2} \in \mathbb{Q}$, et notons $r = a + b\sqrt{2}$.
+
+Comme $b \neq 0$, on peut écrire $\sqrt{2} = \dfrac{r - a}{b}$.
+
+Or $r$, $a$ et $b$ sont rationnels et $b \neq 0$ : la différence et le quotient de rationnels sont rationnels, donc $\dfrac{r - a}{b} \in \mathbb{Q}$, c'est-à-dire $\sqrt{2} \in \mathbb{Q}$.
+
+C'est absurde, car $\sqrt{2} \notin \mathbb{Q}$. Donc $a + b\sqrt{2} \notin \mathbb{Q}$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Annoncer « par l'absurde, supposons… » et dire où est la contradiction.
+\item Utiliser $b \neq 0$ au moment de diviser : c'est là que l'hypothèse sert.
+\item Justifier que $\frac{r-a}{b}$ est rationnel (stabilité de $\mathbb{Q}$).
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 1.11} --- $\sqrt{n^2+1}$ n'est pas un entier (absurde)\hfill{\small\hyperref[e-m1-2-04-racine-n2-plus-1]{énoncé p.\,\pageref*{e-m1-2-04-racine-n2-plus-1}}}\label{c-m1-2-04-racine-n2-plus-1}\par\nopagebreak
+
+Soit $n \in \mathbb{N}^*$. Raisonnons par l'absurde : supposons que $p = \sqrt{n^2 + 1}$ soit un entier. Comme une racine carrée est positive, $p \in \mathbb{N}$, et $p^2 = n^2 + 1$.
+
+On a $p^2 = n^2 + 1 > n^2$, et $p, n \geq 0$, donc $p > n$ (la fonction carré est strictement croissante sur $[0, +\infty[$). Comme $p$ et $n$ sont des entiers, $p \geq n + 1$.
+
+Alors $p^2 \geq (n+1)^2 = n^2 + 2n + 1$. Or $n \geq 1$, donc $2n + 1 \geq 3 > 1$, et $p^2 > n^2 + 1$.
+
+C'est absurde puisque $p^2 = n^2 + 1$. Donc $\sqrt{n^2 + 1}$ n'est pas un entier.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Passer de $p > n$ à $p \geq n + 1$ : c'est là qu'on utilise que ce sont des \textbf{entiers}.
+\item Utiliser l'hypothèse $n \geq 1$ (pour $n = 0$, $\sqrt{1} = 1$ est un entier !).
+\item Croissance \textbf{stricte} du carré pour garder l'inégalité stricte.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 1.12} --- A-t-on $x < 2 \Rightarrow x^2 < 4$ pour tout réel ?\hfill{\small\hyperref[e-m1-2-05-contre-exemple]{énoncé p.\,\pageref*{e-m1-2-05-contre-exemple}}}\label{c-m1-2-05-contre-exemple}\par\nopagebreak
+
+Non. Pour montrer que l'assertion « $\forall x \in \mathbb{R}, \ x < 2 \Rightarrow x^2 < 4$ » est fausse, il suffit d'un réel $x$ tel que $x < 2$ soit vraie et $x^2 < 4$ soit fausse.
+
+Prenons $x = -3$ : on a bien $-3 < 2$, mais $x^2 = 9 \geq 4$.
+
+L'assertion est donc fausse.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Vérifier par écrit les \textbf{deux} points du contre-exemple : l'hypothèse vraie, la conclusion fausse.
+\item La négation de « $x^2 < 4$ » est « $x^2 \geq 4$ ».
+\item Ne pas chercher un $x$ avec $x \geq 2$ : l'implication y est vraie.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 1.13} --- Montrer par récurrence que $1 + 2 + \dots + n = \frac{n(n+1)}{2}$\hfill{\small\hyperref[e-m1-2-06-somme-entiers]{énoncé p.\,\pageref*{e-m1-2-06-somme-entiers}}}\label{c-m1-2-06-somme-entiers}\par\nopagebreak
+
+Pour $n \geq 1$, notons $P(n)$ l'assertion « $1 + 2 + \cdots + n = \frac{n(n+1)}{2}$ ».
+
+\textbf{Initialisation.} Pour $n = 1$ : le membre de gauche vaut $1$ et celui de droite $\frac{1 \times 2}{2} = 1$. Donc $P(1)$ est vraie.
+
+\textbf{Hérédité.} Soit $n \geq 1$. Supposons $P(n)$ vraie. Montrons $P(n+1)$ : $1 + \cdots + (n+1) = \frac{(n+1)(n+2)}{2}$.
+
+\[1 + 2 + \cdots + n + (n+1) = \frac{n(n+1)}{2} + (n+1) \quad \text{(par hypothèse de récurrence)}\]
+\[= (n+1)\left(\frac{n}{2} + 1\right) = \frac{(n+1)(n+2)}{2}.\]
+Donc $P(n+1)$ est vraie.
+
+\textbf{Conclusion.} $P(1)$ est vraie et $P(n) \Rightarrow P(n+1)$ pour tout $n \geq 1$ : par récurrence, $P(n)$ est vraie pour tout $n \geq 1$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Annoncer en mots ce qu'on veut montrer au rang $n+1$.
+\item Écrire « par hypothèse de récurrence » exactement à la ligne où on l'utilise.
+\item Factoriser par $(n+1)$ plutôt que tout développer.
+\item \textbf{Ne pas oublier la conclusion de récurrence.}
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 1.14} --- Montrer par récurrence que $(1+x)^n \geq 1 + nx$\hfill{\small\hyperref[e-m1-2-07-bernoulli]{énoncé p.\,\pageref*{e-m1-2-07-bernoulli}}}\label{c-m1-2-07-bernoulli}\par\nopagebreak
+
+Soit $x \geq 0$ fixé. Pour $n \geq 1$, notons $P(n)$ l'assertion « $(1+x)^n \geq 1 + nx$ ».
+
+\textbf{Initialisation.} Pour $n = 1$ : $(1+x)^1 = 1 + x = 1 + 1 \cdot x$, donc $P(1)$ est vraie (avec égalité).
+
+\textbf{Hérédité.} Soit $n \geq 1$. Supposons $P(n)$ vraie : $(1+x)^n \geq 1 + nx$. Montrons $(1+x)^{n+1} \geq 1 + (n+1)x$. Comme $1 + x > 0$, on peut multiplier l'hypothèse de récurrence par $1 + x$ sans changer le sens :
+
+\[(1+x)^{n+1} = (1+x)^n (1+x) \geq (1 + nx)(1 + x) = 1 + (n+1)x + nx^2.\]
+Or $nx^2 \geq 0$, donc $1 + (n+1)x + nx^2 \geq 1 + (n+1)x$. Ainsi $(1+x)^{n+1} \geq 1 + (n+1)x$ : $P(n+1)$ est vraie.
+
+\textbf{Conclusion.} Par récurrence, pour tout $n \geq 1$, $(1+x)^n \geq 1 + nx$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Justifier le signe de $1 + x$ avant de multiplier l'inégalité.
+\item Justifier $nx^2 \geq 0$.
+\item Écrire la conclusion de récurrence.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 1.15} --- La réciproque de « $x \geq 3 \Rightarrow x^2 \geq 9$ » est-elle vraie ?\hfill{\small\hyperref[e-ch1-01-reciproque-x-3]{énoncé p.\,\pageref*{e-ch1-01-reciproque-x-3}}}\label{c-ch1-01-reciproque-x-3}\par\nopagebreak
+
+\begin{enumerate}
+\item La réciproque est : « pour tout réel $x$, $x^2 \geq 9 \Rightarrow x \geq 3$ ».
+\item Elle est \textbf{fausse}. Il suffit d'un contre-exemple, c'est-à-dire un réel pour lequel $x^2 \geq 9$ est vraie et $x \geq 3$ est fausse. Prenons $x = -4$. On a $x^2 = 16 \geq 9$, mais $-4 < 3$. Donc l'assertion « pour tout réel $x$, $x^2 \geq 9 \Rightarrow x \geq 3$ » est fausse : la réciproque n'est pas vraie.
+\end{enumerate}
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Croire que la réciproque d'une implication vraie est vraie : il n'y a aucun lien de vérité entre les deux.
+\item Le contre-exemple doit être \textbf{vérifié par écrit} : montrer que l'hypothèse est vraie ET que la conclusion est fausse.
+\item La négation de « $x \geq 3$ » est « $x < 3$ » (pas « $x \leq 3$ »).
+\item Terminer par une phrase de conclusion.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 1.16} --- Réfuter « $\sin\theta = 0 \Rightarrow \theta = 0$ »\hfill{\small\hyperref[e-ch1-02-sin-theta]{énoncé p.\,\pageref*{e-ch1-02-sin-theta}}}\label{c-ch1-02-sin-theta}\par\nopagebreak
+
+Pour montrer qu'une assertion « pour tout $\theta$, $P(\theta) \Rightarrow Q(\theta)$ » est fausse, il suffit de trouver un réel $\theta$ pour lequel $P(\theta)$ est vraie et $Q(\theta)$ est fausse (c'est la négation : il existe $\theta$ tel que $P(\theta)$ et non $Q(\theta)$).
+
+Prenons $\theta = \pi$. On a $\sin \pi = 0$, donc l'hypothèse est vraie, mais $\pi \neq 0$, donc la conclusion est fausse.
+
+Ainsi l'assertion « pour tout réel $\theta$, $\sin\theta = 0 \Rightarrow \theta = 0$ » est fausse.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Un seul contre-exemple suffit, mais il faut écrire les \textbf{deux} vérifications (hypothèse vraie, conclusion fausse).
+\item Ne pas chercher un cas où l'hypothèse est fausse : dans ce cas l'implication est vraie et ne réfute rien.
+\item Conclure par une phrase.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 1.17} --- Contraposée de « si $n^2$ est pair, alors $n$ est pair »\hfill{\small\hyperref[e-ch1-03-contraposee-n2-pair]{énoncé p.\,\pageref*{e-ch1-03-contraposee-n2-pair}}}\label{c-ch1-03-contraposee-n2-pair}\par\nopagebreak
+
+\begin{enumerate}
+\item La contraposée de $P \Rightarrow Q$ est $\text{non } Q \Rightarrow \text{non } P$. Ici : « si $n$ n'est pas pair, alors $n^2$ n'est pas pair », c'est-à-dire « si $n$ est impair, alors $n^2$ est impair ».
+\item Une implication et sa contraposée sont équivalentes, donc il suffit de montrer : pour tout $n \in \mathbb{N}$, si $n$ est impair alors $n^2$ est impair. Soit $n \in \mathbb{N}$. Supposons $n$ impair : il existe $k \in \mathbb{N}$ tel que $n = 2k + 1$. Alors $n^2 = 4k^2 + 4k + 1 = 2(2k^2 + 2k) + 1$, avec $2k^2 + 2k \in \mathbb{N}$, donc $n^2$ est impair. On a montré la contraposée, donc par contraposition : pour tout $n \in \mathbb{N}$, si $n^2$ est pair, alors $n$ est pair.
+\end{enumerate}
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Contraposée ≠ réciproque : on \textbf{inverse ET on nie} les deux assertions.
+\item La négation de « pair » est « impair » ; écrire la forme $2k + 1$ avec $k$ entier quantifié (« il existe $k \in \mathbb{N}$ »).
+\item Rappeler pourquoi la contraposée suffit (équivalence de $P \Rightarrow Q$ et non $Q \Rightarrow$ non $P$), puis conclure.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 1.18} --- Montrer que $x < -4 \Rightarrow x^2 + 3x - 4 > 0$\hfill{\small\hyperref[e-ch1-04-preuve-x-moins-4]{énoncé p.\,\pageref*{e-ch1-04-preuve-x-moins-4}}}\label{c-ch1-04-preuve-x-moins-4}\par\nopagebreak
+
+Soit $x$ un réel. Supposons $x < -4$.
+
+On factorise : $x^2 + 3x - 4 = (x - 1)(x + 4)$ (en développant, $(x-1)(x+4) = x^2 + 4x - x - 4 = x^2 + 3x - 4$).
+
+Comme $x < -4$, on a $x + 4 < 0$. De plus $x < -4 < 1$, donc $x - 1 < 0$.
+
+Le produit de deux réels strictement négatifs est strictement positif, donc $(x - 1)(x + 4) > 0$, c'est-à-dire $x^2 + 3x - 4 > 0$.
+
+Ainsi, pour tout réel $x$, si $x < -4$ alors $x^2 + 3x - 4 > 0$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Commencer par « Soit $x$ un réel. Supposons… » et finir par la phrase de conclusion avec « pour tout réel $x$ ».
+\item Justifier chaque signe (pourquoi $x - 1 < 0$ ?) et vérifier la factorisation.
+\item Inégalités strictes : garder « strictement » d'un bout à l'autre.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 1.19} --- Montrer par récurrence que $3^n > n$\hfill{\small\hyperref[e-ch1-05-recurrence-3n]{énoncé p.\,\pageref*{e-ch1-05-recurrence-3n}}}\label{c-ch1-05-recurrence-3n}\par\nopagebreak
+
+Pour $n \in \mathbb{N}$, notons $P(n)$ l'assertion « $3^n > n$ ».
+
+\textbf{Initialisation.} Pour $n = 0$ : $3^0 = 1 > 0$, donc $P(0)$ est vraie.
+
+\textbf{Hérédité.} Soit $n \in \mathbb{N}$. Supposons $P(n)$ vraie, c'est-à-dire $3^n > n$. Montrons $P(n+1)$ : $3^{n+1} > n + 1$. On écrit $3^{n+1} = 3 \cdot 3^n = 3^n + 2 \cdot 3^n$. Par hypothèse de récurrence, $3^n > n$. De plus $3^n \geq 1$ (car $n \geq 0$), donc $2 \cdot 3^n \geq 2 > 1$. En additionnant membre à membre (une inégalité stricte et une large donnent une stricte) : $3^{n+1} = 3^n + 2 \cdot 3^n > n + 1$. Donc $P(n+1)$ est vraie.
+
+\textbf{Conclusion.} $P(0)$ est vraie et, pour tout $n \in \mathbb{N}$, $P(n) \Rightarrow P(n+1)$. Par le principe de récurrence, $3^n > n$ pour tout $n \in \mathbb{N}$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Annoncer en mots ce qu'on veut montrer au rang $n+1$ (pas de ligne « $n + 1 = n + 1$ »).
+\item Placer « par hypothèse de récurrence » exactement à l'endroit où on l'utilise, pas à côté d'une égalité de calcul.
+\item Justifier $3^n \geq 1$.
+\item Revenir à $3^{n+1}$ à la fin de l'hérédité.
+\item \textbf{Ne pas oublier la conclusion de récurrence.}
+\end{itemize}
+
+}
+
+\subsection{Chapitre 2 : Ensembles et applications}
+
+\par\medskip\noindent\textbf{Exercice 2.1} --- Caractériser $A \neq B$\hfill{\small\hyperref[e-m2-1-01-a-different-de-b]{énoncé p.\,\pageref*{e-m2-1-01-a-different-de-b}}}\label{c-m2-1-01-a-different-de-b}\par\nopagebreak
+
+Par définition, $A = B \iff (A \subset B \text{ et } B \subset A)$. En niant (loi de Morgan) :
+
+\[A \neq B \iff \text{non}(A \subset B) \text{ ou } \text{non}(B \subset A).\]
+Or $A \subset B$ signifie $\forall x \in A, \ x \in B$. Sa négation est $\exists a \in A, \ a \notin B$, c'est-à-dire : il existe $a \in A \setminus B$.
+
+De même, non$(B \subset A)$ signifie : il existe $b \in B \setminus A$.
+
+Donc $A \neq B$ si et seulement s'il existe $a \in A \setminus B$ ou $b \in B \setminus A$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Partir de la définition de l'égalité d'ensembles (double inclusion).
+\item Nier « et » en « ou », et « $\forall$ » en « $\exists$ ».
+\item $A \setminus B$ = les éléments de $A$ qui ne sont pas dans $B$.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 2.2} --- Énumérer $\mathcal{P}(\{1, 2, 3, 4\})$\hfill{\small\hyperref[e-m2-1-02-parties]{énoncé p.\,\pageref*{e-m2-1-02-parties}}}\label{c-m2-1-02-parties}\par\nopagebreak
+
+On classe les parties selon leur nombre d'éléments :
+
+\begin{itemize}
+\item 0 élément : $\varnothing$ ;
+\item 1 élément : $\{1\}, \{2\}, \{3\}, \{4\}$ ;
+\item 2 éléments : $\{1,2\}, \{1,3\}, \{1,4\}, \{2,3\}, \{2,4\}, \{3,4\}$ ;
+\item 3 éléments : $\{1,2,3\}, \{1,2,4\}, \{1,3,4\}, \{2,3,4\}$ ;
+\item 4 éléments : $\{1,2,3,4\}$.
+\end{itemize}
+Il y en a $1 + 4 + 6 + 4 + 1 = 16 = 2^4$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Ne pas oublier $\varnothing$ ni l'ensemble lui-même.
+\item Les éléments de $\mathcal{P}(E)$ sont des \textbf{ensembles} : écrire $\{1\}$, pas $1$.
+\item Classer par taille pour n'en oublier aucune.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 2.3} --- Distributivité et loi de Morgan pour les ensembles\hfill{\small\hyperref[e-m2-1-03-distributivite-morgan]{énoncé p.\,\pageref*{e-m2-1-03-distributivite-morgan}}}\label{c-m2-1-03-distributivite-morgan}\par\nopagebreak
+
+On raisonne par équivalences, pour un élément $x$ de $E$ quelconque.
+
+\begin{enumerate}
+\item $x \in A \cup (B \cap C) \iff x \in A \text{ ou } (x \in B \text{ et } x \in C)$ $\iff (x \in A \text{ ou } x \in B) \text{ et } (x \in A \text{ ou } x \in C)$ (distributivité du « ou » sur le « et », Proposition 1 du chapitre 1) $\iff x \in (A \cup B) \cap (A \cup C)$. Les deux ensembles ont les mêmes éléments, ils sont égaux.
+\item $x \in \complement(A \cap B) \iff \text{non}(x \in A \text{ et } x \in B)$ $\iff x \notin A \text{ ou } x \notin B$ (loi de Morgan) $\iff x \in \complement A \cup \complement B$. D'où l'égalité.
+\end{enumerate}
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Traduire chaque opération : $\cup$ ↔ « ou », $\cap$ ↔ « et », $\complement$ ↔ « non ».
+\item Citer la règle logique utilisée à chaque étape.
+\item Conclure par l'égalité des ensembles (ou faire une double inclusion).
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 2.4} --- Énumérer $\{1, 2, 3\} \times \{1, 2, 3, 4\}$\hfill{\small\hyperref[e-m2-1-04-produit-cartesien]{énoncé p.\,\pageref*{e-m2-1-04-produit-cartesien}}}\label{c-m2-1-04-produit-cartesien}\par\nopagebreak
+
+C'est l'ensemble des couples $(x, y)$ avec $x \in \{1, 2, 3\}$ et $y \in \{1, 2, 3, 4\}$ :
+
+$\{(1,1), (1,2), (1,3), (1,4),$ $\ (2,1), (2,2), (2,3), (2,4),$ $\ (3,1), (3,2), (3,3), (3,4)\}$.
+
+Il y a $3 \times 4 = 12$ couples.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Un couple est \textbf{ordonné} : $(1,2) \neq (2,1)$, et $(4,1)$ n'est pas dans l'ensemble car $4 \notin \{1,2,3\}$.
+\item La première coordonnée vient du premier ensemble.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 2.5} --- Représenter deux parties de $\mathbb{R}^2$\hfill{\small\hyperref[e-m2-1-05-parties-du-plan]{énoncé p.\,\pageref*{e-m2-1-05-parties-du-plan}}}\label{c-m2-1-05-parties-du-plan}\par\nopagebreak
+
+\begin{enumerate}
+\item C'est l'ensemble des points $(x, y)$ avec $x \in \left]0,1\right[ \cup \left[2,3\right[$ et $y \in [-1, 1]$ : \textbf{deux rectangles} verticaux, $\left]0,1\right[ \times [-1,1]$ et $\left[2,3\right[ \times [-1,1]$. Bords : les côtés horizontaux $y = \pm 1$ sont inclus ; les côtés verticaux $x = 0$, $x = 1$ et $x = 3$ sont exclus, le côté $x = 2$ est inclus.
+\item On simplifie chaque facteur :
+\begin{itemize}
+\item $\mathbb{R} \setminus (\left]0,1\right[ \cup \left[2,3\right[) = \left]-\infty, 0\right] \cup \left[1, 2\right[ \cup \left[3, +\infty\right[$ ;
+\item $(\mathbb{R} \setminus [-1,1]) \cap [0,2] = \left]1, 2\right]$. C'est donc $\big(\left]-\infty, 0\right] \cup \left[1, 2\right[ \cup \left[3, +\infty\right[\big) \times \left]1, 2\right]$ : une bande horizontale entre $y = 1$ (exclu) et $y = 2$ (inclus), dont on a retiré les parties au-dessus de $\left]0,1\right[$ et de $\left[2,3\right[$. On obtient trois morceaux : une demi-bande à gauche ($x \leq 0$), un rectangle $\left[1,2\right[ \times \left]1,2\right]$, et une demi-bande à droite ($x \geq 3$).
+\end{itemize}
+\end{enumerate}
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Simplifier chaque facteur avant de dessiner.
+\item Un produit $I \times J$ d'intervalles est un rectangle (ou une bande) : $x$ dans $I$, $y$ dans $J$.
+\item Bien marquer les bords inclus (trait plein) et exclus (pointillés).
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 2.6} --- Négation de « $f = g$ »\hfill{\small\hyperref[e-m2-2-01-negation-egalite-applications]{énoncé p.\,\pageref*{e-m2-2-01-negation-egalite-applications}}}\label{c-m2-2-01-negation-egalite-applications}\par\nopagebreak
+
+Par définition, $f = g$ signifie : $\forall x \in E, \ f(x) = g(x)$.
+
+Sa négation est donc : $\exists x \in E, \ f(x) \neq g(x)$.
+
+Autrement dit, deux applications sont différentes dès qu'elles diffèrent \textbf{en un seul point}.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Partir de la définition de l'égalité de deux applications (même départ, même arrivée, mêmes valeurs en tout point).
+\item Nier : $\forall$ devient $\exists$, $=$ devient $\neq$.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 2.7} --- Graphe de $n \mapsto \frac{4}{n+1}$\hfill{\small\hyperref[e-m2-2-02-graphe-4-sur-n-plus-1]{énoncé p.\,\pageref*{e-m2-2-02-graphe-4-sur-n-plus-1}}}\label{c-m2-2-02-graphe-4-sur-n-plus-1}\par\nopagebreak
+
+$\Gamma_f = \left\{\left(n, \frac{4}{n+1}\right) \,\middle|\, n \in \mathbb{N}\right\} \subset \mathbb{N} \times \mathbb{R}$.
+
+Premiers points : $(0, 4)$, $(1, 2)$, $\left(2, \frac{4}{3}\right)$, $(3, 1)$, $\left(4, \frac{4}{5}\right)$, $\left(5, \frac{2}{3}\right)$…
+
+Le graphe est formé de \textbf{points isolés} (un par entier naturel), pas d'une courbe continue : on ne relie pas les points. Ils descendent vers l'axe des abscisses sans jamais l'atteindre, car $\frac{4}{n+1} > 0$ et diminue quand $n$ augmente.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item L'ensemble de départ est $\mathbb{N}$ : le graphe est un ensemble de points séparés, ne pas tracer de courbe.
+\item Le graphe est un ensemble de \textbf{couples}.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 2.8} --- Composer trois fonctions\hfill{\small\hyperref[e-m2-2-03-composition]{énoncé p.\,\pageref*{e-m2-2-03-composition}}}\label{c-m2-2-03-composition}\par\nopagebreak
+
+\begin{enumerate}
+\item Pour tout réel $x$ : $g \circ h(x) = g(h(x)) = 2(x^3 - 1) + 1 = 2x^3 - 1$. Donc $f \circ (g \circ h)(x) = f(2x^3 - 1) = (2x^3 - 1)^2$.
+\item Pour tout réel $x$ : $f \circ g(x) = f(g(x)) = (2x + 1)^2$. Donc $(f \circ g) \circ h(x) = (f \circ g)(h(x)) = \big(2(x^3 - 1) + 1\big)^2 = (2x^3 - 1)^2$.
+\item Les deux applications sont égales : $f \circ (g \circ h) = (f \circ g) \circ h$. La composition est \textbf{associative}, on peut donc écrire $f \circ g \circ h$ sans parenthèses. (Elle n'est pas commutative pour autant.)
+\end{enumerate}
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item $g \circ f(x) = g(f(x))$ : on applique d'abord la fonction de \textbf{droite}.
+\item Composer n'est pas multiplier : ne jamais écrire « $gf(x)$ » ni faire le produit $g(x) \times f(x)$.
+\item Écrire les étapes intermédiaires ($g \circ h(x) = \dots$ avant $f \circ (g \circ h)(x)$).
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 2.9} --- Images directes et réciproques par $x \mapsto x^2$\hfill{\small\hyperref[e-m2-2-04-images-carre]{énoncé p.\,\pageref*{e-m2-2-04-images-carre}}}\label{c-m2-2-04-images-carre}\par\nopagebreak
+
+Rappels : $f(A) = \{f(x) \mid x \in A\}$ et $f^{-1}(B) = \{x \in \mathbb{R} \mid f(x) \in B\}$.
+
+\begin{itemize}
+\item $f(\left[0,1\right[) = \left[0, 1\right[$ : le carré est strictement croissant sur $[0, +\infty[$, et tout $y \in [0,1[$ est atteint en $\sqrt{y} \in [0,1[$.
+\item $f(\mathbb{R}) = \left[0, +\infty\right[$ : un carré est positif, et tout $y \geq 0$ vaut $(\sqrt{y})^2$.
+\item $f(\left]-1,2\right[) = \left[0, 4\right[$ : pour $x \in \left]-1, 2\right[$, $|x| < 2$ donc $0 \leq x^2 < 4$ ; tout $y \in [0,4[$ est atteint en $\sqrt{y} \in [0, 2[$. (Ce n'est pas $\left]1, 4\right[$ : la valeur $0$ est atteinte en $0$.)
+\item $f^{-1}(\left[1,2\right[) = \{x \mid 1 \leq x^2 < 2\} = \left]-\sqrt{2}, -1\right] \cup \left[1, \sqrt{2}\right[$.
+\item $f^{-1}([-1,1]) = \{x \mid -1 \leq x^2 \leq 1\} = \{x \mid x^2 \leq 1\} = [-1, 1]$.
+\item $f^{-1}(\{3\}) = \{x \mid x^2 = 3\} = \{-\sqrt{3}, \sqrt{3}\}$.
+\item $f^{-1}(\mathbb{R} \setminus \mathbb{N}) = \{x \mid x^2 \notin \mathbb{N}\} = \mathbb{R} \setminus \{\pm\sqrt{n} \mid n \in \mathbb{N}\}$.
+\end{itemize}
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item $f(A)$ est une partie de l'\textbf{arrivée}, $f^{-1}(B)$ une partie du \textbf{départ}.
+\item $f^{-1}(B)$ existe même si $f$ n'est pas bijective : c'est une notation, pas une fonction réciproque.
+\item Penser aux valeurs négatives de $x$ pour l'image réciproque (deux morceaux symétriques).
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 2.10} --- Injectives, surjectives, bijectives ? (cinq fonctions)\hfill{\small\hyperref[e-m2-3-01-injective-surjective]{énoncé p.\,\pageref*{e-m2-3-01-injective-surjective}}}\label{c-m2-3-01-injective-surjective}\par\nopagebreak
+
+\begin{enumerate}
+\item $f_1$ \textbf{n'est pas injective} : $f_1(-1) = f_1(1) = 1$ avec $-1 \neq 1$. \textbf{Surjective} : pour $y \geq 0$, $x = \sqrt{y} \in \mathbb{R}$ vérifie $f_1(x) = y$. \textbf{Pas bijective.}
+\item $f_2$ \textbf{injective} : si $x, x' \geq 0$ et $x^2 = x'^2$, alors $(x - x')(x + x') = 0$ ; si $x + x' = 0$, comme $x, x' \geq 0$, $x = x' = 0$ ; sinon $x = x'$. \textbf{Surjective} : pour $y \geq 0$, $\sqrt{y} \in [0, +\infty[$ est un antécédent. \textbf{Bijective.}
+\item $f_3$ \textbf{injective} : même argument que $f_2$ (les entiers naturels sont positifs). \textbf{Pas surjective} : $2$ n'a pas d'antécédent, car $1^2 = 1 < 2 < 4 = 2^2$ et le carré est croissant sur $\mathbb{N}$. \textbf{Pas bijective.}
+\item $f_4$ \textbf{injective} : $x - 7 = x' - 7 \Rightarrow x = x'$. \textbf{Surjective} : pour $y \in \mathbb{Z}$, $x = y + 7 \in \mathbb{Z}$ et $f_4(x) = y$. \textbf{Bijective} (sa réciproque est $y \mapsto y + 7$).
+\item $f_5$ \textbf{n'est pas injective} : $|-1| = |1|$. \textbf{Surjective} : pour $y \geq 0$, $|y| = y$. \textbf{Pas bijective.}
+\end{enumerate}
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Injectivité : « soient $x, x'$ tels que $f(x) = f(x')$ » → $x = x'$ ; pour la réfuter, un contre-exemple $x \neq x'$.
+\item Surjectivité : « soit $y$ dans l'\textbf{arrivée} » → un antécédent qui est bien dans le \textbf{départ} (pour $f_3$, $\sqrt{2} \notin \mathbb{N}$).
+\item La même formule change de propriétés selon les ensembles de départ et d'arrivée.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 2.11} --- Montrer que $x \mapsto \frac{1}{x-1}$ est bijective et calculer sa réciproque\hfill{\small\hyperref[e-m2-3-02-bijection-reciproque]{énoncé p.\,\pageref*{e-m2-3-02-bijection-reciproque}}}\label{c-m2-3-02-bijection-reciproque}\par\nopagebreak
+
+D'abord, $f$ est bien définie : si $x > 1$, alors $x - 1 > 0$ et $f(x) = \frac{1}{x-1} > 0$.
+
+Soit $y \in \left]0, +\infty\right[$. On cherche les $x \in \left]1, +\infty\right[$ tels que $f(x) = y$ :
+
+\[\frac{1}{x - 1} = y \iff x - 1 = \frac{1}{y} \iff x = 1 + \frac{1}{y}\]
+(on peut inverser car $y \neq 0$ et $x - 1 \neq 0$). Et $x = 1 + \frac{1}{y}$ appartient bien à $\left]1, +\infty\right[$, puisque $\frac{1}{y} > 0$.
+
+Ainsi tout $y \in \left]0, +\infty\right[$ a \textbf{exactement un} antécédent : $f$ est bijective. Sa bijection réciproque est
+
+\[f^{-1} : \left]0, +\infty\right[ \to \left]1, +\infty\right[, \qquad y \mapsto 1 + \frac{1}{y}.\]
+(Vérification : $f(f^{-1}(y)) = \frac{1}{1/y} = y$ et $f^{-1}(f(x)) = 1 + (x - 1) = x$.)
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Vérifier que l'antécédent trouvé est dans l'\textbf{ensemble de départ} $\left]1, +\infty\right[$.
+\item « Exactement un antécédent » donne à la fois l'injectivité (au plus un) et la surjectivité (au moins un).
+\item Donner $f^{-1}$ avec son départ et son arrivée.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 2.12} --- Nombre d'injections d'un ensemble à $n$ éléments dans un ensemble à $n+1$ éléments\hfill{\small\hyperref[e-m2-4-01-injections-n-dans-n-plus-1]{énoncé p.\,\pageref*{e-m2-4-01-injections-n-dans-n-plus-1}}}\label{c-m2-4-01-injections-n-dans-n-plus-1}\par\nopagebreak
+
+Notons $E = \{x_1, \dots, x_n\}$ le départ et $F$ l'arrivée, avec $\operatorname{Card} F = n + 1$. Construire une injection $f : E \to F$, c'est choisir les images une par une, \textbf{toutes différentes} :
+
+\begin{itemize}
+\item $f(x_1)$ : $n + 1$ choix ;
+\item $f(x_2)$ : $n$ choix (tout sauf $f(x_1)$) ;
+\item …
+\item $f(x_n)$ : $n + 1 - (n - 1) = 2$ choix.
+\end{itemize}
+Il y a donc
+
+\[(n+1) \times n \times \dots \times 2 = (n+1)!\]
+applications injectives.
+
+C'est la formule du cours : le nombre d'injections d'un ensemble à $p$ éléments dans un ensemble à $q$ éléments ($p \leq q$) est $\dfrac{q!}{(q-p)!}$, ici $\dfrac{(n+1)!}{1!} = (n+1)!$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Bien dire \textbf{pourquoi} le nombre de choix diminue de 1 à chaque étape : les images doivent être distinctes (injectivité).
+\item Ne pas confondre avec le nombre total d'applications, $(n+1)^n$, où les images peuvent se répéter.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 2.13} --- Nombre de surjections d'un ensemble à $n+1$ éléments sur un ensemble à $n$ éléments\hfill{\small\hyperref[e-m2-4-02-surjections-n-plus-1-sur-n]{énoncé p.\,\pageref*{e-m2-4-02-surjections-n-plus-1-sur-n}}}\label{c-m2-4-02-surjections-n-plus-1-sur-n}\par\nopagebreak
+
+Soit $f : E \to F$ surjective, avec $\operatorname{Card} E = n + 1$ et $\operatorname{Card} F = n$.
+
+\textbf{Forme d'une telle surjection.} Chacun des $n$ éléments de $F$ a au moins un antécédent, et il y a $n + 1$ éléments au départ. Donc exactement un élément de $F$ a \textbf{deux} antécédents, et tous les autres en ont exactement un.
+
+\textbf{Comptage.} Une telle surjection est déterminée par :
+
+\begin{enumerate}
+\item le choix des deux éléments de $E$ qui ont la même image : $\dbinom{n+1}{2} = \dfrac{(n+1)n}{2}$ choix ;
+\item ensuite, en regroupant ces deux éléments, il reste $n$ « paquets » au départ ($n - 1$ éléments seuls et la paire) à envoyer de façon bijective sur les $n$ éléments de $F$ : $n!$ choix.
+\end{enumerate}
+Il y a donc
+
+\[\binom{n+1}{2} \times n! = \frac{n(n+1)}{2}\, n! = \frac{n \,(n+1)!}{2}\]
+applications surjectives.
+
+\emph{Vérification :} pour $n = 2$, les surjections d'un ensemble à 3 éléments sur $\{a, b\}$ sont les $2^3 = 8$ applications sauf les 2 constantes, soit $6$ ; et la formule donne $\frac{2 \times 3!}{2} = 6$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Justifier la forme (« exactement un élément a deux antécédents ») avant de compter.
+\item Vérifier une formule de dénombrement sur un petit cas ($n = 1$ ou $n = 2$).
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 2.14} --- Choisir 5 cartes dans un jeu de 32\hfill{\small\hyperref[e-m2-4-03-cinq-cartes]{énoncé p.\,\pageref*{e-m2-4-03-cinq-cartes}}}\label{c-m2-4-03-cinq-cartes}\par\nopagebreak
+
+Choisir 5 cartes (sans ordre, sans répétition), c'est choisir une partie à 5 éléments d'un ensemble à 32 éléments. Leur nombre est
+
+\[\binom{32}{5} = \frac{32!}{5!\,27!} = \frac{32 \times 31 \times 30 \times 29 \times 28}{5 \times 4 \times 3 \times 2 \times 1}.\]
+Calcul en simplifiant : $\frac{30}{5 \times 3 \times 2} = 1$ et $\frac{32}{4} = 8$, donc
+
+\[\binom{32}{5} = 8 \times 31 \times 29 \times 28 = 201\,376.\]
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Dire pourquoi c'est un coefficient binomial : une \textbf{main} de cartes n'est pas ordonnée.
+\item Simplifier avant de multiplier plutôt que de calculer $32!$.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 2.15} --- Nombre de listes à $k$ éléments dans un ensemble à $n$ éléments\hfill{\small\hyperref[e-m2-4-04-listes-k-elements]{énoncé p.\,\pageref*{e-m2-4-04-listes-k-elements}}}\label{c-m2-4-04-listes-k-elements}\par\nopagebreak
+
+Une liste $(a_1, a_2, \dots, a_k)$ d'éléments de $E$ correspond à l'application $\{1, \dots, k\} \to E$, $i \mapsto a_i$.
+
+\textbf{Listes d'éléments distincts} (c'est le sens habituel, et celui du cours) : elles correspondent aux applications \textbf{injectives} de $\{1, \dots, k\}$ dans $E$. On choisit $a_1$ ($n$ choix), puis $a_2 \neq a_1$ ($n - 1$ choix), …, puis $a_k$ ($n - k + 1$ choix). Pour $k \leq n$, il y en a
+
+\[n(n-1)\cdots(n-k+1) = \frac{n!}{(n-k)!},\]
+et aucune si $k > n$.
+
+\textbf{Si les répétitions sont permises} (par exemple $(1, 1, 2)$) : ce sont toutes les applications de $\{1, \dots, k\}$ dans $E$, soit $n^k$ listes.
+
+\emph{Exemple :} pour $n = 3$ et $k = 2$ : $3 \times 2 = 6$ listes sans répétition, $3^2 = 9$ avec.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Préciser le sens choisi (avec ou sans répétition) avant de compter.
+\item Comparer avec les parties à $k$ éléments : $\binom{n}{k} = \frac{n!}{k!\,(n-k)!}$, car une partie correspond à $k!$ listes (les $k!$ ordres possibles).
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 2.16} --- Développer $(a-b)^4$ et $(a+b)^5$\hfill{\small\hyperref[e-m2-4-05-developper-binome]{énoncé p.\,\pageref*{e-m2-4-05-developper-binome}}}\label{c-m2-4-05-developper-binome}\par\nopagebreak
+
+On utilise la formule du binôme $(a + b)^n = \sum_{k=0}^{n} \binom{n}{k} a^{n-k} b^k$ et le triangle de Pascal :
+
+\begin{center}
+\begin{tabular}{|c|c|}
+\hline
+$n$ & coefficients \\ \hline\hline
+4 & 1 4 6 4 1 \\ \hline
+5 & 1 5 10 10 5 1 \\ \hline
+\end{tabular}
+\end{center}
+\textbf{$(a - b)^4$} : on applique la formule à $a$ et $-b$ ; $(-b)^k$ vaut $b^k$ si $k$ est pair et $-b^k$ si $k$ est impair, donc les signes alternent :
+
+\[(a - b)^4 = a^4 - 4a^3 b + 6a^2 b^2 - 4a b^3 + b^4.\]
+\textbf{$(a + b)^5$} :
+
+\[(a + b)^5 = a^5 + 5a^4 b + 10a^3 b^2 + 10a^2 b^3 + 5a b^4 + b^5.\]
+\emph{Vérification :} avec $a = b = 1$, $(1+1)^5 = 32$ et $1 + 5 + 10 + 10 + 5 + 1 = 32$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Pour $(a - b)^n$ : écrire $a + (-b)$ et justifier l'alternance des signes.
+\item Les exposants : celui de $a$ descend de $n$ à $0$ pendant que celui de $b$ monte de $0$ à $n$ (leur somme vaut toujours $n$).
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 2.17} --- Autant de parties de cardinal pair que de cardinal impair\hfill{\small\hyperref[e-m2-4-06-parties-paires-impaires]{énoncé p.\,\pageref*{e-m2-4-06-parties-paires-impaires}}}\label{c-m2-4-06-parties-paires-impaires}\par\nopagebreak
+
+Soit $n \geq 1$. La formule du binôme avec $a = -1$ et $b = 1$ donne
+
+\[0 = (-1 + 1)^n = \sum_{k=0}^{n} \binom{n}{k} (-1)^{n-k}.\]
+En multipliant par $(-1)^n$ (et comme $(-1)^{n} (-1)^{n-k} = (-1)^{2n-k} = (-1)^k$) :
+
+\[\sum_{k=0}^{n} (-1)^k \binom{n}{k} = 0, \quad \text{c'est-à-dire} \quad \binom{n}{0} - \binom{n}{1} + \binom{n}{2} - \binom{n}{3} + \dots = 0.\]
+Donc
+
+\[\sum_{k \text{ pair}} \binom{n}{k} = \sum_{k \text{ impair}} \binom{n}{k}.\]
+Or $\binom{n}{k}$ est le nombre de parties à $k$ éléments d'un ensemble $E$ à $n$ éléments. Le membre de gauche compte les parties de cardinal pair, celui de droite les parties de cardinal impair : il y en a autant.
+
+\emph{Complément :} les deux sommes ensemble valent $2^n$ (le nombre total de parties), donc chacune vaut $2^{n-1}$.
+
+\emph{Exemple :} $E = \{1, 2, 3\}$ : parties paires $\varnothing, \{1,2\}, \{1,3\}, \{2,3\}$ ; parties impaires $\{1\}, \{2\}, \{3\}, \{1,2,3\}$ : 4 de chaque.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item L'hypothèse $n \geq 1$ : pour $n = 0$, $(-1+1)^0 = 1$ (et $E = \varnothing$ a une seule partie, de cardinal pair).
+\item Faire le lien explicite entre $\binom{n}{k}$ et le \textbf{nombre de parties} à $k$ éléments : c'est ce qui transforme le calcul en résultat sur les ensembles.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 2.18} --- La relation $\frac{2x+y}{3} \in \mathbb{N}$ et ses 3 classes\hfill{\small\hyperref[e-m2-5-01-relation-2x-plus-y]{énoncé p.\,\pageref*{e-m2-5-01-relation-2x-plus-y}}}\label{c-m2-5-01-relation-2x-plus-y}\par\nopagebreak
+
+Pour $x, y \in \mathbb{N}$, on a $2x + y \geq 0$, donc $x \,\mathcal{R}\, y \iff 2x + y$ est un multiple de $3$.
+
+\textbf{Réflexivité.} Soit $x \in \mathbb{N}$ : $\frac{2x + x}{3} = x \in \mathbb{N}$, donc $x \,\mathcal{R}\, x$.
+
+\textbf{Symétrie.} Soient $x, y \in \mathbb{N}$ avec $x \,\mathcal{R}\, y$ : $2x + y = 3k$ avec $k \in \mathbb{N}$. Alors
+
+\[2y + x = 3(x + y) - (2x + y) = 3(x + y - k),\]
+multiple de $3$, et $2y + x \geq 0$, donc $\frac{2y + x}{3} \in \mathbb{N}$ : $y \,\mathcal{R}\, x$.
+
+\textbf{Transitivité.} Soient $x, y, z$ avec $2x + y = 3k$ et $2y + z = 3k'$. En additionnant : $2x + 3y + z = 3(k + k')$, donc $2x + z = 3(k + k' - y)$ est un multiple de $3$, positif : $x \,\mathcal{R}\, z$.
+
+$\mathcal{R}$ est donc une relation d'équivalence.
+
+\textbf{Les classes.} Comme $2x + y = 3x - (x - y)$, on a : $x \,\mathcal{R}\, y \iff 3$ divise $x - y$. Ainsi :
+
+\begin{itemize}
+\item tout $x \in \mathbb{N}$ est en relation avec son reste $r \in \{0, 1, 2\}$ dans la division par $3$ (car $x - r$ est un multiple de $3$), donc $\operatorname{cl}(x) = \operatorname{cl}(r)$ ;
+\item $0$, $1$ et $2$ ne sont pas en relation deux à deux (les différences $1$, $2$, $1$ ne sont pas des multiples de $3$), donc leurs classes sont distinctes.
+\end{itemize}
+Il y a exactement 3 classes :
+
+\[\operatorname{cl}(0) = \{0, 3, 6, \dots\}, \quad \operatorname{cl}(1) = \{1, 4, 7, \dots\}, \quad \operatorname{cl}(2) = \{2, 5, 8, \dots\}.\]
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Les trois propriétés se rédigent chacune avec « Soient… supposons… donc… », comme une implication.
+\item Pour « exactement 3 classes » il faut deux choses : \textbf{au plus} 3 (tout élément est dans l'une des trois) et \textbf{au moins} 3 (elles sont distinctes).
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 2.19} --- Dans $\mathbb{R}^2$, la relation $x + y' = x' + y$\hfill{\small\hyperref[e-m2-5-02-relation-plan-droites]{énoncé p.\,\pageref*{e-m2-5-02-relation-plan-droites}}}\label{c-m2-5-02-relation-plan-droites}\par\nopagebreak
+
+On remarque que $x + y' = x' + y \iff x - y = x' - y'$ : deux points sont en relation quand ils ont la même valeur de $x - y$.
+
+\textbf{Réflexivité.} $x - y = x - y$, donc $(x, y) \,\mathcal{R}\, (x, y)$.
+
+\textbf{Symétrie.} Si $x - y = x' - y'$, alors $x' - y' = x - y$.
+
+\textbf{Transitivité.} Si $x - y = x' - y'$ et $x' - y' = x'' - y''$, alors $x - y = x'' - y''$.
+
+$\mathcal{R}$ est donc une relation d'équivalence.
+
+\textbf{Les classes.} La classe de $(x_0, y_0)$, avec $c = x_0 - y_0$, est
+
+\[\{(x, y) \in \mathbb{R}^2 \mid x - y = c\} = \{(x, y) \mid y = x - c\},\]
+c'est-à-dire la droite d'équation $y = x - c$, de direction le vecteur $(1, 1)$ (parallèle à la première bissectrice $y = x$).
+
+Donc : $(x, y)$ et $(x', y')$ sont dans la même classe $\iff$ $x - y = x' - y'$ $\iff$ ils sont sur une même droite de vecteur directeur $(1, 1)$.
+
+(Pour le dernier « $\iff$ » : si $x - y = x' - y'$, posons $t = x' - x$, alors $y' - y = t$ aussi, donc $(x', y') = (x, y) + t(1, 1)$ ; réciproquement, si $(x', y') = (x + t, y + t)$, alors $x' - y' = x - y$.)
+
+Les classes d'équivalence sont les droites parallèles à $y = x$ : elles forment une partition du plan.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Réécrire la relation sous la forme « même valeur de $x - y$ » rend les trois propriétés immédiates : le dire explicitement.
+\item Donner la direction précisément (vecteur $(1, 1)$), pas seulement « une droite ».
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 2.20} --- Tables d'addition et de multiplication de $\mathbb{Z}/6\mathbb{Z}$\hfill{\small\hyperref[e-m2-5-03-tables-z6z]{énoncé p.\,\pageref*{e-m2-5-03-tables-z6z}}}\label{c-m2-5-03-tables-z6z}\par\nopagebreak
+
+On calcule $p + q$ (ou $p \times q$) puis on prend le reste de la division par $6$. Dans les tables, on écrit $k$ pour $\overline{k}$.
+
+\textbf{Addition dans $\mathbb{Z}/6\mathbb{Z}$}
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+$+$ & 0 & 1 & 2 & 3 & 4 & 5 \\ \hline\hline
+\textbf{0} & 0 & 1 & 2 & 3 & 4 & 5 \\ \hline
+\textbf{1} & 1 & 2 & 3 & 4 & 5 & 0 \\ \hline
+\textbf{2} & 2 & 3 & 4 & 5 & 0 & 1 \\ \hline
+\textbf{3} & 3 & 4 & 5 & 0 & 1 & 2 \\ \hline
+\textbf{4} & 4 & 5 & 0 & 1 & 2 & 3 \\ \hline
+\textbf{5} & 5 & 0 & 1 & 2 & 3 & 4 \\ \hline
+\end{tabular}
+\end{center}
+\textbf{Multiplication dans $\mathbb{Z}/6\mathbb{Z}$}
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+$\times$ & 0 & 1 & 2 & 3 & 4 & 5 \\ \hline\hline
+\textbf{0} & 0 & 0 & 0 & 0 & 0 & 0 \\ \hline
+\textbf{1} & 0 & 1 & 2 & 3 & 4 & 5 \\ \hline
+\textbf{2} & 0 & 2 & 4 & 0 & 2 & 4 \\ \hline
+\textbf{3} & 0 & 3 & 0 & 3 & 0 & 3 \\ \hline
+\textbf{4} & 0 & 4 & 2 & 0 & 4 & 2 \\ \hline
+\textbf{5} & 0 & 5 & 4 & 3 & 2 & 1 \\ \hline
+\end{tabular}
+\end{center}
+Par exemple $\overline{4} \times \overline{5} = \overline{20} = \overline{2}$ car $20 = 3 \times 6 + 2$.
+
+\textbf{À remarquer :} $\overline{2} \times \overline{3} = \overline{6} = \overline{0}$ alors que $\overline{2} \neq \overline{0}$ et $\overline{3} \neq \overline{0}$ : dans $\mathbb{Z}/6\mathbb{Z}$, un produit peut être nul sans qu'aucun facteur ne le soit.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Toujours réduire le résultat dans $\{0, 1, \dots, 5\}$ (reste de la division par 6).
+\item Les tables sont symétriques par rapport à la diagonale (l'addition et la multiplication sont commutatives) : ça permet de vérifier.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 2.21} --- Tables de $\mathbb{Z}/5\mathbb{Z}$ et de $\mathbb{Z}/8\mathbb{Z}$\hfill{\small\hyperref[e-m2-5-04-tables-z5z-z8z]{énoncé p.\,\pageref*{e-m2-5-04-tables-z5z-z8z}}}\label{c-m2-5-04-tables-z5z-z8z}\par\nopagebreak
+
+On écrit $k$ pour $\overline{k}$.
+
+\textbf{$\mathbb{Z}/5\mathbb{Z}$, addition}
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+$+$ & 0 & 1 & 2 & 3 & 4 \\ \hline\hline
+\textbf{0} & 0 & 1 & 2 & 3 & 4 \\ \hline
+\textbf{1} & 1 & 2 & 3 & 4 & 0 \\ \hline
+\textbf{2} & 2 & 3 & 4 & 0 & 1 \\ \hline
+\textbf{3} & 3 & 4 & 0 & 1 & 2 \\ \hline
+\textbf{4} & 4 & 0 & 1 & 2 & 3 \\ \hline
+\end{tabular}
+\end{center}
+\textbf{$\mathbb{Z}/5\mathbb{Z}$, multiplication}
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+$\times$ & 0 & 1 & 2 & 3 & 4 \\ \hline\hline
+\textbf{0} & 0 & 0 & 0 & 0 & 0 \\ \hline
+\textbf{1} & 0 & 1 & 2 & 3 & 4 \\ \hline
+\textbf{2} & 0 & 2 & 4 & 1 & 3 \\ \hline
+\textbf{3} & 0 & 3 & 1 & 4 & 2 \\ \hline
+\textbf{4} & 0 & 4 & 3 & 2 & 1 \\ \hline
+\end{tabular}
+\end{center}
+\textbf{$\mathbb{Z}/8\mathbb{Z}$, addition}
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|}
+\hline
+$+$ & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 \\ \hline\hline
+\textbf{0} & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 \\ \hline
+\textbf{1} & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 0 \\ \hline
+\textbf{2} & 2 & 3 & 4 & 5 & 6 & 7 & 0 & 1 \\ \hline
+\textbf{3} & 3 & 4 & 5 & 6 & 7 & 0 & 1 & 2 \\ \hline
+\textbf{4} & 4 & 5 & 6 & 7 & 0 & 1 & 2 & 3 \\ \hline
+\textbf{5} & 5 & 6 & 7 & 0 & 1 & 2 & 3 & 4 \\ \hline
+\textbf{6} & 6 & 7 & 0 & 1 & 2 & 3 & 4 & 5 \\ \hline
+\textbf{7} & 7 & 0 & 1 & 2 & 3 & 4 & 5 & 6 \\ \hline
+\end{tabular}
+\end{center}
+\textbf{$\mathbb{Z}/8\mathbb{Z}$, multiplication}
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|}
+\hline
+$\times$ & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 \\ \hline\hline
+\textbf{0} & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \hline
+\textbf{1} & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 \\ \hline
+\textbf{2} & 0 & 2 & 4 & 6 & 0 & 2 & 4 & 6 \\ \hline
+\textbf{3} & 0 & 3 & 6 & 1 & 4 & 7 & 2 & 5 \\ \hline
+\textbf{4} & 0 & 4 & 0 & 4 & 0 & 4 & 0 & 4 \\ \hline
+\textbf{5} & 0 & 5 & 2 & 7 & 4 & 1 & 6 & 3 \\ \hline
+\textbf{6} & 0 & 6 & 4 & 2 & 0 & 6 & 4 & 2 \\ \hline
+\textbf{7} & 0 & 7 & 6 & 5 & 4 & 3 & 2 & 1 \\ \hline
+\end{tabular}
+\end{center}
+\textbf{À remarquer :}
+
+\begin{itemize}
+\item Dans $\mathbb{Z}/5\mathbb{Z}$, chaque ligne non nulle de la multiplication contient $1$ : tout $\overline{p} \neq \overline{0}$ a un inverse ($\overline{2} \times \overline{3} = \overline{1}$, $\overline{4} \times \overline{4} = \overline{1}$), et un produit n'est nul que si un facteur l'est.
+\item Dans $\mathbb{Z}/8\mathbb{Z}$ (comme dans $\mathbb{Z}/6\mathbb{Z}$), ce n'est pas le cas : $\overline{2} \times \overline{4} = \overline{0}$, $\overline{4} \times \overline{4} = \overline{0}$, et $\overline{2}$ n'a pas d'inverse (sa ligne ne contient pas $1$).
+\item La différence vient de ce que $5$ est premier, pas $6$ ni $8$ : on le reverra en arithmétique.
+\end{itemize}
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Réduire chaque résultat modulo $n$ (reste de la division par $n$).
+\item Astuce de vérification : $\overline{n - 1} = \overline{-1}$, donc la dernière ligne de la multiplication est la ligne $1$ à l'envers.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 2.22} --- Le graphe de $f(x) = 2x + 1$\hfill{\small\hyperref[e-ch2-01-graphe-2x-plus-1]{énoncé p.\,\pageref*{e-ch2-01-graphe-2x-plus-1}}}\label{c-ch2-01-graphe-2x-plus-1}\par\nopagebreak
+
+Par définition, $\Gamma_f = \{(x, f(x)) \mid x \in \mathbb{R}\}$ : un couple $(x, y) \in \mathbb{R} \times \mathbb{R}$ est dans $\Gamma_f$ si et seulement si $y = f(x)$.
+
+\begin{enumerate}
+\item $f(1) = 2 \times 1 + 1 = 3$, donc $(1, 3) \in \Gamma_f$. $f(0) = 2 \times 0 + 1 = 1 \neq 0$, donc $(0, 0) \notin \Gamma_f$.
+\item $\Gamma_f = \{(x, 2x + 1) \mid x \in \mathbb{R}\}$. C'est une partie de $\mathbb{R} \times \mathbb{R}$ (géométriquement, la droite d'équation $y = 2x + 1$).
+\end{enumerate}
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Justifier par le critère $(x, y) \in \Gamma_f \iff y = f(x)$, en calculant $f(x)$.
+\item Le graphe est un ensemble de \textbf{couples}, pas un ensemble de nombres.
+\item Écrire $f(x)$ et non $f'(x)$ ($f'$ est la dérivée).
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 2.23} --- Images directes par $x \mapsto x^2$\hfill{\small\hyperref[e-ch2-03-image-directe-carre]{énoncé p.\,\pageref*{e-ch2-03-image-directe-carre}}}\label{c-ch2-03-image-directe-carre}\par\nopagebreak
+
+Rappel : $f(A) = \{f(x) \mid x \in A\}$, l'ensemble des valeurs prises par $f$ quand $x$ parcourt $A$.
+
+\begin{enumerate}
+\item La fonction carré est croissante sur $[0, +\infty[$, qui contient $[1, 3]$. Pour $x \in [1, 3]$ : $1 \leq x \leq 3$ donne $1 \leq x^2 \leq 9$, donc $f([1, 3]) \subset [1, 9]$. Réciproquement, tout $y \in [1, 9]$ s'écrit $y = (\sqrt{y})^2$ avec $\sqrt{y} \in [1, 3]$, donc $y \in f([1, 3])$. Ainsi $f([1, 3]) = [1, 9]$.
+\item Ce n'est \textbf{pas} $[f(-2), f(1)] = [4, 1]$ ni $[1, 4]$ : $f$ n'est pas monotone sur $[-2, 1]$. Pour $x \in [-2, 1]$, on a $|x| \leq 2$ donc $0 \leq x^2 \leq 4$ : $f([-2, 1]) \subset [0, 4]$. Réciproquement, soit $y \in [0, 4]$ : $x = -\sqrt{y}$ appartient à $[-2, 0] \subset [-2, 1]$ et $f(x) = y$. Ainsi $f([-2, 1]) = [0, 4]$ (la valeur $0$ est atteinte en $x = 0$).
+\end{enumerate}
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Ne pas se contenter des valeurs aux bornes : regarder toutes les valeurs prises sur l'intervalle.
+\item Pour une égalité d'ensembles, montrer les \textbf{deux inclusions} (ou au moins justifier que chaque valeur est atteinte).
+\item Utiliser la croissance seulement sur un intervalle où elle est vraie.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 2.24} --- Cardinal d'une réunion\hfill{\small\hyperref[e-ch2-04-cardinal-union]{énoncé p.\,\pageref*{e-ch2-04-cardinal-union}}}\label{c-ch2-04-cardinal-union}\par\nopagebreak
+
+\begin{enumerate}
+\item $A \cap B = \{2, 4, 6\}$, donc $\operatorname{Card}(A \cap B) = 3$.
+\item D'après la formule $\operatorname{Card}(A \cup B) = \operatorname{Card} A + \operatorname{Card} B - \operatorname{Card}(A \cap B)$ : $\operatorname{Card}(A \cup B) = 6 + 5 - 3 = 8$.
+\item $A \cup B = \{1, 2, 3, 4, 5, 6, 8, 10\}$, qui a bien $8$ éléments.
+\end{enumerate}
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Écrire $\operatorname{Card}(A \cap B)$ (un nombre) et non « $A \cap B$ » (un ensemble) dans un calcul.
+\item Citer la formule avant de l'appliquer.
+\end{itemize}
+
+}
+
+\subsection{Chapitre 7 : Systèmes linéaires}
+
+\par\medskip\noindent\textbf{Exercice 7.1} --- Un système $2 \times 2$ résolu de trois façons\hfill{\small\hyperref[e-m7-1-01-systeme-trois-methodes]{énoncé p.\,\pageref*{e-m7-1-01-systeme-trois-methodes}}}\label{c-m7-1-01-systeme-trois-methodes}\par\nopagebreak
+
+\textbf{Les droites.} $x - 2y = -1$ passe par $(-1, 0)$ et $(1, 1)$ ; $-x + 3y = 3$ passe par $(-3, 0)$ et $(0, 1)$. Leurs pentes ($\tfrac12$ et $\tfrac13$) sont différentes : elles se coupent en un seul point, donc le système a une unique solution.
+
+\textbf{Substitution.} La première équation donne $x = 2y - 1$. On remplace dans la seconde : $-(2y - 1) + 3y = 3$, soit $y + 1 = 3$, donc $y = 2$, puis $x = 2 \times 2 - 1 = 3$.
+
+\textbf{Cramer.} Le déterminant vaut $\begin{vmatrix} 1 & -2 \\ -1 & 3 \end{vmatrix} = 1 \times 3 - (-2)(-1) = 1 \neq 0$, donc il y a une unique solution :
+
+\[x = \frac{\begin{vmatrix} -1 & -2 \\ 3 & 3 \end{vmatrix}}{1} = -3 + 6 = 3, \qquad y = \frac{\begin{vmatrix} 1 & -1 \\ -1 & 3 \end{vmatrix}}{1} = 3 - 1 = 2.\]
+\textbf{Inverse de matrice.} $A = \begin{pmatrix} 1 & -2 \\ -1 & 3 \end{pmatrix}$, $\det A = 1$, donc $A^{-1} = \dfrac{1}{1}\begin{pmatrix} 3 & 2 \\ 1 & 1 \end{pmatrix}$ et
+
+\[X = A^{-1} Y = \begin{pmatrix} 3 & 2 \\ 1 & 1 \end{pmatrix}\begin{pmatrix} -1 \\ 3 \end{pmatrix} = \begin{pmatrix} -3 + 6 \\ -1 + 3 \end{pmatrix} = \begin{pmatrix} 3 \\ 2 \end{pmatrix}.\]
+\textbf{Vérification} : $3 - 4 = -1$ et $-3 + 6 = 3$. L'ensemble des solutions est $\{(3, 2)\}$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Cramer : au numérateur de $x$, on remplace la \textbf{première} colonne par le second membre ; pour $y$, la \textbf{seconde}. Le dénominateur est toujours le déterminant.
+\item Inverse d'une matrice $2 \times 2$ : on \textbf{échange} $a$ et $d$, on \textbf{change le signe} de $b$ et $c$, on divise par $ad - bc$.
+\item Toujours vérifier la solution dans les deux équations, et conclure par l'ensemble des solutions.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 7.2} --- Un second système $2 \times 2$, trois méthodes\hfill{\small\hyperref[e-m7-1-02-systeme-solution-fractionnaire]{énoncé p.\,\pageref*{e-m7-1-02-systeme-solution-fractionnaire}}}\label{c-m7-1-02-systeme-solution-fractionnaire}\par\nopagebreak
+
+\textbf{Les droites.} $2x - y = 4$ (pente $2$) passe par $(2, 0)$ et $(0, -4)$ ; $3x + 3y = -5$ (pente $-1$) passe par $(0, -\tfrac53)$ et $(-\tfrac53, 0)$. Pentes différentes : un seul point d'intersection.
+
+\textbf{Substitution.} La première équation donne $y = 2x - 4$. Dans la seconde : $3x + 3(2x - 4) = -5$, soit $9x = 7$, donc $x = \dfrac79$, puis $y = \dfrac{14}{9} - 4 = -\dfrac{22}{9}$.
+
+\textbf{Cramer.} $\begin{vmatrix} 2 & -1 \\ 3 & 3 \end{vmatrix} = 6 + 3 = 9 \neq 0$, et
+
+\[x = \frac{\begin{vmatrix} 4 & -1 \\ -5 & 3 \end{vmatrix}}{9} = \frac{12 - 5}{9} = \frac79, \qquad y = \frac{\begin{vmatrix} 2 & 4 \\ 3 & -5 \end{vmatrix}}{9} = \frac{-10 - 12}{9} = -\frac{22}{9}.\]
+\textbf{Inverse de matrice.} $A^{-1} = \dfrac19\begin{pmatrix} 3 & 1 \\ -3 & 2 \end{pmatrix}$, donc
+
+\[X = A^{-1}\begin{pmatrix} 4 \\ -5 \end{pmatrix} = \frac19\begin{pmatrix} 12 - 5 \\ -12 - 10 \end{pmatrix} = \begin{pmatrix} 7/9 \\ -22/9 \end{pmatrix}.\]
+\textbf{Vérification} : $\tfrac{14}{9} + \tfrac{22}{9} = 4$ et $\tfrac{21}{9} - \tfrac{66}{9} = -5$. L'ensemble des solutions est $\left\{\left(\tfrac79, -\tfrac{22}{9}\right)\right\}$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Les signes dans les déterminants : $\begin{vmatrix} 2 & -1 \\ 3 & 3 \end{vmatrix} = 2 \times 3 - (-1) \times 3 = 9$, pas $3$.
+\item Garder les fractions exactes, ne pas passer aux décimaux.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 7.3} --- Système avec paramètre $t$ (second membre $t^2$, $t$)\hfill{\small\hyperref[e-m7-1-03-parametre-t-carre]{énoncé p.\,\pageref*{e-m7-1-03-parametre-t-carre}}}\label{c-m7-1-03-parametre-t-carre}\par\nopagebreak
+
+Le déterminant du système est
+
+\[\begin{vmatrix} 2 & -1 \\ 4 & -3 \end{vmatrix} = 2 \times (-3) - (-1) \times 4 = -6 + 4 = -2.\]
+Il ne dépend pas de $t$ et n'est jamais nul : pour \textbf{tout} $t$, le système a une unique solution. Par Cramer :
+
+\[x = \frac{\begin{vmatrix} t^2 & -1 \\ t & -3 \end{vmatrix}}{-2} = \frac{-3t^2 + t}{-2} = \frac{3t^2 - t}{2}, \qquad y = \frac{\begin{vmatrix} 2 & t^2 \\ 4 & t \end{vmatrix}}{-2} = \frac{2t - 4t^2}{-2} = 2t^2 - t.\]
+\textbf{Vérification} : $2 \cdot \frac{3t^2 - t}{2} - (2t^2 - t) = t^2$ et $4 \cdot \frac{3t^2 - t}{2} - 3(2t^2 - t) = t$.
+
+Pour tout $t \in \mathbb{R}$, l'ensemble des solutions est $\left\{\left(\frac{3t^2 - t}{2},\ 2t^2 - t\right)\right\}$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Le paramètre est dans le \textbf{second membre} seulement : le déterminant ne dépend pas de $t$, donc pas de discussion de cas.
+\item Le déterminant est négatif : attention aux signes en divisant par $-2$.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 7.4} --- Discuter suivant $t$ : $(t-1)x + y = 1$, $2x + ty = -1$\hfill{\small\hyperref[e-m7-1-04-discuter-parametre-a]{énoncé p.\,\pageref*{e-m7-1-04-discuter-parametre-a}}}\label{c-m7-1-04-discuter-parametre-a}\par\nopagebreak
+
+Le déterminant vaut
+
+\[\begin{vmatrix} t - 1 & 1 \\ 2 & t \end{vmatrix} = t(t - 1) - 2 = t^2 - t - 2 = (t - 2)(t + 1).\]
+\textbf{Premier cas : $t \neq 2$ et $t \neq -1$.} Le déterminant est non nul, il y a une unique solution :
+
+\[x = \frac{\begin{vmatrix} 1 & 1 \\ -1 & t \end{vmatrix}}{(t-2)(t+1)} = \frac{t + 1}{(t-2)(t+1)} = \frac{1}{t - 2}, \qquad y = \frac{\begin{vmatrix} t - 1 & 1 \\ 2 & -1 \end{vmatrix}}{(t-2)(t+1)} = \frac{-t - 1}{(t-2)(t+1)} = -\frac{1}{t - 2}.\]
+L'ensemble des solutions est $\left\{\left(\frac{1}{t-2}, -\frac{1}{t-2}\right)\right\}$.
+
+\textbf{Deuxième cas : $t = 2$.} Le système devient $x + y = 1$ et $2x + 2y = -1$, c'est-à-dire $x + y = -\tfrac12$ : les deux équations sont incompatibles. L'ensemble des solutions est $\varnothing$.
+
+\textbf{Troisième cas : $t = -1$.} Le système devient $-2x + y = 1$ et $2x - y = -1$ : la seconde équation est la première multipliée par $-1$. Il reste une seule équation, $y = 1 + 2x$, et une infinité de solutions : $\{(x, 1 + 2x) \mid x \in \mathbb{R}\}$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Factoriser le déterminant pour trouver les valeurs \textbf{interdites} ($t = 2$ et $t = -1$), puis traiter chacune à part : en ces valeurs, Cramer ne s'applique plus.
+\item On ne simplifie par $t + 1$ que parce qu'on est dans le cas $t \neq -1$.
+\item Dans les cas particuliers, remplacer $t$ par sa valeur dans le système de départ et conclure : aucune solution ou une infinité (avec l'ensemble écrit).
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 7.5} --- Discuter suivant $t$ : $tx - y = 1$, $x + (t-2)y = -1$\hfill{\small\hyperref[e-m7-1-05-discuter-parametre-b]{énoncé p.\,\pageref*{e-m7-1-05-discuter-parametre-b}}}\label{c-m7-1-05-discuter-parametre-b}\par\nopagebreak
+
+Le déterminant vaut
+
+\[\begin{vmatrix} t & -1 \\ 1 & t - 2 \end{vmatrix} = t(t - 2) - (-1) \times 1 = t^2 - 2t + 1 = (t - 1)^2.\]
+\textbf{Premier cas : $t \neq 1$.} Unique solution :
+
+\[x = \frac{\begin{vmatrix} 1 & -1 \\ -1 & t - 2 \end{vmatrix}}{(t-1)^2} = \frac{t - 3}{(t-1)^2}, \qquad y = \frac{\begin{vmatrix} t & 1 \\ 1 & -1 \end{vmatrix}}{(t-1)^2} = \frac{-t - 1}{(t-1)^2}.\]
+Vérification de la première équation : $\dfrac{t(t - 3) + (t + 1)}{(t-1)^2} = \dfrac{t^2 - 2t + 1}{(t-1)^2} = 1$.
+
+L'ensemble des solutions est $\left\{\left(\frac{t-3}{(t-1)^2}, -\frac{t+1}{(t-1)^2}\right)\right\}$.
+
+\textbf{Second cas : $t = 1$.} Le système devient $x - y = 1$ et $x - y = -1$ : incompatible. L'ensemble des solutions est $\varnothing$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Reconnaître l'identité remarquable $t^2 - 2t + 1 = (t - 1)^2$ : une seule valeur interdite.
+\item Le signe dans le déterminant : $-(-1) \times 1 = +1$.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 7.6} --- Fabriquer des systèmes de 4 équations à 3 inconnues\hfill{\small\hyperref[e-m7-2-01-construire-systemes-4x3]{énoncé p.\,\pageref*{e-m7-2-01-construire-systemes-4x3}}}\label{c-m7-2-01-construire-systemes-4x3}\par\nopagebreak
+
+Beaucoup de réponses sont possibles ; voici une méthode simple.
+
+\textbf{Aucune solution} : deux équations contradictoires suffisent.
+
+\[\begin{cases} x + y + z = 1 \\ x + y + z = 2 \\ x = 0 \\ y = 0 \end{cases}\]
+Les deux premières équations ne peuvent pas être vraies en même temps ($1 \neq 2$) : le système est incompatible.
+
+\textbf{Infinité de solutions} : quatre fois « la même » équation (ou des multiples).
+
+\[\begin{cases} x + y + z = 1 \\ 2x + 2y + 2z = 2 \\ 3x + 3y + 3z = 3 \\ -x - y - z = -1 \end{cases}\]
+Toutes les équations équivalent à $x + y + z = 1$ ; par exemple $(1, 0, 0)$ et $(0, 1, 0)$ sont solutions, et plus généralement tous les $(x, y, 1 - x - y)$ avec $x, y \in \mathbb{R}$.
+
+\textbf{Solution unique} : on impose chaque inconnue, puis on ajoute une équation compatible.
+
+\[\begin{cases} x = 1 \\ y = 2 \\ z = 3 \\ x + y + z = 6 \end{cases}\]
+Les trois premières équations forcent $(x, y, z) = (1, 2, 3)$, qui vérifie aussi la quatrième ($1 + 2 + 3 = 6$). L'ensemble des solutions est $\{(1, 2, 3)\}$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Justifier : pour « aucune », montrer la contradiction ; pour « infinité », exhiber au moins deux solutions différentes (le théorème 1 donne alors l'infinité) ou décrire l'ensemble ; pour « unique », montrer que les équations forcent les valeurs \textbf{et} que ces valeurs vérifient toutes les équations.
+\item Dans le cas « unique », la 4e équation doit être compatible avec les autres, sinon on retombe sur « aucune solution ».
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 7.7} --- Système à $n$ équations $x_i - x_{i+1} = 1$, $x_n = 1$\hfill{\small\hyperref[e-m7-2-02-systeme-n-equations-cascade]{énoncé p.\,\pageref*{e-m7-2-02-systeme-n-equations-cascade}}}\label{c-m7-2-02-systeme-n-equations-cascade}\par\nopagebreak
+
+On remonte depuis la dernière équation. $(L_n)$ donne $x_n = 1$. Puis $(L_{n-1})$ donne $x_{n-1} = x_n + 1 = 2$, $(L_{n-2})$ donne $x_{n-2} = 3$, etc. On conjecture
+
+\[x_i = n - i + 1 \quad \text{pour tout } i \in \{1, \dots, n\}.\]
+\textbf{Les valeurs sont forcées} (récurrence descendante). Pour $i = n$ : $x_n = 1 = n - n + 1$. Si $x_{i+1} = n - i$ pour un certain $i \leqslant n - 1$, alors $(L_i)$ donne $x_i = x_{i+1} + 1 = n - i + 1$. Donc toute solution vérifie $x_i = n - i + 1$ pour tout $i$.
+
+\textbf{Réciproquement, c'est bien une solution} : $x_n = 1$, et pour $i \leqslant n - 1$, $x_i - x_{i+1} = (n - i + 1) - (n - i) = 1$.
+
+Le système a une unique solution : $(x_1, \dots, x_n) = (n, n - 1, \dots, 2, 1)$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Calculer quelques valeurs pour deviner la formule est une bonne idée, mais il faut ensuite la \textbf{justifier} (récurrence, ici descendante).
+\item Penser à la réciproque : vérifier que le $n$-uplet trouvé satisfait \textbf{toutes} les équations.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 7.8} --- Trois systèmes (1/3) — 3 équations, 4 inconnues\hfill{\small\hyperref[e-m7-2-04-trois-systemes-a]{énoncé p.\,\pageref*{e-m7-2-04-trois-systemes-a}}}\label{c-m7-2-04-trois-systemes-a}\par\nopagebreak
+
+Le système est déjà \textbf{échelonné} : on remonte depuis la dernière ligne. Il y a 4 inconnues et 3 pivots ($x_1$, $x_2$, $x_3$), donc une variable libre : $x_4$.
+
+\begin{itemize}
+\item $L_3$ : $x_3 = -2x_4$.
+\item $L_2$ : $x_2 = 9 - 2x_3 - 3x_4 = 9 + 4x_4 - 3x_4 = 9 + x_4$.
+\item $L_1$ : $x_1 = -2x_2 - 3x_3 - 4x_4 = -18 - 2x_4 + 6x_4 - 4x_4 = -18$.
+\end{itemize}
+\[\mathcal{S} = \{(-18,\ 9 + x_4,\ -2x_4,\ x_4) \mid x_4 \in \mathbb{R}\}.\]
+Une infinité de solutions, avec un paramètre. $x_1$ vaut toujours $-18$ : une coordonnée constante n'a rien d'anormal.
+
+\textbf{Vérification} avec $x_4 = 1$, soit $(-18, 10, -2, 1)$ : $-18 + 20 - 6 + 4 = 0$ ✓, $10 - 4 + 3 = 9$ ✓, $-2 + 2 = 0$ ✓.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Erreur du 13/11 : signe en remplaçant. Ici $-3x_3 = -3 \times (-2x_4) = +6x_4$ : écrire le produit avant de simplifier.
+\item Un seul paramètre ($x_4$), et \textbf{toutes} les coordonnées écrites avec lui, y compris $x_4$ lui-même en 4e position. Ne pas oublier « $\mid x_4 \in \mathbb{R}$ ».
+\item Vérifier dans le système \textbf{de départ} avec une valeur du paramètre.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 7.9} --- Trois systèmes (2/3) — 3 équations, 3 inconnues\hfill{\small\hyperref[e-m7-2-05-trois-systemes-b]{énoncé p.\,\pageref*{e-m7-2-05-trois-systemes-b}}}\label{c-m7-2-05-trois-systemes-b}\par\nopagebreak
+
+Pivot $x_1$ dans $L_1$ ; on élimine $x_1$ dessous :
+
+\[\begin{cases} x_1 + 2x_2 + 3x_3 = 1 \\ \phantom{x_1} - x_2 - 2x_3 = 1 & L_2 \leftarrow L_2 - L_1 \\ \phantom{x_1} - 3x_2 - 2x_3 = 2 & L_3 \leftarrow L_3 - L_1 \end{cases}\]
+Pivot $-x_2$ dans $L_2$ ; on élimine $x_2$ dans $L_3$ :
+
+\[L_3 \leftarrow L_3 - 3L_2 : \quad 4x_3 = -1.\]
+Système échelonné, 3 pivots pour 3 inconnues : une solution unique. On remonte :
+
+\begin{itemize}
+\item $x_3 = -\dfrac{1}{4}$ ;
+\item $-x_2 = 1 + 2x_3 = 1 - \dfrac{1}{2} = \dfrac{1}{2}$, donc $x_2 = -\dfrac{1}{2}$ ;
+\item $x_1 = 1 - 2x_2 - 3x_3 = 1 + 1 + \dfrac{3}{4} = \dfrac{11}{4}$.
+\end{itemize}
+\[\mathcal{S} = \left\{\left(\tfrac{11}{4},\ -\tfrac{1}{2},\ -\tfrac{1}{4}\right)\right\}.\]
+\textbf{Vérification} : $\frac{11}{4} - 1 - \frac{3}{4} = 1$ ✓ ; $\frac{11}{4} - \frac{2}{4} - \frac{1}{4} = 2$ ✓ ; $\frac{11}{4} + \frac{2}{4} - \frac{1}{4} = 3$ ✓.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item $L_3 - 3L_2$ : $-2x_3 - 3 \times (-2x_3) = +4x_3$ et $2 - 3 \times 1 = -1$. Bien distribuer le $-3$ sur \textbf{toute} la ligne, second membre compris.
+\item Écrire chaque opération ($L_2 \leftarrow L_2 - L_1$…) à côté de la ligne modifiée : c'est attendu au CAPES.
+\item Solution unique : on écrit quand même un \textbf{ensemble}, $\mathcal{S} = \{(\dots)\}$, avec les accolades.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 7.10} --- Trois systèmes (3/3) — 4 équations, 4 inconnues\hfill{\small\hyperref[e-m7-2-06-trois-systemes-c]{énoncé p.\,\pageref*{e-m7-2-06-trois-systemes-c}}}\label{c-m7-2-06-trois-systemes-c}\par\nopagebreak
+
+Les trois premières lignes sont déjà échelonnées ; on élimine dans $L_4$ avec chaque pivot, l'un après l'autre :
+
+\begin{itemize}
+\item $L_4 \leftarrow L_4 - L_1$ : $x_2 + 2x_3 + x_4 = -1$ ;
+\item $L_4 \leftarrow L_4 - L_2$ : $x_3 + x_4 = -3$ ;
+\item $L_4 \leftarrow L_4 - L_3$ : $0 = -6$.
+\end{itemize}
+La dernière ligne dit $0 = -6$, ce qui est impossible : le système n'a \textbf{aucune solution}, $\mathcal{S} = \emptyset$.
+
+\textbf{Lecture directe} : $L_1 + L_2 + L_3$ donne $x_1 + 2x_2 + 2x_3 + x_4 = 6$, alors que $L_4$ impose que cette même expression vaille $0$.
+
+Les trois systèmes du n° 3 couvrent ainsi les trois cas du théorème 1 : une infinité, une seule, aucune.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Une ligne « $0 = c$ » avec $c \neq 0$ : le système est \textbf{incompatible}, on s'arrête et on conclut $\mathcal{S} = \emptyset$. Une ligne « $0 = 0$ » est au contraire une équation redondante, qu'on supprime.
+\item Conclure par une phrase : « Le système n'a pas de solution », pas seulement « $0 = -6$ ».
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 7.11} --- Système homogène avec une solution non nulle\hfill{\small\hyperref[e-m7-2-03-homogene-infinite]{énoncé p.\,\pageref*{e-m7-2-03-homogene-infinite}}}\label{c-m7-2-03-homogene-infinite}\par\nopagebreak
+
+Notons le système homogène $a_{i1} x_1 + \dots + a_{ip} x_p = 0$ pour $i = 1, \dots, n$, et soit $(s_1, \dots, s_p) \neq (0, \dots, 0)$ une solution.
+
+\textbf{Tous les multiples sont solutions.} Soit $\lambda \in \mathbb{R}$. Pour tout $i$,
+
+\[a_{i1}(\lambda s_1) + \dots + a_{ip}(\lambda s_p) = \lambda\,(a_{i1} s_1 + \dots + a_{ip} s_p) = \lambda \times 0 = 0,\]
+donc $(\lambda s_1, \dots, \lambda s_p)$ est solution.
+
+\textbf{Ils sont deux à deux distincts.} Comme la solution n'est pas nulle, il existe $k$ tel que $s_k \neq 0$. Si $\lambda \neq \mu$, alors $\lambda s_k \neq \mu s_k$ (car $(\lambda - \mu) s_k \neq 0$), donc $(\lambda s_1, \dots, \lambda s_p) \neq (\mu s_1, \dots, \mu s_p)$.
+
+On obtient ainsi une solution différente pour chaque réel $\lambda$ : il y en a une infinité.
+
+(Variante : $(0, \dots, 0)$ et $(s_1, \dots, s_p)$ sont deux solutions distinctes, donc par le théorème 1 il y en a une infinité. La preuve directe ci-dessus est plus instructive.)
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Le cœur de la preuve est la mise en facteur $\lambda(a_{i1} s_1 + \dots) = \lambda \times 0$ : l'écrire pour une équation $i$ quelconque, pas sur un exemple.
+\item Ne pas oublier de montrer que les solutions obtenues sont \textbf{différentes} : c'est là que sert l'hypothèse « non nulle ». C'est l'injectivité de $\lambda \mapsto \lambda s$, vue au chapitre 2.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 7.12} --- Refaire seul l'exemple du pivot de Gauss\hfill{\small\hyperref[e-m7-3-01-refaire-exemple-pivot]{énoncé p.\,\pageref*{e-m7-3-01-refaire-exemple-pivot}}}\label{c-m7-3-01-refaire-exemple-pivot}\par\nopagebreak
+
+\textbf{Partie A : forme échelonnée.} Le premier coefficient de $L_1$ est nul : $L_1 \leftrightarrow L_2$.
+
+\[\begin{cases} x_1 - 2x_2 + 3x_3 + 17x_4 = 4 \\ \phantom{x_1} - x_2 + 2x_3 + 13x_4 = 5 \\ -x_1 + 3x_2 - 3x_3 - 20x_4 = -1 \end{cases}\]
+\begin{itemize}
+\item $L_3 \leftarrow L_3 + L_1$ : $x_2 - 3x_4 = 3$.
+\item $L_2 \leftarrow -L_2$ : $x_2 - 2x_3 - 13x_4 = -5$.
+\item $L_3 \leftarrow L_3 - L_2$ : $2x_3 + 10x_4 = 8$, puis $L_3 \leftarrow \frac{1}{2} L_3$ : $x_3 + 5x_4 = 4$.
+\end{itemize}
+\textbf{Partie B : forme réduite} (du bas vers le haut).
+
+\begin{itemize}
+\item $L_2 \leftarrow L_2 + 2L_3$ : $x_2 - 3x_4 = 3$.
+\item $L_1 \leftarrow L_1 - 3L_3$ : $x_1 - 2x_2 + 2x_4 = -8$.
+\item $L_1 \leftarrow L_1 + 2L_2$ : $x_1 - 4x_4 = -2$. \[\begin{cases} x_1 - 4x_4 = -2 \\ x_2 - 3x_4 = 3 \\ x_3 + 5x_4 = 4 \end{cases}\]
+\end{itemize}
+\textbf{Partie C : solutions.} $x_4$ n'a pas de pivot, c'est la variable libre :
+
+\[\mathcal{S} = \{(4x_4 - 2,\ 3x_4 + 3,\ -5x_4 + 4,\ x_4) \mid x_4 \in \mathbb{R}\}.\]
+\textbf{Vérification} avec $x_4 = 0$, soit $(-2, 3, 4, 0)$ : $-3 + 8 = 5$ ✓ ; $-2 - 6 + 12 = 4$ ✓ ; $2 + 9 - 12 = -1$ ✓.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Partie A : de haut en bas, on crée des zéros \textbf{sous} chaque pivot. Partie B : de bas en haut, on crée des zéros \textbf{au-dessus}.
+\item Le pivot sert à éliminer, mais on ne le modifie pas pendant qu'on s'en sert : une seule ligne change à chaque opération.
+\item Résultat sous forme d'ensemble, avec le paramètre et « $\mid x_4 \in \mathbb{R}$ ».
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 7.13} --- Écrire des systèmes échelonnés, réduits ou non\hfill{\small\hyperref[e-m7-3-02-ecrire-systemes-echelonnes]{énoncé p.\,\pageref*{e-m7-3-02-ecrire-systemes-echelonnes}}}\label{c-m7-3-02-ecrire-systemes-echelonnes}\par\nopagebreak
+
+Beaucoup de réponses possibles. Il faut que le nombre de zéros en début de ligne augmente \textbf{strictement} d'une ligne à la suivante.
+
+\textbf{Échelonné, pas réduit :}
+
+\[\begin{cases} 2x_1 + x_2 + x_3 + x_4 + x_5 = 1 \\ \phantom{2x_1 + {}} x_2 + 3x_3 + x_4 + x_5 = 2 \\ \phantom{2x_1 + x_2 + 3{}} x_3 + x_4 + x_5 = 3 \\ \phantom{2x_1 + x_2 + 3x_3 + {}} x_4 + 2x_5 = 4 \end{cases}\]
+Zéros en tête : 0, 1, 2, 3, donc échelonné. Pas réduit : le premier coefficient de $L_1$ vaut 2 (et non 1).
+
+\textbf{Échelonné, non réduit, coefficients 0 ou 1 :}
+
+\[\begin{cases} x_1 + x_2 + x_3 + x_4 + x_5 = 1 \\ \phantom{x_1 + {}} x_2 + x_3 + x_4 + x_5 = 1 \\ \phantom{x_1 + x_2 + {}} x_3 + x_4 + x_5 = 1 \\ \phantom{x_1 + x_2 + x_3 + {}} x_4 + x_5 = 1 \end{cases}\]
+Échelonné, chaque pivot vaut 1, mais pas réduit : la colonne de $x_2$ contient un autre 1 que le pivot (dans $L_1$).
+
+\textbf{Échelonné réduit :}
+
+\[\begin{cases} x_1 + 2x_5 = 1 \\ x_2 - x_5 = 2 \\ x_3 + 3x_5 = 0 \\ x_4 + x_5 = 4 \end{cases}\]
+Chaque pivot vaut 1 et c'est le seul coefficient non nul de sa colonne ($x_1$, $x_2$, $x_3$, $x_4$). La colonne de $x_5$ n'a pas de pivot : elle peut contenir n'importe quoi.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Réduit = \textbf{deux} conditions en plus d'échelonné : pivots égaux à 1, et seul non nul de \textbf{leur} colonne. Les colonnes sans pivot ne sont pas concernées.
+\item Justifier en citant la définition (compter les zéros en tête, regarder les colonnes des pivots), pas seulement « on voit que ».
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 7.14} --- Résoudre trois systèmes déjà échelonnés\hfill{\small\hyperref[e-m7-3-03-resoudre-echelonnes]{énoncé p.\,\pageref*{e-m7-3-03-resoudre-echelonnes}}}\label{c-m7-3-03-resoudre-echelonnes}\par\nopagebreak
+
+\textbf{(a)} 4 pivots pour 4 inconnues : solution unique. On remonte : $x_4 = -2$ ; $2x_3 = 4 - x_4 = 6$ donc $x_3 = 3$ ; $x_2 = 3 - x_3 + 2x_4 = 3 - 3 - 4 = -4$ ; $2x_1 = 1 + x_2 - x_4 = 1 - 4 + 2 = -1$ donc $x_1 = -\frac{1}{2}$.
+
+\[\mathcal{S} = \left\{\left(-\tfrac{1}{2},\ -4,\ 3,\ -2\right)\right\}.\]
+Vérification de $L_1$ : $-1 + 4 - 2 = 1$ ✓.
+
+\textbf{(b)} Homogène, 3 équations pour 4 inconnues : une infinité de solutions (théorème 2). Pivots $x_1, x_2, x_3$ ; variable libre $x_4$. $x_3 = -\frac{x_4}{2}$ ; $x_2 = -x_3 = \frac{x_4}{2}$ ; $x_1 = -x_2 - x_4 = -\frac{3x_4}{2}$.
+
+\[\mathcal{S} = \left\{\left(-\tfrac{3}{2}x_4,\ \tfrac{1}{2}x_4,\ -\tfrac{1}{2}x_4,\ x_4\right) \mid x_4 \in \mathbb{R}\right\}.\]
+En posant $x_4 = 2t$, on peut écrire plus joliment $\mathcal{S} = \{(-3t,\ t,\ -t,\ 2t) \mid t \in \mathbb{R}\}$. Vérification avec $t = 1$ : $-3 + 1 + 2 = 0$ ✓, $1 - 1 = 0$ ✓, $-2 + 2 = 0$ ✓.
+
+\textbf{(c)} Pivots $x_1$ (colonne 1) et $x_3$ (colonne 3) ; variables libres $x_2$ et $x_4$. $x_3 = \frac{3}{2}x_4$ ; $x_1 = -2x_2 - x_4$.
+
+\[\mathcal{S} = \left\{\left(-2x_2 - x_4,\ x_2,\ \tfrac{3}{2}x_4,\ x_4\right) \mid x_2, x_4 \in \mathbb{R}\right\}.\]
+\textbf{Deux} paramètres. Vérification avec $x_2 = 0$, $x_4 = 2$ : $(-2, 0, 3, 2)$ donne $-2 + 2 = 0$ ✓ et $6 - 6 = 0$ ✓.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Les variables libres sont celles dont la colonne \textbf{n'a pas de pivot}, pas forcément « les dernières ». En (c), c'est $x_2$ et $x_4$.
+\item Nombre de paramètres = nombre d'inconnues − nombre de pivots : 0 en (a), 1 en (b), 2 en (c).
+\item Avec deux paramètres, écrire « $\mid x_2, x_4 \in \mathbb{R}$ ».
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 7.15} --- Revenir en arrière après une opération élémentaire\hfill{\small\hyperref[e-m7-3-04-operation-inverse]{énoncé p.\,\pageref*{e-m7-3-04-operation-inverse}}}\label{c-m7-3-04-operation-inverse}\par\nopagebreak
+
+\textbf{$L_i \leftarrow \lambda L_i$ avec $\lambda \neq 0$} : on revient par $L_i \leftarrow \frac{1}{\lambda} L_i$. C'est possible justement parce que $\lambda \neq 0$. Avec $\lambda = 0$, la ligne deviendrait $0 = 0$ et on aurait perdu l'équation.
+
+\textbf{$L_i \leftarrow L_i + \lambda L_j$ avec $j \neq i$} : on revient par $L_i \leftarrow L_i - \lambda L_j$. Ça marche parce que $L_j$ n'a pas changé : $(L_i + \lambda L_j) - \lambda L_j = L_i$. La condition $j \neq i$ est indispensable : avec $L_i \leftarrow L_i - L_i$, la ligne deviendrait $0 = 0$.
+
+\textbf{$L_i \leftrightarrow L_j$} : on revient par la même opération, $L_i \leftrightarrow L_j$.
+
+\textbf{Conséquence.} Chaque équation de $(S')$ est une combinaison des équations de $(S)$, donc toute solution de $(S)$ est solution de $(S')$. Et comme on peut revenir de $(S')$ à $(S)$ par une opération élémentaire, toute solution de $(S')$ est solution de $(S)$. Les deux systèmes ont donc le même ensemble de solutions : ils sont \textbf{équivalents}. C'est ce qui justifie la méthode du pivot.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item C'est une preuve par \textbf{double inclusion} (chapitre 2) : solutions de $(S)$ ⊂ solutions de $(S')$, puis l'inverse.
+\item Savoir dire \textbf{pourquoi} $\lambda \neq 0$ et $j \neq i$ : sans ces conditions, on perd une équation et on ne peut plus revenir en arrière.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 7.16} --- Pivot de Gauss sur un système 3 × 3\hfill{\small\hyperref[e-m7-3-05-pivot-3x3]{énoncé p.\,\pageref*{e-m7-3-05-pivot-3x3}}}\label{c-m7-3-05-pivot-3x3}\par\nopagebreak
+
+On place en premier une ligne qui commence par $x$ avec le coefficient 1 : $L_1 \leftrightarrow L_2$.
+
+\[\begin{cases} x - y + 3z = 8 \\ 2x + y + z = 3 \\ x + 2y - z = -3 \end{cases}\]
+\begin{itemize}
+\item $L_2 \leftarrow L_2 - 2L_1$ : $3y - 5z = -13$.
+\item $L_3 \leftarrow L_3 - L_1$ : $3y - 4z = -11$.
+\item $L_3 \leftarrow L_3 - L_2$ : $z = 2$.
+\end{itemize}
+Système échelonné, 3 pivots : solution unique. On remonte : $3y = -13 + 5z = -3$ donc $y = -1$ ; $x = 8 + y - 3z = 8 - 1 - 6 = 1$.
+
+\[\mathcal{S} = \{(1,\ -1,\ 2)\}.\]
+\textbf{Vérification} : $2 - 1 + 2 = 3$ ✓ ; $1 + 1 + 6 = 8$ ✓ ; $1 - 2 - 2 = -3$ ✓.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Échanger les lignes pour avoir un pivot égal à 1 évite les fractions : c'est permis ($L_i \leftrightarrow L_j$).
+\item $L_2 - 2L_1$ : $1 - 2 \times (-1) = 3$ pour $y$, $1 - 2 \times 3 = -5$ pour $z$, $3 - 2 \times 8 = -13$. Attention aux signes, écrire les produits.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 7.17} --- Pivot de Gauss sur un système 3 × 4\hfill{\small\hyperref[e-m7-3-06-pivot-3x4]{énoncé p.\,\pageref*{e-m7-3-06-pivot-3x4}}}\label{c-m7-3-06-pivot-3x4}\par\nopagebreak
+
+$L_1 \leftarrow \frac{1}{2} L_1$ : $x_1 + 2x_2 - 3x_3 - x_4 = 1$.
+
+\begin{itemize}
+\item $L_2 \leftarrow L_2 - 3L_1$ : $2x_3 + 7x_4 = -1$.
+\item $L_3 \leftarrow L_3 - 5L_1$ : $4x_3 + 11x_4 = -2$.
+\end{itemize}
+En éliminant $x_1$, le $x_2$ a disparu aussi : \textbf{la colonne de $x_2$ n'aura pas de pivot}. Le pivot suivant est $2x_3$ dans $L_2$.
+
+\begin{itemize}
+\item $L_3 \leftarrow L_3 - 2L_2$ : $-3x_4 = 0$, donc $x_4 = 0$.
+\end{itemize}
+On remonte : $2x_3 = -1 - 7x_4 = -1$, donc $x_3 = -\frac{1}{2}$ ; puis $x_1 = 1 - 2x_2 + 3x_3 + x_4 = -\frac{1}{2} - 2x_2$, avec $x_2$ libre.
+
+(Forme réduite : $x_1 + 2x_2 = -\frac{1}{2}$, $x_3 = -\frac{1}{2}$, $x_4 = 0$.)
+
+\[\mathcal{S} = \left\{\left(-\tfrac{1}{2} - 2x_2,\ x_2,\ -\tfrac{1}{2},\ 0\right) \mid x_2 \in \mathbb{R}\right\}.\]
+\textbf{Vérification} avec $x_2 = 0$, soit $\left(-\frac{1}{2}, 0, -\frac{1}{2}, 0\right)$ : $-1 + 3 = 2$ ✓ ; $-\frac{3}{2} + \frac{7}{2} = 2$ ✓ ; $-\frac{5}{2} + \frac{11}{2} = 3$ ✓.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Quand une colonne se vide sous le pivot précédent, on \textbf{saute} à la colonne suivante : le pivot n'est pas toujours sur la diagonale. L'inconnue sautée devient libre.
+\item Ici $x_4 = 0$ n'est pas une variable libre : elle a un pivot (dans $L_3$). Libre = colonne sans pivot.
+\item $L_3 - 5L_1$ : $-11 - 5 \times (-3) = 4$ et $6 - 5 \times (-1) = 11$. Les signes, encore.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 7.18} --- Discuter un système selon deux paramètres\hfill{\small\hyperref[e-m7-3-07-discuter-a-b]{énoncé p.\,\pageref*{e-m7-3-07-discuter-a-b}}}\label{c-m7-3-07-discuter-a-b}\par\nopagebreak
+
+\begin{itemize}
+\item $L_2 \leftarrow L_2 + L_1$ : $y + z = a + b$.
+\item $L_3 \leftarrow L_3 - 2L_2$ : $0 = 4 - 2(a + b)$.
+\end{itemize}
+Le système est équivalent à
+
+\[\begin{cases} x + y - z = a \\ y + z = a + b \\ 0 = 4 - 2(a + b) \end{cases}\]
+\textbf{Cas $a + b \neq 2$} : la dernière ligne est fausse, $\mathcal{S} = \emptyset$.
+
+\textbf{Cas $a + b = 2$} : la dernière ligne devient $0 = 0$, on la supprime. Il reste $y + z = 2$ et $x + y - z = a$. Variable libre $z$ : $y = 2 - z$, puis $x = a - y + z = a - 2 + 2z$.
+
+\[\mathcal{S} = \{(a - 2 + 2z,\ 2 - z,\ z) \mid z \in \mathbb{R}\}.\]
+Vérification de $L_2$ : $-(a - 2 + 2z) + 2z = 2 - a = b$ ✓, puisque $a + b = 2$.
+
+Il n'y a jamais de solution unique : soit aucune, soit une droite de solutions.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Avec des paramètres, on mène le pivot \textbf{sans diviser par une expression qui peut s'annuler}, puis on fait des cas seulement à la fin, sur la ligne qui pose problème.
+\item Annoncer clairement chaque cas (« Si $a + b \neq 2$… », « Si $a + b = 2$… ») et conclure chacun.
+\item Dans le cas $a + b = 2$, $b$ a disparu du résultat : c'est normal, $b = 2 - a$ est imposé.
+\end{itemize}
+
+}
+
+\subsection{Chapitre 8 : Matrices}
+
+\par\medskip\noindent\textbf{Exercice 8.1} --- Sommes et combinaisons de matrices\hfill{\small\hyperref[e-m8-1-01-sommes-de-matrices]{énoncé p.\,\pageref*{e-m8-1-01-sommes-de-matrices}}}\label{c-m8-1-01-sommes-de-matrices}\par\nopagebreak
+
+\textbf{1.} Une somme n'existe que pour deux matrices \textbf{de même taille}. $A$, $C$, $E$ sont $3 \times 2$ ; $B$, $D$ sont $3 \times 3$. Sommes possibles (la somme est commutative : $C + A = A + C$, etc.) :
+
+\[A + C = \begin{pmatrix} 14 & -4 \\ 0 & 2 \\ -2 & 8 \end{pmatrix},\quad A + E = \begin{pmatrix} -6 & 4 \\ -3 & -1 \\ -7 & 2 \end{pmatrix},\quad C + E = \begin{pmatrix} 22 & -4 \\ -3 & 3 \\ -11 & 18 \end{pmatrix},\quad B + D = \begin{pmatrix} \frac32 & 2 & \frac72 \\ 2 & \frac72 & 1 \\ \frac72 & \frac52 & \frac32 \end{pmatrix}.\]
+(Plus les sommes d'une matrice avec elle-même : $A + A = 2A$, etc.) $A + B$, $B + C$… ne sont pas définies.
+
+\textbf{2.} $3A + 2C = \begin{pmatrix} -21 + 42 & 6 - 12 \\ 0 + 0 & -3 + 6 \\ 3 - 6 & -12 + 24 \end{pmatrix} = \begin{pmatrix} 21 & -6 \\ 0 & 3 \\ -3 & 12 \end{pmatrix} = C.$
+
+$5B - 4D = 5B - 2\begin{pmatrix} 1 & 0 & 1 \\ 0 & 1 & 0 \\ 1 & 1 & 1 \end{pmatrix} = \begin{pmatrix} 3 & 10 & 13 \\ 10 & 13 & 5 \\ 13 & 8 & 3 \end{pmatrix}.$
+
+\textbf{3.} On remarque que $C = -3A$ (chaque coefficient de $C$ vaut $-3$ fois celui de $A$ : $21 = -3 \times (-7)$, $-6 = -3 \times 2$…). Donc $A - \alpha C = A + 3\alpha A = (1 + 3\alpha)A$, qui est nulle si et seulement si $1 + 3\alpha = 0$ (car $A \neq 0$) :
+
+\[\alpha = -\frac{1}{3}.\]
+C'est cohérent avec la question 2 : $3A + 2C = C \iff 3A = -C$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Vérifier les tailles \textbf{avant} de calculer : pas de somme entre une $3 \times 2$ et une $3 \times 3$.
+\item $D$ a un facteur $\frac12$ devant : $4D = 2 \times (\text{la matrice entière})$.
+\item Signes : $-4D$ se retire coefficient par coefficient.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 8.2} --- Règles de calcul sur la somme et le produit par un scalaire\hfill{\small\hyperref[e-m8-1-02-regles-de-calcul]{énoncé p.\,\pageref*{e-m8-1-02-regles-de-calcul}}}\label{c-m8-1-02-regles-de-calcul}\par\nopagebreak
+
+On raisonne \textbf{coefficient par coefficient} : deux matrices de même taille sont égales quand tous leurs coefficients correspondants sont égaux (Définition 2).
+
+\textbf{1.} Soient $i, j$. Le coefficient $(i, j)$ de $A + B$ est $a_{ij} + b_{ij}$. L'égalité $A + B = A$ donne $a_{ij} + b_{ij} = a_{ij}$, donc $b_{ij} = 0$. C'est vrai pour tous $i, j$ : $B = 0$.
+
+\emph{(Autre rédaction : on ajoute $-A$ des deux côtés ; l'associativité et la commutativité donnent $B = 0$.)}
+
+\textbf{2.} Coefficient $(i,j)$ de $0 \cdot A$ : $0 \times a_{ij} = 0$, donc $0 \cdot A = 0_{n,p}$. Coefficient de $1 \cdot A$ : $1 \times a_{ij} = a_{ij}$, donc $1 \cdot A = A$.
+
+\textbf{3.} Coefficient $(i, j)$ de $\beta A$ : $\beta a_{ij}$ ; celui de $\alpha(\beta A)$ : $\alpha(\beta a_{ij})$. Celui de $(\alpha\beta)A$ : $(\alpha\beta)a_{ij}$. Ils sont égaux par associativité de la multiplication dans $\mathbb{K}$.
+
+\textbf{4.} Coefficient $(i, j)$ de $A + \cdots + A$ : $a_{ij} + \cdots + a_{ij}$ ($n$ termes) $= n\,a_{ij}$, qui est le coefficient de $nA$. (Ou par récurrence : $(n+1)A = nA + 1 \cdot A$, point 4 de la Proposition 1.)
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Toutes ces preuves ont la même structure : « Soient $i, j$. Le coefficient $(i,j)$ de … vaut … » puis « pour tous $i, j$, donc les matrices sont égales ». Ne pas oublier la conclusion.
+\item On ne « simplifie » pas des matrices comme des nombres sans justification : ici c'est permis parce qu'on se ramène aux coefficients.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 8.3} --- Quels produits sont possibles ?\hfill{\small\hyperref[e-m8-2-01-produits-possibles]{énoncé p.\,\pageref*{e-m8-2-01-produits-possibles}}}\label{c-m8-2-01-produits-possibles}\par\nopagebreak
+
+Tailles : $A$ : $2 \times 3$ ; $B$ : $3 \times 3$ ; $C$ : $3 \times 2$ ; $D$ : $3 \times 1$ ; $E$ : $1 \times 3$. $MN$ existe si et seulement si \textbf{nombre de colonnes de $M$ = nombre de lignes de $N$} ; $MN$ a alors les lignes de $M$ et les colonnes de $N$.
+
+Les matrices à 3 colonnes ($A$, $B$, $E$) multiplient celles à 3 lignes ($B$, $C$, $D$) ; celle à 2 colonnes ($C$) multiplie celle à 2 lignes ($A$) ; celle à 1 colonne ($D$) multiplie celle à 1 ligne ($E$). Soit \textbf{10 produits} :
+
+\begin{itemize}
+\item $AB = \begin{pmatrix} -4 & 6 & 6 \\ 12 & 2 & 0 \end{pmatrix}$ ; $AC = \begin{pmatrix} 4 & -6 \\ 60 & 4 \end{pmatrix}$ ; $AD = \begin{pmatrix} 6 \\ 22 \end{pmatrix}$.
+\item $B^2 = \begin{pmatrix} 4 & 3 & 0 \\ 0 & 1 & 0 \\ -2 & 6 & 9 \end{pmatrix}$ ; $BC = \begin{pmatrix} 13 & 6 \\ -3 & 2 \\ 37 & -15 \end{pmatrix}$ ; $BD = \begin{pmatrix} 12 \\ 2 \\ 9 \end{pmatrix}$.
+\item $CA = \begin{pmatrix} 12 & 8 & -16 \\ 12 & -14 & 6 \\ 30 & -30 & 10 \end{pmatrix}$.
+\item $EB = \begin{pmatrix} 2x + 2z & x + y - 2z & -3z \end{pmatrix}$ ; $EC = \begin{pmatrix} 8x - 3y - 5z & 2x + 2y + 5z \end{pmatrix}$ ; $ED = \begin{pmatrix} 5x + 2y - z \end{pmatrix}$.
+\item $DE = \begin{pmatrix} 5x & 5y & 5z \\ 2x & 2y & 2z \\ -x & -y & -z \end{pmatrix}$.
+\end{itemize}
+Exemple : coefficient $(1,1)$ de $AB$ = ligne 1 de $A$ · colonne 1 de $B$ = $0 \times 2 + 2 \times 0 + (-2) \times 2 = -4$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item $AC$ est $2 \times 2$ mais $CA$ est $3 \times 3$ : le produit n'est pas commutatif, les tailles peuvent même différer.
+\item $ED$ est un nombre (matrice $1 \times 1$), $DE$ une matrice $3 \times 3$ : ne pas les confondre.
+\item Écrire chaque produit de coefficients avec ses signes avant d'additionner.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 8.4} --- Carrés et produits de deux matrices 3 × 3\hfill{\small\hyperref[e-m8-2-02-carres-et-produits]{énoncé p.\,\pageref*{e-m8-2-02-carres-et-produits}}}\label{c-m8-2-02-carres-et-produits}\par\nopagebreak
+
+\[A^2 = \begin{pmatrix} 1 & 1 & 2 \\ 0 & 1 & 0 \\ 2 & 3 & 5 \end{pmatrix},\qquad B^2 = \begin{pmatrix} 1 & 0 & 0 \\ 2 & -2 & 0 \\ 1 & 0 & -2 \end{pmatrix},\]
+\[AB = \begin{pmatrix} 1 & -1 & 0 \\ 0 & 0 & 2 \\ 3 & -2 & 2 \end{pmatrix},\qquad BA = \begin{pmatrix} 0 & 0 & 1 \\ 2 & 2 & 4 \\ 0 & -1 & 1 \end{pmatrix}.\]
+Exemple : coefficient $(3,3)$ de $A^2$ = ligne 3 de $A$ · colonne 3 de $A$ = $1 \times 1 + 1 \times 0 + 2 \times 2 = 5$.
+
+\textbf{À retenir} : $AB \neq BA$. Le produit n'est pas commutatif, même pour deux matrices carrées de même taille.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item $A^2 = A \times A$ (produit matriciel), \textbf{pas} la matrice des carrés des coefficients.
+\item Disposer le calcul (ligne de gauche × colonne du dessus) et écrire les produits avec leurs signes.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 8.5} --- Puissances et formule du binôme\hfill{\small\hyperref[e-m8-2-03-puissances-binome]{énoncé p.\,\pageref*{e-m8-2-03-puissances-binome}}}\label{c-m8-2-03-puissances-binome}\par\nopagebreak
+
+\textbf{1.} $A = 2I_3$, donc $A^p = 2^p I_3$ (vrai aussi pour $p = 0$ : $A^0 = I_3$).
+
+$B^2 = \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 2 & 0 & 0 \end{pmatrix}$ et $B^3 = B^2 B = 0$. Bilan : $B^0 = I_3$, $B^1 = B$, $B^2$ ci-dessus, $B^p = 0$ pour tout $p \geqslant 3$ ($B$ est \textbf{nilpotente}).
+
+\textbf{2.} $AB = (2I_3)B = 2B$ et $BA = B(2I_3) = 2B$, donc $AB = BA$.
+
+\textbf{3.} $A$ et $B$ commutent, donc la formule du binôme (Proposition 4) s'applique :
+
+\[(A + B)^p = \sum_{k=0}^{p} \binom{p}{k} A^{p-k} B^k = 2^p I_3 + p\,2^{p-1} B + \frac{p(p-1)}{2}\,2^{p-2} B^2,\]
+car $B^k = 0$ dès que $k \geqslant 3$. En lisant les coefficients :
+
+\[(A + B)^p = \begin{pmatrix} 2^p & 0 & 0 \\ p\,2^p & 2^p & 0 \\ p(p+5)\,2^{p-2} & p\,2^{p-1} & 2^p \end{pmatrix}.\]
+(Coefficient $(3,1)$ : $3p\,2^{p-1} + p(p-1)\,2^{p-2} = p\,2^{p-2}(6 + p - 1)$.)
+
+\textbf{Vérification} pour $p = 1$ : on retrouve $\begin{pmatrix} 2 & 0 & 0 \\ 2 & 2 & 0 \\ 3 & 1 & 2 \end{pmatrix} = A + B$ ✓.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item La formule du binôme exige $AB = BA$ : toujours le \textbf{montrer} avant de l'utiliser.
+\item En général $(A + B)^2 = A^2 + AB + BA + B^2$, pas $A^2 + 2AB + B^2$.
+\item Vérifier le résultat sur $p = 1$ ou $p = 2$ : un seul cas suffit à trahir une erreur.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 8.6} --- Inverses de deux matrices 2 × 2 et de leurs produits\hfill{\small\hyperref[e-m8-3-01-inverses-et-produits]{énoncé p.\,\pageref*{e-m8-3-01-inverses-et-produits}}}\label{c-m8-3-01-inverses-et-produits}\par\nopagebreak
+
+\textbf{$A^{-1}$.} On cherche $X = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$ avec $AX = I$, comme dans l'exemple 11 du cours :
+
+\[\begin{cases} -a - 2c = 1 \\ 3a + 4c = 0 \end{cases} \quad\text{et}\quad \begin{cases} -b - 2d = 0 \\ 3b + 4d = 1 \end{cases}\]
+d'où $a = 2$, $c = -\frac32$, $b = 1$, $d = -\frac12$ :
+
+\[A^{-1} = \begin{pmatrix} 2 & 1 \\ -\frac32 & -\frac12 \end{pmatrix}.\]
+On vérifie aussi $A^{-1}A = I$ ✓. (Avec la formule du § 4 : $\det = (-1)(4) - (-2)(3) = 2$, $A^{-1} = \frac12\begin{pmatrix} 4 & 2 \\ -3 & -1 \end{pmatrix}$.)
+
+\textbf{$B^{-1}$.} De même : $B^{-1} = \begin{pmatrix} 3 & -1 \\ -5 & 2 \end{pmatrix}$ (vérification : $BB^{-1} = I$ ✓).
+
+\textbf{$(AB)^{-1}$.} Par la Proposition 7, $(AB)^{-1} = B^{-1}A^{-1}$ (\textbf{ordre inversé}) :
+
+\[(AB)^{-1} = \begin{pmatrix} 3 & -1 \\ -5 & 2 \end{pmatrix}\begin{pmatrix} 2 & 1 \\ -\frac32 & -\frac12 \end{pmatrix} = \begin{pmatrix} \frac{15}{2} & \frac72 \\ -13 & -6 \end{pmatrix}.\]
+\textbf{$(BA)^{-1}$} $= A^{-1}B^{-1} = \begin{pmatrix} 1 & 0 \\ -2 & \frac12 \end{pmatrix}.$
+
+\textbf{$A^{-2}$} $= (A^{-1})^2 = \begin{pmatrix} \frac52 & \frac32 \\ -\frac94 & -\frac54 \end{pmatrix}.$
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item $(AB)^{-1} = B^{-1}A^{-1}$, pas $A^{-1}B^{-1}$ : pense aux chaussettes et aux chaussures, on enlève d'abord la dernière mise.
+\item Vérifier chaque inverse par un produit : c'est rapide et ça attrape les erreurs de signe.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 8.7} --- Inverse d'une matrice 3 × 3 par un système\hfill{\small\hyperref[e-m8-3-02-inverse-3x3-systeme]{énoncé p.\,\pageref*{e-m8-3-02-inverse-3x3-systeme}}}\label{c-m8-3-02-inverse-3x3-systeme}\par\nopagebreak
+
+Au § 3, on n'a pas encore la méthode de Gauss sur $(A \mid I)$ : on résout un système. Pour un second membre quelconque $(a, b, c)$, on résout $A\begin{pmatrix} x \\ y \\ z \end{pmatrix} = \begin{pmatrix} a \\ b \\ c \end{pmatrix}$ :
+
+\[\begin{cases} x = a \\ 2y = b \\ x + 3z = c \end{cases} \iff \begin{cases} x = a \\ y = \frac12 b \\ z = \frac13(c - a) = -\frac13 a + \frac13 c \end{cases}\]
+Les coefficients de $a, b, c$ donnent les lignes de l'inverse :
+
+\[A^{-1} = \begin{pmatrix} 1 & 0 & 0 \\ 0 & \frac12 & 0 \\ -\frac13 & 0 & \frac13 \end{pmatrix}.\]
+\textbf{Vérification} : $AA^{-1}$, ligne 3 · colonne 1 : $1 \times 1 + 0 + 3 \times (-\frac13) = 0$ ✓ ; ligne 3 · colonne 3 : $3 \times \frac13 = 1$ ✓ (les autres coefficients se vérifient de même).
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Ce n'est pas « l'inverse de chaque coefficient » : le $1$ en bas à gauche donne $-\frac13$, pas $1$.
+\item Toujours vérifier $AA^{-1} = I$ (au moins sur la ligne qui pose problème).
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 8.8} --- Déduire l'inverse d'une relation 2A − A² = …\hfill{\small\hyperref[e-m8-3-03-inverse-sans-calcul]{énoncé p.\,\pageref*{e-m8-3-03-inverse-sans-calcul}}}\label{c-m8-3-03-inverse-sans-calcul}\par\nopagebreak
+
+$A^2 = \begin{pmatrix} -3 & -4 & 0 \\ 4 & 5 & 0 \\ 0 & 0 & 1 \end{pmatrix}$, donc $2A - A^2 = \begin{pmatrix} -2 + 3 & -4 + 4 & 0 \\ 4 - 4 & 6 - 5 & 0 \\ 0 & 0 & 2 - 1 \end{pmatrix} = I_3.$
+
+On factorise par $A$ (à gauche, puis à droite) :
+
+\[A(2I_3 - A) = 2A - A^2 = I_3 \quad\text{et}\quad (2I_3 - A)A = 2A - A^2 = I_3.\]
+Par définition de l'inverse (Définition 7), $A$ est inversible et
+
+\[A^{-1} = 2I_3 - A = \begin{pmatrix} 3 & 2 & 0 \\ -2 & -1 & 0 \\ 0 & 0 & 1 \end{pmatrix}.\]
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item On factorise $2A$ en $A \cdot 2I_3$, \textbf{pas} en « $A \cdot 2$ » : $2 - A$ n'a pas de sens, $2I_3 - A$ oui.
+\item La définition demande $AB = I$ \textbf{et} $BA = I$ : ici les deux sont immédiats, mais il faut les écrire.
+\item Méthode à retenir : une relation polynomiale du type $A^2 + \alpha A + \beta I = 0$ avec $\beta \neq 0$ donne l'inverse sans calcul. C'est un classique des écrits.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 8.9} --- Inverses de matrices 2 × 2, dont une avec paramètre\hfill{\small\hyperref[e-m8-4-01-inverses-2x2]{énoncé p.\,\pageref*{e-m8-4-01-inverses-2x2}}}\label{c-m8-4-01-inverses-2x2}\par\nopagebreak
+
+Formule (Proposition 9) : si $ad - bc \neq 0$, $\begin{pmatrix} a & b \\ c & d \end{pmatrix}^{-1} = \dfrac{1}{ad - bc}\begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$ (on échange la diagonale, on change le signe de l'autre).
+
+\begin{itemize}
+\item $ad - bc = 6 - 7 = -1$ : $\begin{pmatrix} 3 & 1 \\ 7 & 2 \end{pmatrix}^{-1} = -\begin{pmatrix} 2 & -1 \\ -7 & 3 \end{pmatrix} = \begin{pmatrix} -2 & 1 \\ 7 & -3 \end{pmatrix}$.
+\item $ad - bc = 8 - 15 = -7$ : $\begin{pmatrix} 2 & -3 \\ -5 & 4 \end{pmatrix}^{-1} = -\frac17\begin{pmatrix} 4 & 3 \\ 5 & 2 \end{pmatrix} = \begin{pmatrix} -\frac47 & -\frac37 \\ -\frac57 & -\frac27 \end{pmatrix}$.
+\item $ad - bc = 0 - 6 = -6$ : $\begin{pmatrix} 0 & 2 \\ 3 & 0 \end{pmatrix}^{-1} = -\frac16\begin{pmatrix} 0 & -2 \\ -3 & 0 \end{pmatrix} = \begin{pmatrix} 0 & \frac13 \\ \frac12 & 0 \end{pmatrix}$.
+\item $ad - bc = (\alpha + 1)\alpha - 2 = \alpha^2 + \alpha - 2 = (\alpha - 1)(\alpha + 2)$.
+\begin{itemize}
+\item Si $\alpha \neq 1$ et $\alpha \neq -2$ : inversible et $\begin{pmatrix} \alpha + 1 & 1 \\ 2 & \alpha \end{pmatrix}^{-1} = \dfrac{1}{(\alpha - 1)(\alpha + 2)}\begin{pmatrix} \alpha & -1 \\ -2 & \alpha + 1 \end{pmatrix}$.
+\item Si $\alpha = 1$ ou $\alpha = -2$ : la formule ne s'applique pas. Pour $\alpha = 1$, la matrice $\begin{pmatrix} 2 & 1 \\ 2 & 1 \end{pmatrix}$ a deux lignes égales : son échelonnée réduite a une ligne nulle, donc elle n'est pas inversible (Théorème 3). Idem pour $\alpha = -2$ : $\begin{pmatrix} -1 & 1 \\ 2 & -2 \end{pmatrix}$, $L_2 = -2L_1$.
+\end{itemize}
+\end{itemize}
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item La Proposition 9 dit « si $ad - bc \neq 0$ alors inversible ». Pour conclure « non inversible » quand $ad - bc = 0$, il faut un argument (lignes proportionnelles → ligne nulle → Théorème 3).
+\item Discussion sur un paramètre : factoriser $ad - bc$ et traiter \textbf{à part} les valeurs qui l'annulent.
+\item Signes : $-\frac17 \times (-3)$… écrire chaque coefficient.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 8.10} --- Inverse de la matrice A(θ)\hfill{\small\hyperref[e-m8-4-02-inverse-rotation]{énoncé p.\,\pageref*{e-m8-4-02-inverse-rotation}}}\label{c-m8-4-02-inverse-rotation}\par\nopagebreak
+
+$ad - bc = \cos^2\theta - (-\sin\theta)\sin\theta = \cos^2\theta + \sin^2\theta = 1 \neq 0$, donc $A(\theta)$ est inversible pour tout $\theta$ et
+
+\[A(\theta)^{-1} = \begin{pmatrix} \cos\theta & \sin\theta \\ -\sin\theta & \cos\theta \end{pmatrix}.\]
+Comme $\cos(-\theta) = \cos\theta$ et $\sin(-\theta) = -\sin\theta$, c'est exactement $A(-\theta)$ :
+
+\[A(\theta)^{-1} = A(-\theta).\]
+\emph{Pour plus tard} : $A(\theta)$ est la matrice de la \textbf{rotation} d'angle $\theta$ dans le plan. Son inverse est la rotation d'angle $-\theta$, et on remarque aussi que $A(\theta)^{-1} = A(\theta)^T$ (matrice orthogonale, thème 07 Produit scalaire et espaces euclidiens).
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item $ad - bc$ : attention au double signe moins, $-(-\sin\theta)(\sin\theta) = +\sin^2\theta$.
+\item Penser à $\cos^2 + \sin^2 = 1$ pour simplifier.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 8.11} --- Inverser deux matrices 3 × 3 par la méthode de Gauss\hfill{\small\hyperref[e-m8-4-03-inverses-3x3-gauss]{énoncé p.\,\pageref*{e-m8-4-03-inverses-3x3-gauss}}}\label{c-m8-4-03-inverses-3x3-gauss}\par\nopagebreak
+
+On part de $(A \mid I)$ et on fait les mêmes opérations des deux côtés jusqu'à $(I \mid A^{-1})$.
+
+\textbf{Matrice $A$.}
+
+\begin{itemize}
+\item $L_2 \leftarrow L_2 - 2L_1$ : $(0,\ -5,\ -1 \mid -2,\ 1,\ 0)$ ; $L_3 \leftarrow L_3 + 2L_1$ : $(0,\ 7,\ 1 \mid 2,\ 0,\ 1)$.
+\item $L_2 \leftarrow -\frac15 L_2$ : $(0,\ 1,\ \frac15 \mid \frac25,\ -\frac15,\ 0)$.
+\item $L_3 \leftarrow L_3 - 7L_2$ : $(0,\ 0,\ -\frac25 \mid -\frac45,\ \frac75,\ 1)$, puis $L_3 \leftarrow -\frac52 L_3$ : $(0,\ 0,\ 1 \mid 2,\ -\frac72,\ -\frac52)$.
+\item On remonte : $L_2 \leftarrow L_2 - \frac15 L_3$ : $(0,\ 1,\ 0 \mid 0,\ \frac12,\ \frac12)$ ; $L_1 \leftarrow L_1 - 3L_2$ : $(1,\ 0,\ 0 \mid 1,\ -\frac32,\ -\frac32)$. \[A^{-1} = \begin{pmatrix} 1 & -\frac32 & -\frac32 \\ 0 & \frac12 & \frac12 \\ 2 & -\frac72 & -\frac52 \end{pmatrix} = \frac12\begin{pmatrix} 2 & -3 & -3 \\ 0 & 1 & 1 \\ 4 & -7 & -5 \end{pmatrix}.\]
+\end{itemize}
+\textbf{Matrice $B$.} On commence par $L_1 \leftrightarrow L_3$ pour avoir un pivot égal à 1.
+
+\begin{itemize}
+\item $(1,\ 1,\ 2 \mid 0,\ 0,\ 1)$ ; $L_2 \leftarrow L_2 - 3L_1$ : $(0,\ -3,\ -1 \mid 0,\ 1,\ -3)$ ; $L_3 \leftarrow L_3 - 2L_1$ : $(0,\ -4,\ -3 \mid 1,\ 0,\ -2)$.
+\item $L_2 \leftarrow -\frac13 L_2$ : $(0,\ 1,\ \frac13 \mid 0,\ -\frac13,\ 1)$.
+\item $L_3 \leftarrow L_3 + 4L_2$ : $(0,\ 0,\ -\frac53 \mid 1,\ -\frac43,\ 2)$, puis $L_3 \leftarrow -\frac35 L_3$ : $(0,\ 0,\ 1 \mid -\frac35,\ \frac45,\ -\frac65)$.
+\item $L_2 \leftarrow L_2 - \frac13 L_3$ : $(0,\ 1,\ 0 \mid \frac15,\ -\frac35,\ \frac75)$ ; $L_1 \leftarrow L_1 - L_2 - 2L_3$ : $(1,\ 0,\ 0 \mid 1,\ -1,\ 2)$. \[B^{-1} = \begin{pmatrix} 1 & -1 & 2 \\ \frac15 & -\frac35 & \frac75 \\ -\frac35 & \frac45 & -\frac65 \end{pmatrix} = \frac15\begin{pmatrix} 5 & -5 & 10 \\ 1 & -3 & 7 \\ -3 & 4 & -6 \end{pmatrix}.\]
+\end{itemize}
+\textbf{Vérification} (une ligne suffit à attraper beaucoup d'erreurs) : ligne 1 de $B$ · colonne 1 de $B^{-1}$ $= 2 \times 1 + (-2) \times \frac15 + 1 \times (-\frac35) = 2 - \frac25 - \frac35 = 1$ ✓.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item \textbf{Tout} ce qu'on fait à gauche, on le fait à droite, y compris les échanges de lignes.
+\item Signes en remplaçant (ton erreur du 13/11) : écrire chaque produit, par ex. $1 - 7 \times \frac15 = -\frac25$.
+\item Finir par une vérification $AA^{-1} = I$, au moins sur une ligne.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 8.12} --- Inverser deux matrices 4 × 4\hfill{\small\hyperref[e-m8-4-04-inverses-4x4]{énoncé p.\,\pageref*{e-m8-4-04-inverses-4x4}}}\label{c-m8-4-04-inverses-4x4}\par\nopagebreak
+
+Même méthode : $(C \mid I_4) \to (I_4 \mid C^{-1})$.
+
+\textbf{Matrice $C$.} Début : $L_3 \leftarrow L_3 + L_1$ (seul zéro à créer en colonne 1), puis $L_2 \leftarrow \frac12 L_2$, puis $L_3 \leftarrow L_3 - 2L_2$ et $L_4 \leftarrow L_4 - 2L_2$, etc.
+
+\[C^{-1} = \begin{pmatrix} \frac12 & \frac13 & -\frac12 & \frac16 \\ \frac12 & \frac16 & \frac12 & -\frac16 \\ \frac12 & -\frac13 & \frac12 & -\frac16 \\ -\frac12 & 0 & -\frac12 & \frac12 \end{pmatrix} = \frac16\begin{pmatrix} 3 & 2 & -3 & 1 \\ 3 & 1 & 3 & -1 \\ 3 & -2 & 3 & -1 \\ -3 & 0 & -3 & 3 \end{pmatrix}.\]
+\textbf{Matrice $D$.} Début conseillé : $L_1 \leftrightarrow L_2$ pour avoir le pivot 1, puis $L_2 \leftarrow L_2 - 2L_1$.
+
+\[D^{-1} = \begin{pmatrix} 1 & -1 & 0 & -1 \\ 1 & -2 & \frac12 & -\frac12 \\ -1 & 2 & -\frac12 & \frac32 \\ -1 & 2 & 0 & 1 \end{pmatrix}.\]
+\textbf{Vérification} : ligne 1 de $D$ · colonne 1 de $D^{-1}$ $= 2 + 1 - 1 - 1 = 1$ ✓ ; ligne 1 de $D$ · colonne 2 $= -2 - 2 + 2 + 2 = 0$ ✓.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item En $4 \times 4$, les erreurs viennent de la longueur, pas de la difficulté : écrire les 8 colonnes à chaque étape, numéroter les opérations.
+\item Les fractions arrivent vite : choisir un pivot égal à 1 quand c'est possible (échange de lignes).
+\item Vérifier au moins une ligne complète de $DD^{-1}$.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 8.13} --- Inverser une matrice 5 × 5 qui se découpe en deux blocs\hfill{\small\hyperref[e-m8-4-05-inverse-5x5-blocs]{énoncé p.\,\pageref*{e-m8-4-05-inverse-5x5-blocs}}}\label{c-m8-4-05-inverse-5x5-blocs}\par\nopagebreak
+
+\textbf{Observation} : les trois premières lignes n'ont des coefficients que dans les colonnes 1 à 3, les deux dernières que dans les colonnes 4 et 5. Les opérations de Gauss sur les lignes 1-3 ne touchent jamais les lignes 4-5, et inversement : on inverse séparément les deux \textbf{blocs}
+
+\[P = \begin{pmatrix} 1 & 1 & 1 \\ 0 & 1 & 2 \\ -1 & 1 & 2 \end{pmatrix} \qquad\text{et}\qquad Q = \begin{pmatrix} 2 & 1 \\ 5 & 3 \end{pmatrix}.\]
+\begin{itemize}
+\item $Q$ : $ad - bc = 6 - 5 = 1$, donc $Q^{-1} = \begin{pmatrix} 3 & -1 \\ -5 & 2 \end{pmatrix}$.
+\item $P$ : Gauss sur $(P \mid I_3)$ : $L_3 \leftarrow L_3 + L_1$ donne $(0,\ 2,\ 3 \mid 1,\ 0,\ 1)$ ; $L_3 \leftarrow L_3 - 2L_2$ donne $(0,\ 0,\ -1 \mid 1,\ -2,\ 1)$ ; $L_3 \leftarrow -L_3$ : $(0,\ 0,\ 1 \mid -1,\ 2,\ -1)$ ; puis on remonte. On obtient $P^{-1} = \begin{pmatrix} 0 & 1 & -1 \\ 2 & -3 & 2 \\ -1 & 2 & -1 \end{pmatrix}$.
+\end{itemize}
+D'où
+
+\[E^{-1} = \begin{pmatrix} 0 & 1 & -1 & 0 & 0 \\ 2 & -3 & 2 & 0 & 0 \\ -1 & 2 & -1 & 0 & 0 \\ 0 & 0 & 0 & 3 & -1 \\ 0 & 0 & 0 & -5 & 2 \end{pmatrix}.\]
+\textbf{Vérification} : ligne 1 de $P$ · colonne 1 de $P^{-1}$ $= 0 + 2 - 1 = 1$ ✓ ; ligne 3 de $P$ · colonne 3 de $P^{-1}$ $= 1 + 2 - 2 = 1$ ✓.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Repérer la structure par blocs \textbf{avant} de se lancer : on passe d'un $5 \times 5$ à un $3 \times 3$ et un $2 \times 2$.
+\item Les zéros hors des blocs restent des zéros dans l'inverse.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 8.14} --- Systèmes sous forme matricielle AX = B\hfill{\small\hyperref[e-m8-5-01-systemes-forme-matricielle]{énoncé p.\,\pageref*{e-m8-5-01-systemes-forme-matricielle}}}\label{c-m8-5-01-systemes-forme-matricielle}\par\nopagebreak
+
+\textbf{(1)} $A = \begin{pmatrix} 2 & 4 \\ -2 & 3 \end{pmatrix}$, $X = \begin{pmatrix} x \\ y \end{pmatrix}$, $B = \begin{pmatrix} 7 \\ -14 \end{pmatrix}$. $ad - bc = 6 + 8 = 14 \neq 0$, donc
+
+\[A^{-1} = \frac{1}{14}\begin{pmatrix} 3 & -4 \\ 2 & 2 \end{pmatrix}, \qquad X = A^{-1}B = \frac{1}{14}\begin{pmatrix} 21 + 56 \\ 14 - 28 \end{pmatrix} = \begin{pmatrix} \frac{11}{2} \\ -1 \end{pmatrix}.\]
+Vérification : $11 - 4 = 7$ ✓ ; $-11 - 3 = -14$ ✓.
+
+\textbf{(2)} $A = \begin{pmatrix} 1 & 0 & 1 \\ 0 & -2 & 3 \\ 1 & 0 & 1 \end{pmatrix}$, $B = \begin{pmatrix} 1 \\ 1 \\ 1 \end{pmatrix}$. La ligne 3 est égale à la ligne 1 : $L_3 \leftarrow L_3 - L_1$ donne une ligne nulle, la forme échelonnée réduite n'est pas $I_3$, donc \textbf{$A$ n'est pas inversible} (Théorème 3). \emph{(Le livre a sans doute une coquille ici.)} On résout par le pivot : il reste $x + z = 1$ et $-2y + 3z = 1$, avec $z$ libre :
+
+\[\mathcal{S} = \left\{ \left(1 - z,\ \tfrac{3z - 1}{2},\ z\right) \ \middle|\ z \in \mathbb{R} \right\}.\]
+Une infinité de solutions : cohérent avec « pas inversible → aucune ou une infinité ».
+
+\textbf{(3)} L'inconnue $z$ n'apparaît pas : il y a 4 équations et 3 inconnues $x, y, t$. $A = \begin{pmatrix} 1 & 0 & 1 \\ 1 & -2 & 0 \\ 1 & 1 & 1 \\ 0 & 1 & 1 \end{pmatrix}$ est $4 \times 3$, \textbf{pas carrée} : on ne peut pas parler de son inverse. \emph{(Autre coquille probable du livre.)} Par substitution : (1) donne $x = \alpha - t$ ; dans (3), $\alpha - t + y + t = 2$ donc $y = 2 - \alpha$ ; (4) donne $t = 4 - y = 2 + \alpha$ ; donc $x = -2$. Reste (2) : $x - 2y = -2 - 4 + 2\alpha$ doit valoir $\beta$.
+
+\begin{itemize}
+\item Si $\beta = 2\alpha - 6$ : une seule solution, $(x, y, t) = (-2,\ 2 - \alpha,\ 2 + \alpha)$.
+\item Sinon : aucune solution.
+\end{itemize}
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Avant d'écrire $X = A^{-1}B$, vérifier que $A$ est \textbf{carrée} et \textbf{inversible}.
+\item Paramètre : écrire $\mathcal{S}$ avec \textbf{un seul} paramètre et « $| z \in \mathbb{R}$ » (ton erreur du 13/11 : ensemble circulaire et « $| z \in \mathbb{R}$ » oublié).
+\item Vérifier la solution dans \textbf{toutes} les équations.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 8.15} --- Écrire des matrices élémentaires 4 × 4 et leurs inverses\hfill{\small\hyperref[e-m8-5-02-matrices-elementaires]{énoncé p.\,\pageref*{e-m8-5-02-matrices-elementaires}}}\label{c-m8-5-02-matrices-elementaires}\par\nopagebreak
+
+Règle : la matrice d'une opération = \textbf{l'opération appliquée à $I_4$}.
+
+\textbf{1.}
+
+\[E_{L_2 \leftarrow \frac13 L_2} = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & \frac13 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \end{pmatrix},\quad E_{L_3 \leftarrow L_3 - \frac14 L_2} = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & -\frac14 & 1 & 0 \\ 0 & 0 & 0 & 1 \end{pmatrix},\quad E_{L_1 \leftrightarrow L_4} = \begin{pmatrix} 0 & 0 & 0 & 1 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 1 & 0 & 0 & 0 \end{pmatrix}.\]
+Le $-\frac14$ est en position $(3, 2)$ : ligne modifiée 3, ligne utilisée 2.
+
+\textbf{2.} L'inverse d'une matrice élémentaire est la matrice de l'\textbf{opération inverse} :
+
+\begin{itemize}
+\item $L_2 \leftarrow 3L_2$ : même matrice avec $3$ à la place de $\frac13$ ;
+\item $L_3 \leftarrow L_3 + \frac14 L_2$ : même matrice avec $+\frac14$ en $(3,2)$ ;
+\item $L_1 \leftrightarrow L_4$ : elle-même ($E^2 = I_4$).
+\end{itemize}
+\textbf{3.} On ajoute à la ligne 1 de $I_4$ : $-2$ fois la ligne 3 et $3$ fois la ligne 4 :
+
+\[\begin{pmatrix} 1 & 0 & -2 & 3 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \end{pmatrix}.\]
+(C'est le produit $E_{L_1 \leftarrow L_1 - 2L_3}\,E_{L_1 \leftarrow L_1 + 3L_4}$ : deux opérations élémentaires à la suite.)
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Position du coefficient pour $L_i \leftarrow L_i + \lambda L_j$ : \textbf{ligne $i$, colonne $j$}. Ne pas inverser.
+\item Multiplier à \textbf{gauche} par $E$ agit sur les \textbf{lignes} de $A$.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 8.16} --- Forme échelonnée puis échelonnée réduite de trois matrices\hfill{\small\hyperref[e-m8-5-03-echelonnee-reduite]{énoncé p.\,\pageref*{e-m8-5-03-echelonnee-reduite}}}\label{c-m8-5-03-echelonnee-reduite}\par\nopagebreak
+
+\textbf{$M_1$.} $L_2 \leftarrow L_2 - L_1$ : $(0, 2, -3)$ ; $L_3 \leftarrow L_3 + 2L_1$ : $(0, 2, 3)$ ; $L_3 \leftarrow L_3 - L_2$ : $(0, 0, 6)$.
+
+\[\text{échelonnée : } \begin{pmatrix} 1 & 2 & 3 \\ 0 & 2 & -3 \\ 0 & 0 & 6 \end{pmatrix}, \qquad \text{échelonnée réduite : } I_3.\]
+(Trois pivots non nuls → on les ramène à 1 puis on fait des zéros au-dessus : on tombe sur $I_3$, donc $M_1$ est inversible.)
+
+\textbf{$M_2$.} $L_2 \leftarrow L_2 - L_1$ : $(0, -1, -1)$ ; $L_3 \leftarrow L_3 - 2L_1$ : $(0, -2, -1)$ ; $L_3 \leftarrow L_3 - 2L_2$ : $(0, 0, 1)$.
+
+\[\text{échelonnée : } \begin{pmatrix} 1 & 0 & 2 \\ 0 & -1 & -1 \\ 0 & 0 & 1 \end{pmatrix}, \qquad \text{échelonnée réduite : } I_3.\]
+\textbf{$M_3$.} $L_3 \leftarrow L_3 - \frac12 L_1$ : $(0, -2, 2, 4)$ ; $L_4 \leftarrow L_4 + \frac12 L_1$ : $(0, 2, -2, -2)$. Puis $L_3 \leftarrow L_3 - 2L_2$ : $(0, 0, 0, 4)$ ; $L_4 \leftarrow L_4 + 2L_2$ : $(0, 0, 0, -2)$. Puis $L_4 \leftarrow L_4 + \frac12 L_3$ : ligne nulle.
+
+\[\text{échelonnée : } \begin{pmatrix} 2 & 0 & -2 & 0 \\ 0 & -1 & 1 & 0 \\ 0 & 0 & 0 & 4 \\ 0 & 0 & 0 & 0 \end{pmatrix}.\]
+Réduction : $L_1 \leftarrow \frac12 L_1$, $L_2 \leftarrow -L_2$, $L_3 \leftarrow \frac14 L_3$ (pivots à 1) ; les colonnes des pivots ont déjà des zéros ailleurs :
+
+\[\text{échelonnée réduite : } \begin{pmatrix} 1 & 0 & -1 & 0 \\ 0 & 1 & -1 & 0 \\ 0 & 0 & 0 & 1 \\ 0 & 0 & 0 & 0 \end{pmatrix}.\]
+La colonne 3 n'a pas de pivot : elle peut garder des coefficients non nuls. $M_3$ n'est pas inversible (ligne nulle).
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item La forme échelonnée n'est pas unique (elle dépend des opérations choisies), la forme échelonnée \textbf{réduite} l'est (Théorème 2) : compare-toi sur la réduite.
+\item Réduite = pivots égaux à 1 \textbf{et} seuls non nuls de \textbf{leur colonne}. Les colonnes sans pivot ne sont pas concernées.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 8.17} --- Somme, produit et transposée de matrices triangulaires\hfill{\small\hyperref[e-m8-6-01-triangulaires]{énoncé p.\,\pageref*{e-m8-6-01-triangulaires}}}\label{c-m8-6-01-triangulaires}\par\nopagebreak
+
+Rappel : $A$ triangulaire supérieure $\iff$ pour tous $i, j$ : $i > j \Rightarrow a_{ij} = 0$.
+
+\textbf{1. Somme.} Soient $i > j$. Alors $a_{ij} = 0$ et $b_{ij} = 0$, donc le coefficient $(i,j)$ de $A + B$ vaut $a_{ij} + b_{ij} = 0$. Donc $A + B$ est triangulaire supérieure.
+
+\textbf{Produit.} Soient $i > j$. Le coefficient $(i, j)$ de $AB$ est
+
+\[c_{ij} = \sum_{k=1}^{n} a_{ik} b_{kj}.\]
+Pour chaque $k$ : si $k < i$, alors $a_{ik} = 0$ ; si $k \geqslant i$, alors $k \geqslant i > j$, donc $b_{kj} = 0$. Chaque terme $a_{ik}b_{kj}$ est nul (disjonction de cas sur $k$), donc $c_{ij} = 0$ : $AB$ est triangulaire supérieure.
+
+\textbf{2.} Le coefficient $(i, j)$ de $A^T$ est $a_{ji}$. Soient $i < j$ : alors $j > i$, donc $a_{ji} = 0$ ($A$ triangulaire supérieure). Ainsi $i < j \Rightarrow (A^T)_{ij} = 0$ : $A^T$ est triangulaire inférieure.
+
+Si $A$ est diagonale, elle est triangulaire supérieure et inférieure, donc $A^T$ aussi : $A^T$ est diagonale, et même $A^T = A$ (les coefficients diagonaux ne bougent pas, les autres sont nuls).
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Pour le produit, l'argument clé est la \textbf{disjonction de cas} sur l'indice $k$ ($k < i$ ou $k \geqslant i$) : c'est elle qu'il faut rédiger.
+\item Commencer par « Soient $i > j$ » : on ne prouve quelque chose que pour les coefficients sous la diagonale.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 8.18} --- Produits avec la transposée et trace de A·Aᵀ\hfill{\small\hyperref[e-m8-6-02-transposee-et-trace]{énoncé p.\,\pageref*{e-m8-6-02-transposee-et-trace}}}\label{c-m8-6-02-transposee-et-trace}\par\nopagebreak
+
+\textbf{1.} $A$ est $n \times 1$, $A^T = (x_1\ x_2\ \cdots\ x_n)$ est $1 \times n$.
+
+\begin{itemize}
+\item $A^T A$ est $1 \times 1$ : $A^T A = \left(x_1^2 + x_2^2 + \cdots + x_n^2\right)$. C'est le produit scalaire de $A$ avec lui-même (carré de la longueur du vecteur).
+\item $A A^T$ est $n \times n$, de coefficient $(i, j)$ égal à $x_i x_j$ : \[A A^T = \begin{pmatrix} x_1^2 & x_1x_2 & \cdots & x_1x_n \\ x_2x_1 & x_2^2 & \cdots & x_2x_n \\ \vdots & & \ddots & \vdots \\ x_nx_1 & x_nx_2 & \cdots & x_n^2 \end{pmatrix}.\]
+\end{itemize}
+Elle est symétrique, comme le dit l'exemple 22 du cours.
+
+\textbf{2.} $A^T = \begin{pmatrix} a & c \\ b & d \end{pmatrix}$ et $A A^T = \begin{pmatrix} a^2 + b^2 & ac + bd \\ ca + db & c^2 + d^2 \end{pmatrix}$, donc
+
+\[\operatorname{tr}(A A^T) = a^2 + b^2 + c^2 + d^2,\]
+la somme des carrés de tous les coefficients. En particulier $\operatorname{tr}(AA^T) = 0 \iff A = 0$ (sur $\mathbb{R}$).
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Regarder les tailles d'abord : $A^TA$ et $AA^T$ n'ont pas du tout la même taille.
+\item La trace ne demande que les coefficients \textbf{diagonaux} : inutile de calculer le reste pour la question 2.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 8.19} --- Inverse d'une matrice symétrique ou antisymétrique 2 × 2\hfill{\small\hyperref[e-m8-6-03-inverse-symetrique]{énoncé p.\,\pageref*{e-m8-6-03-inverse-symetrique}}}\label{c-m8-6-03-inverse-symetrique}\par\nopagebreak
+
+\textbf{Symétrique.} $A = \begin{pmatrix} a & b \\ b & d \end{pmatrix}$ avec $ad - b^2 \neq 0$ (inversible). Par la formule du § 4 :
+
+\[A^{-1} = \frac{1}{ad - b^2}\begin{pmatrix} d & -b \\ -b & a \end{pmatrix},\]
+qui est symétrique (les deux coefficients hors diagonale sont égaux).
+
+\emph{Preuve valable en toute taille} (Théorème 5, point 5) : $(A^{-1})^T = (A^T)^{-1} = A^{-1}$.
+
+\textbf{Antisymétrique.} Les coefficients diagonaux sont nuls : $A = \begin{pmatrix} 0 & b \\ -b & 0 \end{pmatrix}$, avec $ad - bc = 0 - (b)(-b) = b^2 \neq 0$, donc $b \neq 0$. Alors
+
+\[A^{-1} = \frac{1}{b^2}\begin{pmatrix} 0 & -b \\ b & 0 \end{pmatrix} = \begin{pmatrix} 0 & -\frac1b \\ \frac1b & 0 \end{pmatrix},\]
+qui est antisymétrique. En toute taille : $(A^{-1})^T = (A^T)^{-1} = (-A)^{-1} = -A^{-1}$.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Antisymétrique $\Rightarrow$ diagonale nulle : $a_{ii} = -a_{ii}$ donne $a_{ii} = 0$. C'est ce qui fixe la forme de $A$.
+\item $(-A)^{-1} = -A^{-1}$ : vérifier par $(-A)(-A^{-1}) = AA^{-1} = I$.
+\end{itemize}
+
+}
+
+\par\medskip\noindent\textbf{Exercice 8.20} --- Unicité de la décomposition symétrique + antisymétrique\hfill{\small\hyperref[e-m8-6-04-unicite-decomposition]{énoncé p.\,\pageref*{e-m8-6-04-unicite-decomposition}}}\label{c-m8-6-04-unicite-decomposition}\par\nopagebreak
+
+Méthode classique de l'unicité (comme pour l'inverse, Proposition 5) : on suppose \textbf{deux} décompositions et on montre qu'elles sont égales.
+
+Supposons $A = S + T = S' + T'$ avec $S, S'$ symétriques et $T, T'$ antisymétriques. Alors
+
+\[M := S - S' = T' - T.\]
+\begin{itemize}
+\item $M = S - S'$ est symétrique : $M^T = S^T - S'^T = S - S' = M$.
+\item $M = T' - T$ est antisymétrique : $M^T = T'^T - T^T = -T' + T = -M$.
+\end{itemize}
+Donc $M = M^T = -M$, d'où $2M = 0$ et $M = 0$. Ainsi $S = S'$ et $T = T'$ : la décomposition est unique.
+
+\emph{Bonus} : en transposant $A = S + T$, on obtient $A^T = S - T$, d'où $S = \frac12(A + A^T)$ et $T = \frac12(A - A^T)$ : les formules du cours sont les seules possibles.
+
+
+\par\smallskip\noindent\textit{À surveiller :}\par{\small
+
+\begin{itemize}
+\item Unicité = « supposons deux objets qui conviennent, montrons qu'ils sont égaux ». Ne pas confondre avec l'existence (déjà faite dans le cours).
+\item Une matrice à la fois symétrique et antisymétrique est nulle : c'est le cœur de la preuve, à justifier ($M = -M \Rightarrow M = 0$).
+\end{itemize}
+
+}
+
+\newpage\section{Fiches d'exercices Exo7 corrigées}
+
+Les fiches officielles des chapitres du livre. Chaque fiche se termine par les \textbf{indications} puis les \textbf{corrections}. Pour chacune, ce qui est faisable maintenant :
+
+\begin{itemize}
+
+\item \textbf{Logique, ensembles, raisonnements} : Chapitres 1 et 2. Tout est faisable ; n\textsuperscript{o}\,14 demande un peu de divisibilité (ça passe).
+
+\item \textbf{Injection, surjection, bijection} : Chapitre 2. À sauter pour l'instant : n\textsuperscript{os}\,5 et 6 (exponentielle complexe).
+
+\item \textbf{Dénombrement} : Chapitre 2, \S\,4. Le n\textsuperscript{o}\,2 utilise une dérivée (niveau lycée).
+
+\item \textbf{Relations d'équivalence et d'ordre} : Chapitre 2, \S\,5. Le n\textsuperscript{o}\,1 utilise le module d'un complexe.
+
+\item \textbf{Systèmes linéaires} : Chapitres 7 et 8. Au n\textsuperscript{o}\,1, sauter la méthode de Cramer (déterminants) ; n\textsuperscript{o}\,6 pour plus tard (polynômes, intégrales). Le n\textsuperscript{o}\,5 (discussion) est le plus formateur.
+
+\item \textbf{Calculs sur les matrices} : Chapitre 8. Tout est faisable ; le n\textsuperscript{o}\,8 est le plus difficile.
+
+\end{itemize}
+
+\includepdf[pages=-,pagecommand={\thispagestyle{fancy}},addtotoc={1,subsection,2,{Logique, ensembles, raisonnements},fiche1}]{fiche1.pdf}
+
+\includepdf[pages=-,pagecommand={\thispagestyle{fancy}},addtotoc={1,subsection,2,{Injection, surjection, bijection},fiche2}]{fiche2.pdf}
+
+\includepdf[pages=-,pagecommand={\thispagestyle{fancy}},addtotoc={1,subsection,2,{Dénombrement},fiche3}]{fiche3.pdf}
+
+\includepdf[pages=-,pagecommand={\thispagestyle{fancy}},addtotoc={1,subsection,2,{Relations d'équivalence et d'ordre},fiche4}]{fiche4.pdf}
+
+\includepdf[pages=-,pagecommand={\thispagestyle{fancy}},addtotoc={1,subsection,2,{Systèmes linéaires},fiche5}]{fiche5.pdf}
+
+\includepdf[pages=-,pagecommand={\thispagestyle{fancy}},addtotoc={1,subsection,2,{Calculs sur les matrices},fiche6}]{fiche6.pdf}
+
+\newpage\section{Annales 2011-2021 : questions faisables maintenant}
+
+Les problèmes d'annales mélangent les chapitres : seules les questions indiquées sont accessibles avec les chapitres 1, 2, 7 et 8. Les autres peuvent être \textbf{admises} pour continuer. Pas de corrigé officiel complet : le \textbf{rapport du jury} de la même session commente les questions et les erreurs fréquentes. Les sujets 2022-2026 sont gardés pour les examens blancs.
+
+\newpage
+
+\subsection{2014 (session normale), épreuve 1 --- Problème 1 : applications du plan affine}
+
+\textbf{À traiter :} \textbf{Partie B en entier} (une application $\varphi$ additive et multiplicative est l'identité : récurrence, rationnels, raisonnements) ; question A.2 ($X \mapsto AX + B$ bijective).\par\medskip\textbf{Pour plus tard :} A.1, C, D (géométrie affine).
+
+\par\medskip\textit{Pages du sujet jointes : 1 à 2.}
+
+\includepdf[pages={1-2},pagecommand={\thispagestyle{fancy}}]{annale1.pdf}
+
+\newpage
+
+\subsection{2013, épreuve 2 --- Problème 1 : puissances de matrices}
+
+\textbf{À traiter :} \textbf{Partie A} (suite récurrente écrite $X_{n+1} = AX_n$, vérifier $A = PDP^{-1}$, calculer $A^n$, limites) ; \textbf{Partie B} (limites de suites de matrices, coefficient par coefficient).\par\medskip\textbf{Pour plus tard :} Parties C, D, E (valeurs propres, polynôme caractéristique).
+
+\par\medskip\textit{Pages du sujet jointes : 1 à 2.}
+
+\includepdf[pages={1-2},pagecommand={\thispagestyle{fancy}}]{annale2.pdf}
+
+\newpage
+
+\subsection{2021, épreuve 2 --- Problème 1 : suites récurrentes linéaires}
+
+\textbf{À traiter :} \textbf{Partie C, questions VI.1 à VI.6} ($U_{n+1} = AU_n$, $P$ inversible, $P^{-1}AP$ diagonale, $A^n = PD^nP^{-1}$) ; question V.2 (nom du raisonnement utilisé).\par\medskip\textbf{Pour plus tard :} Parties A, B, D et questions VII à IX (suites, à voir avec l'analyse).
+
+\par\medskip\textit{Pages du sujet jointes : 1 à 2.}
+
+\includepdf[pages={1-2},pagecommand={\thispagestyle{fancy}}]{annale3.pdf}
+
+\newpage
+
+\subsection{2017, épreuve 2 --- Problème 2 : PageRank}
+
+\textbf{À traiter :} \textbf{Partie B} (matrices stochastiques : produit, combinaison, limite) ; \textbf{Partie A} (matrice de transition, $P(k+1) = P(k)A$, récurrences).\par\medskip\textbf{Pour plus tard :} Parties C et D.
+
+\par\medskip\textit{Pages du sujet jointes : 4 à 6.}
+
+\includepdf[pages={4-6},pagecommand={\thispagestyle{fancy}}]{annale4.pdf}
+
+\newpage
+
+\subsection{2017, épreuve 1 --- Problème 1 : le réseau $\mathbb{Z}^2$}
+
+\textbf{À traiter :} \textbf{Parties A.I et A.II} ($X = A\binom{x}{y}$, $AB = I_2$, $\det A = \pm 1$, avec $\det A = ad - bc$ en taille 2).\par\medskip\textbf{Pour plus tard :} A.III (PGCD), parties B (applications linéaires, chapitres 9-10), C et D.
+
+\par\medskip\textit{Pages du sujet jointes : 1 à 2.}
+
+\includepdf[pages={1-2},pagecommand={\thispagestyle{fancy}}]{annale5.pdf}
+
+\newpage
+
+\subsection{2014 (session exceptionnelle), épreuve 2 --- Problème 1 : matrices d'ordre fini}
+
+\textbf{À traiter :} \textbf{Questions isolées} : A.2.1 ($B^b = I_n$ implique $B$ inversible) ; B.2.3 et B.4.2-4.3 (puissances $B^k$ par récurrence, en admettant les questions précédentes).\par\medskip\textbf{Pour plus tard :} Tout le reste (trigonalisation, diagonalisation, valeurs propres).
+
+\par\medskip\textit{Pages du sujet jointes : 1 à 2.}
+
+\includepdf[pages={1-2},pagecommand={\thispagestyle{fancy}}]{annale6.pdf}
+
+\newpage
+
+\subsection{2016, épreuve 1 --- Problème 1, partie E : recherche de paraboles}
+
+\textbf{À traiter :} \textbf{Partie E, questions I.1, I.2 et I.3.a} (paraboles passant par trois points : système $3 \times 3$, existence et unicité de la solution). La page 1 est jointe pour les notations.\par\medskip\textbf{Pour plus tard :} Parties A à D (polynômes, déterminants), I.3.b et la suite.
+
+\par\medskip\textit{Pages du sujet jointes : 1, 4 à 5.}
+
+\includepdf[pages={1,4-5},pagecommand={\thispagestyle{fancy}}]{annale7.pdf}
+
+\newpage
+
+\subsection{2019, épreuve 1 --- Problème 1, parties C et D : quaternions}
+
+\textbf{À traiter :} \textbf{Questions IX, X, XI} (produits de matrices $2 \times 2$ complexes, inverse, commutant) ; XII et XIII.1.\par\medskip\textbf{Pour plus tard :} VIII (espaces vectoriels), parties A, B, E, F.
+
+\par\medskip\textit{Pages du sujet jointes : 1 à 3.}
+
+\includepdf[pages={1-3},pagecommand={\thispagestyle{fancy}}]{annale8.pdf}
+
+\end{document}

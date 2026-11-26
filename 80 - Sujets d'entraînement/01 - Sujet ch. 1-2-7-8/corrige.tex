@@ -1,0 +1,224 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[french]{babel}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+
+\setlist[enumerate]{itemsep=4pt,topsep=4pt}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\small Corrigé --- page \thepage\ sur \pageref{LastPage}}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\M}{\mathcal{M}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\piege}[1]{\par\smallskip\noindent\textit{\small À surveiller : #1}\par}
+
+\begin{document}
+
+\begin{center}
+{\Large\textbf{Sujet d'entraînement n\textsuperscript{o}\,1 --- Corrigé}}\\[4pt]
+Logique, ensembles et applications, systèmes linéaires, matrices
+\end{center}
+
+\medskip
+\noindent\textit{Conseil : corrige-toi au stylo d'une autre couleur, question par question, en notant pour chacune \og juste \fg, \og idée juste mais rédaction incomplète \fg{} ou \og faux \fg. Les remarques \og À surveiller \fg{} signalent les points que les correcteurs sanctionnent.}
+
+%======================================================================
+\section*{Problème 1 : vrai ou faux}
+
+\begin{enumerate}
+\item \textbf{Vrai.} On nie en échangeant $\forall$ et $\exists$ et en niant la propriété finale : $\operatorname{non}(x < y^2)$ est $x \geqslant y^2$.
+(Remarque : l'assertion de départ est vraie, prendre $y = |x| + 1$ ; sa négation est donc fausse, mais la question porte seulement sur la forme de la négation.)
+\piege{la négation de $<$ est $\geqslant$, pas $>$.}
+
+\item \textbf{Faux.} Contre-exemple : $x = -3$. On a $x^2 = 9 \geqslant 4$ mais $x = -3 < 2$. Pour réfuter un \og pour tout $x$, $P \Rightarrow Q$ \fg, il faut un $x$ pour lequel $P$ est vraie et $Q$ fausse.
+
+\item \textbf{Faux.} La réciproque est \og pour tout $n \in \N$, si $n$ est pair, alors $n$ est un multiple de $4$ \fg. Contre-exemple : $n = 2$, pair mais pas multiple de $4$.
+\piege{ne pas confondre réciproque ($Q \Rightarrow P$) et contraposée ($\operatorname{non} Q \Rightarrow \operatorname{non} P$, toujours équivalente à l'énoncé).}
+
+\item \textbf{Vrai.} Récurrence sur $n$. Notons $\mathcal{P}(n)$ : \og $3$ divise $4^n - 1$ \fg.
+\emph{Initialisation} : $4^0 - 1 = 0 = 3 \times 0$, donc $\mathcal{P}(0)$ est vraie.
+\emph{Hérédité} : soit $n \in \N$ tel que $\mathcal{P}(n)$ ; il existe $k \in \Z$ tel que $4^n - 1 = 3k$. Alors
+\[ 4^{n+1} - 1 = 4 \cdot 4^n - 1 = 4(4^n - 1) + 3 = 4 \cdot 3k + 3 = 3(4k + 1), \]
+donc $\mathcal{P}(n+1)$ est vraie.
+\emph{Conclusion} : par récurrence, $\mathcal{P}(n)$ est vraie pour tout $n \in \N$.
+\piege{écrire la conclusion de la récurrence.}
+
+\item \textbf{Faux.} Contre-exemple : $A = \{-1\}$, $B = \{1\}$. Alors $A \cap B = \varnothing$ et $f(A \cap B) = \varnothing$, mais $f(A) \cap f(B) = \{1\} \cap \{1\} = \{1\}$. (On a toujours l'inclusion $f(A \cap B) \subset f(A) \cap f(B)$, voir le problème 2.)
+
+\item \textbf{Vrai.} \emph{Injective} : si $2n = 2n'$, alors $n = n'$. \emph{Pas surjective} : $1$ n'a pas d'antécédent, car $2n = 1$ n'a pas de solution dans $\N$ ($2n$ est pair).
+
+\item \textbf{Faux.} Contre-exemple : $E = \{0\}$, $F = G = \R$, $f(0) = 0$ et $g(x) = x^2$. Alors $g \circ f$ est injective (son ensemble de départ n'a qu'un élément) mais $g$ n'est pas injective ($g(-1) = g(1)$). Ce qui est vrai : $g \circ f$ injective $\Rightarrow$ $f$ injective (problème 2).
+
+\item \textbf{Vrai.} Le nombre de parties à $2$ éléments d'un ensemble à $5$ éléments est $\binom{5}{2} = \frac{5 \times 4}{2} = 10$. (Avec $E = \{1, \ldots, 5\}$ : $\{1,2\}, \{1,3\}, \{1,4\}, \{1,5\}, \{2,3\}, \{2,4\}, \{2,5\}, \{3,4\}, \{3,5\}, \{4,5\}$.)
+
+\item \textbf{Vrai.}
+\emph{Réflexive} : $x - x = 0$ est pair.
+\emph{Symétrique} : si $x - y = 2k$, alors $y - x = 2(-k)$.
+\emph{Transitive} : si $x - y = 2k$ et $y - z = 2k'$, alors $x - z = 2(k + k')$.
+\emph{Classes} : la classe de $0$ est l'ensemble des entiers pairs, celle de $1$ l'ensemble des entiers impairs. Tout entier est pair ou impair, et pas les deux : il y a exactement deux classes.
+
+\item \textbf{Faux.} $L_2 \leftarrow L_2 - 2L_1$ donne $0 = 5 - 6 = -1$ : le système n'a \textbf{aucune} solution. (Géométriquement : deux droites parallèles distinctes.)
+
+\item \textbf{Faux.} En général $(A + B)^2 = A^2 + AB + BA + B^2$, et l'égalité demandée équivaut à $AB = BA$. Contre-exemple : $A = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$, $B = \begin{pmatrix} 0 & 0 \\ 1 & 0 \end{pmatrix}$ : $AB = \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix} \neq BA = \begin{pmatrix} 0 & 0 \\ 0 & 1 \end{pmatrix}$.
+
+\item \textbf{Vrai.} $(I_n - A)(I_n + A) = I_n + A - A - A^2 = I_n - A^2 = I_n$, et de même $(I_n + A)(I_n - A) = I_n$. Par définition, $I_n - A$ est inversible d'inverse $I_n + A$.
+\piege{la définition demande les deux produits (ici ils se calculent de la même façon, car $I_n$ et $A$ commutent).}
+
+\item \textbf{Faux.} La deuxième ligne vaut deux fois la première : $L_2 \leftarrow L_2 - 2L_1$ donne une ligne nulle, la forme échelonnée réduite n'est pas $I_2$, donc la matrice n'est pas inversible. (Ou : $ad - bc = 4 - 4 = 0$, et une matrice $2 \times 2$ à lignes proportionnelles n'est pas inversible.)
+
+\item \textbf{Vrai.} Par l'absurde : supposons $AB - BA = I_n$. Par linéarité de la trace et puisque $\tr(AB) = \tr(BA)$,
+\[ \tr(AB - BA) = \tr(AB) - \tr(BA) = 0, \qquad\text{alors que}\qquad \tr(I_n) = n \neq 0. \]
+Contradiction.
+\end{enumerate}
+
+%======================================================================
+\section*{Problème 2 : applications et raisonnements}
+
+\subsection*{Partie A}
+\begin{enumerate}
+\item Supposons $g \circ f$ injective. Soient $x, x' \in E$ tels que $f(x) = f(x')$. En appliquant $g$ : $g(f(x)) = g(f(x'))$, c'est-à-dire $(g \circ f)(x) = (g \circ f)(x')$. Comme $g \circ f$ est injective, $x = x'$. Donc $f$ est injective.
+
+\item Supposons $g \circ f$ surjective. Soit $z \in G$. Il existe $x \in E$ tel que $(g \circ f)(x) = z$, c'est-à-dire $g(f(x)) = z$. Posons $y = f(x) \in F$ : alors $g(y) = z$. Tout élément de $G$ a donc un antécédent par $g$ : $g$ est surjective.
+\piege{pour la surjectivité, partir d'un élément \emph{quelconque} de l'ensemble d'arrivée (\og Soit $z \in G$ \fg) et lui construire un antécédent.}
+
+\item
+\begin{enumerate}[label=\alph*)]
+\item $f$ est \textbf{injective} : $n + 1 = n' + 1 \Rightarrow n = n'$. Elle n'est \textbf{pas surjective} : $0$ n'a pas d'antécédent ($n + 1 \geqslant 1$).
+\item $g$ n'est \textbf{pas injective} : $g(0) = g(1) = 0$. Elle est \textbf{surjective} : tout $m \in \N$ s'écrit $m = g(m + 1)$.
+\item Pour tout $n \in \N$, $n + 1 \geqslant 1$ donc $(g \circ f)(n) = g(n+1) = n$ : $g \circ f = \mathrm{id}_\N$.
+Pour $f \circ g$ : $(f \circ g)(0) = f(0) = 1$ et, pour $n \geqslant 1$, $(f \circ g)(n) = f(n - 1) = n$. Donc $f \circ g$ coïncide avec l'identité sauf en $0$, qui est envoyé sur $1$ : $f \circ g \neq \mathrm{id}_\N$.
+\item $g \circ f = \mathrm{id}_\N$ est bijective, donc injective et surjective. D'après la question 1, $f$ est injective, et d'après la question 2, $g$ est surjective : c'est bien ce qu'on a trouvé. Il n'y a pas de contradiction avec le fait que $f$ ne soit pas surjective ni $g$ injective. Et $f \circ g$ n'est pas l'identité : $g \circ f = \mathrm{id}$ ne suffit pas pour que $f$ et $g$ soient réciproques l'une de l'autre.
+\end{enumerate}
+\end{enumerate}
+
+\subsection*{Partie B}
+\begin{enumerate}[resume]
+\item On raisonne par équivalences. Pour $x \in E$ :
+\begin{align*}
+x \in h^{-1}(B \cup B') &\iff h(x) \in B \cup B' \\
+&\iff \big(h(x) \in B \text{ ou } h(x) \in B'\big) \\
+&\iff \big(x \in h^{-1}(B) \text{ ou } x \in h^{-1}(B')\big),
+\end{align*}
+c'est-à-dire $x \in h^{-1}(B) \cup h^{-1}(B')$. D'où l'égalité.
+
+\item Soit $y \in h(A \cap A')$. Il existe $x \in A \cap A'$ tel que $y = h(x)$. Comme $x \in A$, $y \in h(A)$ ; comme $x \in A'$, $y \in h(A')$. Donc $y \in h(A) \cap h(A')$.
+
+\item $E = F = \R$, $h(x) = x^2$, $A = \{-1\}$, $A' = \{1\}$ : $h(A \cap A') = \varnothing$ mais $h(A) \cap h(A') = \{1\}$.
+
+\item Il reste l'inclusion $h(A) \cap h(A') \subset h(A \cap A')$. Soit $y \in h(A) \cap h(A')$ : il existe $x \in A$ et $x' \in A'$ tels que $y = h(x) = h(x')$. Comme $h$ est injective, $x = x'$, donc $x \in A \cap A'$ et $y = h(x) \in h(A \cap A')$. Avec la question 5, on a l'égalité (double inclusion).
+\piege{les deux antécédents $x$ et $x'$ ne sont pas a priori égaux : c'est exactement là que sert l'injectivité.}
+\end{enumerate}
+
+\subsection*{Partie C}
+\begin{enumerate}[resume]
+\item Récurrence. \emph{Initialisation} : $\varphi(0) \in \N$, donc $\varphi(0) \geqslant 0$.
+\emph{Hérédité} : soit $n \in \N$ tel que $\varphi(n) \geqslant n$. Comme $\varphi$ est strictement croissante, $\varphi(n+1) > \varphi(n) \geqslant n$, donc $\varphi(n+1) > n$. Comme $\varphi(n+1)$ est un \textbf{entier}, $\varphi(n+1) \geqslant n + 1$.
+\emph{Conclusion} : pour tout $n \in \N$, $\varphi(n) \geqslant n$.
+\piege{le passage de $> n$ à $\geqslant n + 1$ utilise que les valeurs sont entières : il faut le dire.}
+
+\item Soient $n \neq n'$ dans $\N$, par exemple $n < n'$ (les rôles sont symétriques). Alors $\varphi(n) < \varphi(n')$, donc $\varphi(n) \neq \varphi(n')$. Par contraposée, $\varphi(n) = \varphi(n') \Rightarrow n = n'$ : $\varphi$ est injective.
+
+\item \textbf{Non.} Contre-exemple : $\varphi(n) = n + 1$ est strictement croissante, mais $0$ n'a pas d'antécédent.
+\end{enumerate}
+
+%======================================================================
+\section*{Problème 3 : matrices, suites et systèmes}
+
+\subsection*{Partie A}
+\begin{enumerate}
+\item $ad - bc = 1 \times 1 - 1 \times (-1) = 2 \neq 0$, donc $P$ est inversible et
+\[ P^{-1} = \frac{1}{2}\begin{pmatrix} 1 & -1 \\ 1 & 1 \end{pmatrix}. \]
+(Vérification : $PP^{-1} = I_2$. On peut aussi utiliser la méthode de Gauss sur $(P \mid I_2)$.)
+
+\item $AP = \begin{pmatrix} 1 & 3 \\ -1 & 3 \end{pmatrix}$, puis $D = P^{-1}(AP) = \frac{1}{2}\begin{pmatrix} 2 & 0 \\ 0 & 6 \end{pmatrix} = \begin{pmatrix} 1 & 0 \\ 0 & 3 \end{pmatrix}$.
+On remarque que $D$ est \textbf{diagonale}. (Les colonnes de $P$ vérifient $A\binom{1}{-1} = 1 \cdot \binom{1}{-1}$ et $A\binom{1}{1} = 3\binom{1}{1}$ : ce sont des vecteurs propres, notion que tu verras plus tard.)
+
+\item De $D = P^{-1}AP$ on tire $A = PDP^{-1}$ (multiplier à gauche par $P$ et à droite par $P^{-1}$).
+\emph{Initialisation} : $PD^0P^{-1} = PP^{-1} = I_2 = A^0$.
+\emph{Hérédité} : si $A^n = PD^nP^{-1}$, alors
+\[ A^{n+1} = A^n A = (PD^nP^{-1})(PDP^{-1}) = PD^n(P^{-1}P)DP^{-1} = PD^{n+1}P^{-1}. \]
+\emph{Conclusion} : pour tout $n \in \N$, $A^n = PD^nP^{-1}$.
+
+\item $D^n = \begin{pmatrix} 1 & 0 \\ 0 & 3^n \end{pmatrix}$ (matrice diagonale), donc $PD^n = \begin{pmatrix} 1 & 3^n \\ -1 & 3^n \end{pmatrix}$ et
+\[ A^n = PD^nP^{-1} = \frac{1}{2}\begin{pmatrix} 1 & 3^n \\ -1 & 3^n \end{pmatrix}\begin{pmatrix} 1 & -1 \\ 1 & 1 \end{pmatrix} = \frac{1}{2}\begin{pmatrix} 3^n + 1 & 3^n - 1 \\ 3^n - 1 & 3^n + 1 \end{pmatrix}. \]
+(Vérification : $n = 1$ redonne $A$.)
+
+\item
+\begin{enumerate}[label=\alph*)]
+\item $X_{n+1} = \begin{pmatrix} 2u_n + v_n \\ u_n + 2v_n \end{pmatrix} = AX_n$. Par une récurrence immédiate (même schéma qu'à la question 3), $X_n = A^nX_0$ pour tout $n \in \N$.
+\item $X_0 = \binom{1}{0}$, donc $X_n$ est la première colonne de $A^n$ :
+\[ u_n = \frac{3^n + 1}{2}, \qquad v_n = \frac{3^n - 1}{2}. \]
+Vérification : $u_1 = 2 = 2u_0 + v_0$ et $v_1 = 1 = u_0 + 2v_0$.
+\end{enumerate}
+
+\item $A^2 = \begin{pmatrix} 5 & 4 \\ 4 & 5 \end{pmatrix}$, donc $A^2 - 4A + 3I_2 = \begin{pmatrix} 5 - 8 + 3 & 4 - 4 \\ 4 - 4 & 5 - 8 + 3 \end{pmatrix} = 0$.
+Ainsi $A(4I_2 - A) = 4A - A^2 = 3I_2$, et de même $(4I_2 - A)A = 3I_2$. Donc $A \cdot \frac{1}{3}(4I_2 - A) = I_2 = \frac{1}{3}(4I_2 - A) \cdot A$ : $A$ est inversible et
+\[ A^{-1} = \frac{1}{3}(4I_2 - A) = \frac{1}{3}\begin{pmatrix} 2 & -1 \\ -1 & 2 \end{pmatrix}. \]
+\piege{factoriser $4A$ en $A \cdot 4I_2$, pas en \og $A \cdot 4$ \fg : $4 - A$ n'a pas de sens.}
+
+\item Avec $n = -1$, la formule donne $\frac12\begin{pmatrix} \frac13 + 1 & \frac13 - 1 \\ \frac13 - 1 & \frac13 + 1 \end{pmatrix} = \begin{pmatrix} \frac23 & -\frac13 \\ -\frac13 & \frac23 \end{pmatrix}$, qui est bien $A^{-1}$. \textbf{Oui}, la formule reste vraie pour $n = -1$. (Elle est même vraie pour tout $n \in \Z$, car $A^{-1} = PD^{-1}P^{-1}$.)
+\end{enumerate}
+
+\subsection*{Partie B}
+\begin{enumerate}[resume]
+\item $N = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix}$, $N^2 = \begin{pmatrix} 0 & 0 & 1 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}$, $N^3 = N^2N = 0$, donc $N^k = N^3N^{k-3} = 0$ pour tout $k \geqslant 3$ ($N$ est nilpotente).
+
+\item $I_3$ commute avec toute matrice, en particulier $I_3N = N = NI_3$ : la formule du binôme s'applique à $B^n = (I_3 + N)^n$. Comme $N^k = 0$ pour $k \geqslant 3$,
+\[ B^n = \sum_{k=0}^{n} \binom{n}{k} N^k = I_3 + nN + \binom{n}{2}N^2 = \begin{pmatrix} 1 & n & \frac{n(n-1)}{2} \\ 0 & 1 & n \\ 0 & 0 & 1 \end{pmatrix}. \]
+(Pour $n = 0$ et $n = 1$, la somme s'arrête plus tôt, mais la formule reste juste car $\binom{n}{2} = 0$, et $\binom{0}{1} = 0$.)
+\piege{toujours justifier que les deux matrices commutent avant d'utiliser le binôme.}
+
+\item $(I_3 + N)(I_3 - N + N^2) = I_3 - N + N^2 + N - N^2 + N^3 = I_3 + N^3 = I_3$, et de même dans l'autre sens (le calcul est identique, car $I_3$ et $N$ commutent). Donc $B$ est inversible et
+\[ B^{-1} = I_3 - N + N^2 = \begin{pmatrix} 1 & -1 & 1 \\ 0 & 1 & -1 \\ 0 & 0 & 1 \end{pmatrix}. \]
+
+\item Pour $n = -1$ : $\frac{n(n-1)}{2} = \frac{(-1)(-2)}{2} = 1$, donc la formule donne $\begin{pmatrix} 1 & -1 & 1 \\ 0 & 1 & -1 \\ 0 & 0 & 1 \end{pmatrix} = B^{-1}$. \textbf{Oui.}
+\end{enumerate}
+
+\subsection*{Partie C}
+\begin{enumerate}[resume]
+\item $M_m = \begin{pmatrix} 1 & 1 & m \\ 1 & m & 1 \\ m & 1 & 1 \end{pmatrix}$, $X = \begin{pmatrix} x \\ y \\ z \end{pmatrix}$, $C = \begin{pmatrix} 1 \\ 1 \\ 1 \end{pmatrix}$.
+
+\item $L_2 \leftarrow L_2 - L_1$ et $L_3 \leftarrow L_3 - mL_1$ :
+\[ \begin{cases} x + y + mz = 1 \\ (m - 1)y + (1 - m)z = 0 \\ (1 - m)y + (1 - m^2)z = 1 - m \end{cases} \iff \begin{cases} x + y + mz = 1 \\ (m - 1)(y - z) = 0 \\ (1 - m)\big(y + (1 + m)z\big) = 1 - m. \end{cases} \]
+\begin{itemize}
+\item \textbf{Si $m = 1$} : les trois équations sont $x + y + z = 1$. Infinité de solutions, avec deux paramètres :
+$\mathcal{S} = \{(1 - y - z,\ y,\ z) \mid y, z \in \R\}$.
+\item \textbf{Si $m \neq 1$} : on divise par $m - 1$ et $1 - m$ : $y = z$ et $y + (1 + m)z = 1$, donc $(m + 2)z = 1$.
+\begin{itemize}
+\item \textbf{Si $m = -2$} : $0 = 1$, aucune solution, $\mathcal{S} = \varnothing$.
+\item \textbf{Si $m \notin \{1, -2\}$} : $z = y = \frac{1}{m+2}$ et $x = 1 - y - mz = 1 - \frac{1 + m}{m + 2} = \frac{1}{m+2}$ :
+$\mathcal{S} = \left\{ \left(\frac{1}{m+2},\ \frac{1}{m+2},\ \frac{1}{m+2}\right) \right\}$.
+\end{itemize}
+\end{itemize}
+Vérification (cas général) : $\frac{1 + 1 + m}{m + 2} = 1$ pour chaque équation.
+\piege{on ne divise par $m - 1$ qu'après avoir traité à part le cas $m = 1$. Écrire $\mathcal{S}$ avec \og $\mid y, z \in \R$ \fg.}
+
+\item $M_m$ est inversible si et seulement si $m \notin \{1, -2\}$.
+\begin{itemize}
+\item Si $m \in \{1, -2\}$ : si $M_m$ était inversible, le système $M_mX = C$ aurait une unique solution $X = M_m^{-1}C$ (cours, § 5.2), ce qui est faux (infinité ou aucune). Donc $M_m$ n'est pas inversible.
+\item Si $m \notin \{1, -2\}$ : le même calcul de pivot avec un second membre quelconque mène toujours à $(m - 1)(y - z) = \ldots$ et $(m + 2)z = \ldots$, avec des coefficients non nuls : pour tout second membre, il y a une unique solution. Par le corollaire 1 du cours (assertion (iii)), $M_m$ est inversible. (On peut aussi dire : la forme échelonnée réduite est $I_3$, car il y a trois pivots non nuls.)
+\end{itemize}
+
+\item
+\begin{enumerate}[label=\alph*)]
+\item $(m - 1)I_3 + J$ a pour coefficients diagonaux $m - 1 + 1 = m$ et $1$ ailleurs : c'est $M_m$. Chaque coefficient de $J^2$ vaut $1 \cdot 1 + 1 \cdot 1 + 1 \cdot 1 = 3$, donc $J^2 = 3J$.
+\item $\big((m - 1)I_3 + J\big)(aI_3 + bJ) = a(m - 1)I_3 + \big(b(m - 1) + a + 3b\big)J = a(m - 1)I_3 + \big(a + b(m + 2)\big)J$.
+Pour obtenir $I_3$, il suffit que $a(m - 1) = 1$ et $a + b(m + 2) = 0$, soit
+\[ a = \frac{1}{m - 1}, \qquad b = -\frac{1}{(m - 1)(m + 2)}. \]
+Ces deux matrices commutent (ce sont des combinaisons de $I_3$ et $J$), donc le produit dans l'autre sens vaut aussi $I_3$, et
+\[ M_m^{-1} = \frac{1}{m - 1}\left(I_3 - \frac{1}{m + 2}J\right). \]
+\item $JC = 3C$, donc $X = M_m^{-1}C = \frac{1}{m - 1}\left(C - \frac{3}{m + 2}C\right) = \frac{1}{m - 1} \cdot \frac{m - 1}{m + 2}\,C = \frac{1}{m + 2}\,C$. On retrouve $x = y = z = \frac{1}{m+2}$.
+\end{enumerate}
+\end{enumerate}
+
+\end{document}

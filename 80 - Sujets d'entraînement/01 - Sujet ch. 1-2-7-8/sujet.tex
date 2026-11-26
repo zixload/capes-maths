@@ -1,0 +1,162 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[french]{babel}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+
+\setlist[enumerate]{itemsep=3pt,topsep=4pt}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\small Page \thepage\ sur \pageref{LastPage}}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\M}{\mathcal{M}}
+\newcommand{\tr}{\operatorname{tr}}
+
+\begin{document}
+
+\begin{center}
+{\large\textsc{Capes externe de mathématiques --- entraînement}}\\[4pt]
+{\Large\textbf{Sujet d'entraînement n\textsuperscript{o}\,1}}\\[4pt]
+Logique, ensembles et applications, systèmes linéaires, matrices\\[2pt]
+{\small (Exo7 Algèbre, chapitres 1, 2, 7 et 8)}\\[6pt]
+Durée : 3 h 30 \qquad Calculatrice interdite
+\end{center}
+
+\medskip
+\noindent Le sujet comporte trois problèmes indépendants. La qualité de la rédaction (annonce de ce qu'on démontre, justification de chaque étape, conclusion) compte autant que les résultats.
+
+\medskip
+\noindent\textbf{Notations.} $\N$, $\Z$, $\R$ désignent les ensembles usuels. Pour $n \in \N^*$, $\M_n(\R)$ est l'ensemble des matrices carrées de taille $n$ à coefficients réels, $I_n$ la matrice identité, $\tr$ la trace.
+
+%======================================================================
+\section*{Problème 1 : vrai ou faux}
+
+Pour chacune des assertions suivantes, dire si elle est vraie ou fausse et \textbf{justifier} : une preuve si elle est vraie, un contre-exemple (ou une preuve de la négation) si elle est fausse. Une réponse non justifiée ne rapporte rien.
+
+\subsection*{Logique et raisonnements}
+\begin{enumerate}
+\item La négation de l'assertion \og $\forall x \in \R,\ \exists y \in \R,\ x < y^2$ \fg{} est \og $\exists x \in \R,\ \forall y \in \R,\ x \geqslant y^2$ \fg.
+\item Pour tout réel $x$ : $x^2 \geqslant 4 \Longrightarrow x \geqslant 2$.
+\item La réciproque de l'assertion \og pour tout $n \in \N$, si $n$ est un multiple de $4$, alors $n$ est pair \fg{} est vraie.
+\item Pour tout $n \in \N$, l'entier $4^n - 1$ est divisible par $3$.
+\end{enumerate}
+
+\subsection*{Ensembles et applications}
+\begin{enumerate}[resume]
+\item Soit $f : \R \to \R$, $x \mapsto x^2$. Pour toutes parties $A$ et $B$ de $\R$, on a $f(A \cap B) = f(A) \cap f(B)$.
+\item L'application $\N \to \N$, $n \mapsto 2n$ est injective mais pas surjective.
+\item Soient $E, F, G$ trois ensembles, $f : E \to F$ et $g : F \to G$. Si $g \circ f$ est injective, alors $g$ est injective.
+\item Un ensemble à $5$ éléments possède exactement $10$ parties à $2$ éléments.
+\item Sur $\Z$, la relation définie par \og $x \mathrel{\mathcal{R}} y \iff x - y$ est pair \fg{} est une relation d'équivalence qui possède exactement deux classes d'équivalence.
+\end{enumerate}
+
+\subsection*{Systèmes linéaires et matrices}
+\begin{enumerate}[resume]
+\item Le système $\begin{cases} x + 2y = 3 \\ 2x + 4y = 5 \end{cases}$ d'inconnues réelles $x, y$ admet une infinité de solutions.
+\item Pour toutes matrices $A, B \in \M_2(\R)$, on a $(A + B)^2 = A^2 + 2AB + B^2$.
+\item Soit $A \in \M_n(\R)$ telle que $A^2 = 0$. Alors $I_n - A$ est inversible et $(I_n - A)^{-1} = I_n + A$.
+\item La matrice $\begin{pmatrix} 1 & 2 \\ 2 & 4 \end{pmatrix}$ est inversible.
+\item Il n'existe pas de matrices $A, B \in \M_n(\R)$ telles que $AB - BA = I_n$.
+\end{enumerate}
+
+%======================================================================
+\section*{Problème 2 : applications et raisonnements}
+
+Dans tout le problème, $E$, $F$, $G$ désignent des ensembles.
+
+\subsection*{Partie A : composition}
+Soient $f : E \to F$ et $g : F \to G$.
+\begin{enumerate}
+\item Montrer que si $g \circ f$ est injective, alors $f$ est injective.
+\item Montrer que si $g \circ f$ est surjective, alors $g$ est surjective.
+\item On considère les applications $f : \N \to \N$ et $g : \N \to \N$ définies par
+\[ f(n) = n + 1 \quad\text{et}\quad g(n) = \begin{cases} 0 & \text{si } n = 0, \\ n - 1 & \text{si } n \geqslant 1. \end{cases} \]
+\begin{enumerate}[label=\alph*)]
+\item L'application $f$ est-elle injective ? surjective ?
+\item L'application $g$ est-elle injective ? surjective ?
+\item Déterminer $g \circ f$ et $f \circ g$.
+\item Expliquer en quoi les résultats de la question c) sont cohérents avec les questions 1 et 2.
+\end{enumerate}
+\end{enumerate}
+
+\subsection*{Partie B : images directes et réciproques}
+Soit $h : E \to F$, soient $A, A'$ deux parties de $E$ et $B, B'$ deux parties de $F$.
+\begin{enumerate}[resume]
+\item Montrer que $h^{-1}(B \cup B') = h^{-1}(B) \cup h^{-1}(B')$.
+\item Montrer que $h(A \cap A') \subset h(A) \cap h(A')$.
+\item Donner un exemple où l'inclusion de la question 5 est stricte.
+\item Montrer que si $h$ est injective, alors $h(A \cap A') = h(A) \cap h(A')$.
+\end{enumerate}
+
+\subsection*{Partie C : une récurrence}
+Soit $\varphi : \N \to \N$ une application strictement croissante.
+\begin{enumerate}[resume]
+\item Montrer que pour tout $n \in \N$, $\varphi(n) \geqslant n$.
+\item Montrer que $\varphi$ est injective.
+\item L'application $\varphi$ est-elle nécessairement surjective ? Justifier.
+\end{enumerate}
+
+%======================================================================
+\section*{Problème 3 : matrices, suites et systèmes}
+
+Les trois parties sont indépendantes.
+
+\subsection*{Partie A : puissances d'une matrice $2 \times 2$}
+On pose
+\[ A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix} \qquad\text{et}\qquad P = \begin{pmatrix} 1 & 1 \\ -1 & 1 \end{pmatrix}. \]
+\begin{enumerate}
+\item Montrer que $P$ est inversible et calculer $P^{-1}$.
+\item Calculer $D = P^{-1}AP$. Que remarque-t-on ?
+\item Montrer par récurrence que pour tout $n \in \N$, $A^n = P D^n P^{-1}$.
+\item En déduire que pour tout $n \in \N$,
+\[ A^n = \frac{1}{2}\begin{pmatrix} 3^n + 1 & 3^n - 1 \\ 3^n - 1 & 3^n + 1 \end{pmatrix}. \]
+\item On considère les suites réelles $(u_n)_{n \in \N}$ et $(v_n)_{n \in \N}$ définies par $u_0 = 1$, $v_0 = 0$ et
+\[ \forall n \in \N, \quad \begin{cases} u_{n+1} = 2u_n + v_n, \\ v_{n+1} = u_n + 2v_n. \end{cases} \]
+\begin{enumerate}[label=\alph*)]
+\item On pose $X_n = \begin{pmatrix} u_n \\ v_n \end{pmatrix}$. Exprimer $X_{n+1}$ en fonction de $A$ et $X_n$, puis $X_n$ en fonction de $A$, $n$ et $X_0$.
+\item En déduire $u_n$ et $v_n$ en fonction de $n$.
+\end{enumerate}
+\item Calculer $A^2 - 4A + 3I_2$. En déduire, sans utiliser la formule de l'inverse d'une matrice $2 \times 2$, que $A$ est inversible, et donner $A^{-1}$.
+\item La formule de la question 4 reste-t-elle vraie pour $n = -1$ ?
+\end{enumerate}
+
+\subsection*{Partie B : formule du binôme}
+On pose
+\[ B = \begin{pmatrix} 1 & 1 & 0 \\ 0 & 1 & 1 \\ 0 & 0 & 1 \end{pmatrix} \qquad\text{et}\qquad N = B - I_3. \]
+\begin{enumerate}[resume]
+\item Calculer $N^2$ et $N^3$. Que vaut $N^k$ pour $k \geqslant 3$ ?
+\item Justifier que l'on peut appliquer la formule du binôme de Newton à $(I_3 + N)^n$, puis montrer que pour tout $n \in \N$,
+\[ B^n = \begin{pmatrix} 1 & n & \frac{n(n-1)}{2} \\ 0 & 1 & n \\ 0 & 0 & 1 \end{pmatrix}. \]
+\item Calculer $(I_3 + N)(I_3 - N + N^2)$. En déduire que $B$ est inversible et donner $B^{-1}$.
+\item La formule de la question 9 reste-t-elle vraie pour $n = -1$ ?
+\end{enumerate}
+
+\subsection*{Partie C : un système à paramètre}
+Soit $m$ un réel. On considère le système d'inconnues réelles $x, y, z$ :
+\[ (S_m) \qquad \begin{cases} x + y + mz = 1, \\ x + my + z = 1, \\ mx + y + z = 1. \end{cases} \]
+\begin{enumerate}[resume]
+\item Écrire $(S_m)$ sous la forme $M_m X = C$, en précisant $M_m$, $X$ et $C$.
+\item À l'aide de la méthode du pivot de Gauss, résoudre $(S_m)$ en discutant selon les valeurs de $m$.
+\item Pour quelles valeurs de $m$ la matrice $M_m$ est-elle inversible ? Justifier à l'aide d'un résultat du cours.
+\item On note $J \in \M_3(\R)$ la matrice dont tous les coefficients valent $1$.
+\begin{enumerate}[label=\alph*)]
+\item Vérifier que $M_m = (m - 1)I_3 + J$ et calculer $J^2$ en fonction de $J$.
+\item On suppose $m \notin \{1, -2\}$. Déterminer deux réels $a$ et $b$ tels que $\big((m-1)I_3 + J\big)(aI_3 + bJ) = I_3$, et en déduire $M_m^{-1}$.
+\item Retrouver ainsi la solution de $(S_m)$ obtenue à la question 13.
+\end{enumerate}
+\end{enumerate}
+
+\begin{center}
+\textsc{Fin du sujet}
+\end{center}
+
+\end{document}
