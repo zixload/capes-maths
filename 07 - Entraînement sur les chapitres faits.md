@@ -6,6 +6,8 @@ tags: [capes, entrainement]
 
 *Liste du 26/11/2026. Chapitres couverts (livre Exo7 Algèbre) : **1** Logique et raisonnements · **2** Ensembles et applications · **7** Systèmes linéaires · **8** Matrices. Le chapitre 9 (ℝⁿ, applications linéaires) n'est pas encore compté.*
 
+**TD par chapitre (PDF, le format préféré)** : [[75 - TD/TD 1 - Logique et raisonnements.pdf|TD 1]] · [[75 - TD/TD 2 - Ensembles et applications.pdf|TD 2]] · [[75 - TD/TD 7 - Systèmes linéaires.pdf|TD 7]] · [[75 - TD/TD 8 - Matrices.pdf|TD 8]]
+
 **Sujet d'entraînement inédit (3 h 30, avec corrigé)** : [[80 - Sujets d'entraînement/01 - Sujet ch. 1-2-7-8/sujet.pdf|sujet n° 1]] · [[80 - Sujets d'entraînement/01 - Sujet ch. 1-2-7-8/corrige.pdf|corrigé]]
 
 **Tout en un seul PDF** (122 pages, exercices d'Ardoise + fiches Exo7 + pages d'annales) : [[80 - Sujets d'entraînement/02 - Recueil ch. 1-2-7-8/recueil.pdf|recueil]]. Pour le régénérer après l'ajout d'exercices : `python -I "99 - Outils/generer_recueil.py"`.

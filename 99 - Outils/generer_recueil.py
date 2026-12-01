@@ -100,6 +100,8 @@ UNICODE = r"""
 \newunicodechar{ℝ}{\ensuremath{\mathbb{R}}}
 \newunicodechar{ℕ}{\ensuremath{\mathbb{N}}}
 \newunicodechar{ℤ}{\ensuremath{\mathbb{Z}}}
+\newunicodechar{⟦}{\ensuremath{[\![}}
+\newunicodechar{⟧}{\ensuremath{]\!]}}
 """
 
 
