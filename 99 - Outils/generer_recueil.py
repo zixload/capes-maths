@@ -100,6 +100,7 @@ UNICODE = r"""
 \newunicodechar{ℝ}{\ensuremath{\mathbb{R}}}
 \newunicodechar{ℕ}{\ensuremath{\mathbb{N}}}
 \newunicodechar{ℤ}{\ensuremath{\mathbb{Z}}}
+\newunicodechar{ⁿ}{\ensuremath{^{n}}}
 \newunicodechar{⟦}{\ensuremath{[\![}}
 \newunicodechar{⟧}{\ensuremath{]\!]}}
 """
@@ -194,11 +195,13 @@ def bloc(md):
                 fermer()
             i += 1
             continue
-        if l.strip().startswith("$$"):
+        if l.strip().startswith("$$") and not (l.strip().count("$$") >= 2 and not l.strip().endswith("$$")):
             vider_para()
             morceau = [l.strip()]
             while not (morceau[-1].endswith("$$") and (len(morceau) > 1 or len(morceau[0]) > 2)):
                 i += 1
+                if i >= len(lignes):
+                    raise ValueError("Formule $$ non refermée : " + morceau[0][:60])
                 morceau.append(lignes[i].strip())
             formule = " ".join(morceau)[2:-2]
             if pile and item_courant is not None:

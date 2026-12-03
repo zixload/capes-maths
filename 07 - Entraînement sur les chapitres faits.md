@@ -6,7 +6,9 @@ tags: [capes, entrainement]
 
 *Liste du 26/11/2026. Chapitres couverts (livre Exo7 Algèbre) : **1** Logique et raisonnements · **2** Ensembles et applications · **7** Systèmes linéaires · **8** Matrices. Le chapitre 9 (ℝⁿ, applications linéaires) n'est pas encore compté.*
 
-**TD par chapitre (PDF, le format préféré)** : [[75 - TD/TD 1 - Logique et raisonnements.pdf|TD 1]] · [[75 - TD/TD 2 - Ensembles et applications.pdf|TD 2]] · [[75 - TD/TD 7 - Systèmes linéaires.pdf|TD 7]] · [[75 - TD/TD 8 - Matrices.pdf|TD 8]]
+**TD par chapitre (PDF, le format préféré)** : [[75 - TD/TD 1 - Logique et raisonnements.pdf|TD 1]] · [[75 - TD/TD 2 - Ensembles et applications.pdf|TD 2]] · [[75 - TD/TD 3 - Nombres complexes.pdf|TD 3]] · [[75 - TD/TD 4 - Arithmétique.pdf|TD 4]] · [[75 - TD/TD 5 - Polynômes.pdf|TD 5]] · [[75 - TD/TD 6 - Groupes.pdf|TD 6]] · [[75 - TD/TD 7 - Systèmes linéaires.pdf|TD 7]] · [[75 - TD/TD 8 - Matrices.pdf|TD 8]] · [[75 - TD/TD 9 - L'espace vectoriel Rn.pdf|TD 9]]
+
+**Bloqué sur une question ?** [[08 - Réflexes par type de question|Réflexes par type de question]] : quoi tenter, dans l'ordre, selon ce qu'on demande.
 
 **Sujet d'entraînement inédit (3 h 30, avec corrigé)** : [[80 - Sujets d'entraînement/01 - Sujet ch. 1-2-7-8/sujet.pdf|sujet n° 1]] · [[80 - Sujets d'entraînement/01 - Sujet ch. 1-2-7-8/corrige.pdf|corrigé]]
 

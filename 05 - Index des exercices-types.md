@@ -6,6 +6,8 @@ tags: [capes]
 
 Tous les types d'exercices du programme, chapitre par chapitre. Le détail (mécanisme, exercices de référence, révisions) est dans chaque note de chapitre. Idéal à parcourir en trajet : lis un titre, refais l'exercice de tête.
 
+*Pour savoir quoi tenter face à une question, dans l'ordre : [[08 - Réflexes par type de question]].*
+
 ## Algèbre linéaire
 
 - **[[15 - Notes de cours/01 - Algèbre linéaire/01 - Systèmes linéaires et pivot de Gauss|Systèmes linéaires et pivot de Gauss]]** : Résoudre un système par le pivot de Gauss · Discuter un système selon un paramètre · Montrer qu'un système carré a une unique solution · Décrire l'ensemble des solutions

@@ -8,7 +8,7 @@ tags: [capes]
 
 > [!note] Où reprendre
 > **Fichier** : [[30 - Cours gratuits/01 - Exo7 - Algèbre (cours L1).pdf|01 - Exo7 - Algèbre (cours L1)]]
-> **Position** : chapitres 1 et 2 lus en entier et réécrits dans le cahier (10/11) ; chapitre 7 Systèmes linéaires **lu en entier** (12/11 → 17/11) ; chapitre 8 Matrices **lu en entier** (18/11)
+> **Position** : chapitres 1 et 2 lus en entier et réécrits dans le cahier (10/11) ; chapitre 7 Systèmes linéaires **lu en entier** (12/11 → 17/11) ; chapitre 8 Matrices **lu en entier** (18/11), **réécrit jusqu'au § 2.7** (03/12) → reprendre au § 3.1, page PDF 113
 > **À faire d'abord** : exercices m7 (aucun corrigé dans Ardoise au 18/11) puis m8 ; fiches en retard depuis le 13/11
 > **Prochain chapitre** : L'espace vectoriel ℝⁿ (Exo7 Algèbre, chapitre 9, p. 123 du livre), **lu seulement dans les transports** (décision du 18/11)
 > **Au bureau (à partir du 18/11)** : uniquement les exercices des 4 chapitres vus (1, 2, 7, 8) ; pas de nouveau chapitre au bureau tant que ce n'est pas fait
@@ -38,6 +38,12 @@ tags: [capes]
 | 05/11/2026 | 1 h 02 | Algèbre 1 h 02 |
 
 ## Séances
+
+### 03/12/2026
+- **Cours de matrices réécrit** jusqu'au § 2.7 (puissances, binôme). **Reprendre au § 3.1 « Inverse : définition »**, page PDF 113 (p. 106 du livre). Ch. 9 (ℝⁿ) : lecture en transport seulement.
+- **Compris** : nilpotente (se voit si triangulaire à diagonale nulle ; sinon calculer ; inversible ou trace ≠ 0 ⟹ pas nilpotente) ; trace = somme de la diagonale ; $\binom{p}{k}$ = un nombre, pas un vecteur ; $k$ = indice muet ; 𝕂 = ℝ ou ℂ (corps : on peut diviser). **Trouvé seul** : $(A+B)^3 = A^3 + 3A^2B + 3AB^2 + B^3$ si $AB = BA$ ✓.
+- **Question en attente** : la matrice diagonale (0, 2) est-elle nilpotente ?
+- **Créé** : [[08 - Réflexes par type de question]] (procédure + réflexes ch. 1, 2, 7, 8 ; tableaux « Mes ajouts » à remplir).
 
 ### 26/11 → 27/11/2026
 - **Fait seul, sur cahier** : chapitres d'exercices en cours, lecture du ch. 9 (ℝⁿ) ; gêne sur les **notations** du ch. 9 → lexique donné (→ vs ↦, Mat(f) à n lignes / p colonnes, eᵢ, ⟨u|v⟩).
