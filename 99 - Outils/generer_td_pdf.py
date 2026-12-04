@@ -100,6 +100,9 @@ def lire_td(chemin):
                 if lignes[i].startswith("> [!"):
                     genre, contenu, i = callout_suivant(i)
                     exo[genre] = contenu
+                elif lignes[i].startswith("- [ ] Refait"):
+                    i += 1
+                    break  # fin de l'exercice : la suite (titre de §, intro d'annale) est hors exercice
                 elif lignes[i].startswith("- [ ]"):
                     i += 1
                 else:

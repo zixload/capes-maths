@@ -39,6 +39,12 @@ tags: [capes]
 
 ## Séances
 
+### 04/12/2026 (à côté du programme)
+- **Cours exp/ln pour un ami** (niveau première, `Documents\cours-log-exp\cours-exp-ln.pdf`, 7 pages ; v1 de 16 pages gardée).
+- **Compris** : croissance exponentielle = vitesse proportionnelle à la quantité ($f' = kf$) ; le logarithme compte des multiplications (exposant inconnu, échelles pH/dB/Richter, produits → sommes) ; histoire : log (Napier 1614) **avant** exp (Euler) ; tables de Napier = pas minuscule, log = nombre d'étapes ; **paquet** de $n$ étapes pour un pas $1 + \frac{1}{n}$ ⟹ un paquet ≈ e, d'où ln = étapes ÷ $n$.
+- **Questions laissées ouvertes (facultatives)** : log(1 000 000) ; 100 dB contre 60 dB ; nombre d'étapes pour atteindre 4.
+- **Reprise** : toujours le cours de matrices au § 3.1 (page PDF 113).
+
 ### 03/12/2026
 - **Cours de matrices réécrit** jusqu'au § 2.7 (puissances, binôme). **Reprendre au § 3.1 « Inverse : définition »**, page PDF 113 (p. 106 du livre). Ch. 9 (ℝⁿ) : lecture en transport seulement.
 - **Compris** : nilpotente (se voit si triangulaire à diagonale nulle ; sinon calculer ; inversible ou trace ≠ 0 ⟹ pas nilpotente) ; trace = somme de la diagonale ; $\binom{p}{k}$ = un nombre, pas un vecteur ; $k$ = indice muet ; 𝕂 = ℝ ou ℂ (corps : on peut diviser). **Trouvé seul** : $(A+B)^3 = A^3 + 3A^2B + 3AB^2 + B^3$ si $AB = BA$ ✓.
