@@ -91,7 +91,9 @@
 >    - $\Big(1 + x + \frac{x^2}{2} + \frac{x^3}{6}\Big) - (1 - x + x^2 - x^3) = 2x - \frac{x^2}{2} + \frac{7x^3}{6} + o(x^3)$ ;
 >    - $x\cos(2x) = x(1 - 2x^2) + o(x^3) = x - 2x^3 + o(x^3)$ (il suffit du DL de $\cos 2x$ à l'ordre $2$) ;
 >    - $\Big(1 - \frac{x^2}{2}\Big)\Big(2x - \frac{4x^3}{3}\Big) = 2x - \frac{7x^3}{3} + o(x^3)$.
-> 2. $\sqrt{1 + 2\cos x} = \sqrt{3 - x^2 + o(x^2)} = \sqrt3\sqrt{1 - \frac{x^2}{3} + o(x^2)} = \sqrt3 - \frac{\sqrt3}{6}x^2 + o(x^2)$. Puis $\exp\big(\sqrt{1 + 2\cos x}\big) = e^{\sqrt3}\exp\Big(-\frac{\sqrt3}{6}x^2 + o(x^2)\Big) = e^{\sqrt3}\Big(1 - \frac{\sqrt3}{6}x^2\Big) + o(x^2)$.
+> 2. On a
+> $$\sqrt{1 + 2\cos x} = \sqrt{3 - x^2 + o(x^2)} = \sqrt3\sqrt{1 - \frac{x^2}{3} + o(x^2)} = \sqrt3 - \frac{\sqrt3}{6}x^2 + o(x^2).$$
+>    Puis $\exp\big(\sqrt{1 + 2\cos x}\big) = e^{\sqrt3}\exp\Big(-\frac{\sqrt3}{6}x^2 + o(x^2)\Big) = e^{\sqrt3}\Big(1 - \frac{\sqrt3}{6}x^2\Big) + o(x^2)$.
 
 > [!warning]- À surveiller
 > - Pour composer avec $\exp$, $\ln$ ou $\sqrt{1 + u}$, il faut que la quantité intérieure **tende vers $0$** : on sort d'abord la constante ($e^{\sqrt3}$, $\sqrt3$).
@@ -466,7 +468,8 @@ Calculer $\ell = \lim_{x \to +\infty}\Big(\frac{\ln(x + 1)}{\ln x}\Big)^x$. Donn
 >    1. $f$ est de classe $\mathcal{C}^1$ ($n \geqslant 1$) : c'est le théorème fondamental de l'analyse (TD 19).
 >    2. Par parties avec $u = f'$ et $v(t) = -(b - t)$ (qui sont $\mathcal{C}^1$) : $\int_a^b f'(t)\,dt = \big[-f'(t)(b - t)\big]_a^b + \int_a^b f''(t)(b - t)\,dt = f'(a)(b - a) + \int_a^b f''(t)(b - t)\,dt$.
 >    3. Récurrence sur $k \in [\![1, n]\!]$ pour la formule à l'ordre $k$. Le passage de $k$ à $k + 1 \leqslant n$ se fait par parties ($f^{(k)}$ est $\mathcal{C}^1$) :
-> $$\int_a^b \frac{f^{(k)}(t)(b - t)^{k-1}}{(k - 1)!}\,dt = \Big[-\frac{f^{(k)}(t)(b - t)^k}{k!}\Big]_a^b + \int_a^b \frac{f^{(k+1)}(t)(b - t)^k}{k!}\,dt = \frac{f^{(k)}(a)(b - a)^k}{k!} + \int_a^b \frac{f^{(k+1)}(t)(b - t)^k}{k!}\,dt.$$
+> $$\int_a^b \frac{f^{(k)}(t)(b - t)^{k-1}}{(k - 1)!}\,dt = \Big[-\frac{f^{(k)}(t)(b - t)^k}{k!}\Big]_a^b + \int_a^b \frac{f^{(k+1)}(t)(b - t)^k}{k!}\,dt,$$
+>       et le crochet vaut $\frac{f^{(k)}(a)(b - a)^k}{k!}$ : c'est le nouveau terme de la somme.
 > 2. Les deux sous-questions :
 >    1. $f^{(n)}$ est continue sur le segment $[a, b]$, donc $|f^{(n)}|$ y atteint son maximum (théorème des bornes, TD 16).
 >    2. Par I.3, le membre de gauche vaut $\Big|\int_a^b \frac{f^{(n)}(t)(b - t)^{n-1}}{(n - 1)!}\,dt\Big| \leqslant M_n\int_a^b \frac{(b - t)^{n-1}}{(n - 1)!}\,dt = M_n\frac{(b - a)^n}{n!}$, car $b - t \geqslant 0$ sur $[a, b]$.
@@ -535,7 +538,7 @@ $$\Big|\frac{f(x + h) + f(x - h) - 2f(x)}{h^2} - f''(x)\Big| \leqslant \frac{Mh^
 > 2.2. $h_n$ est de classe $\mathcal{C}^\infty$ : exercice précédent. 2.3. Multiplie par le DL de $e^x$. 2.4. Unicité du DL.
 
 > [!success]- Corrigé
-> 1. Par Leibniz, $(x^ne^{-x})^{(n)} = \sum_{p=0}^n\binom np(x^n)^{(p)}(e^{-x})^{(n-p)}$. Il est plus commode d'indexer par la puissance de $x$ qui reste : $(x^n)^{(n-p)} = \frac{n!}{p!}x^p$ et $(e^{-x})^{(p)} = (-1)^pe^{-x}$, d'où $h_n^{(n)}(x) = \sum_{p=0}^n\binom np\frac{n!}{p!}(-1)^px^pe^{-x}$. En multipliant par $\frac{e^x}{n!}$, on obtient la formule ; le coefficient de $x^n$ est $\frac{(-1)^n}{n!} \neq 0$.
+> 1. Par Leibniz, en mettant $p$ dérivations sur $e^{-x}$ et $n - p$ sur $x^n$ (et comme $\binom{n}{n-p} = \binom np$) : $(x^ne^{-x})^{(n)} = \sum_{p=0}^n\binom np(x^n)^{(n-p)}(e^{-x})^{(p)}$. Or $(x^n)^{(n-p)} = \frac{n!}{p!}x^p$ et $(e^{-x})^{(p)} = (-1)^pe^{-x}$, d'où $h_n^{(n)}(x) = \sum_{p=0}^n\binom np\frac{n!}{p!}(-1)^px^pe^{-x}$. En multipliant par $\frac{e^x}{n!}$, on obtient la formule ; le coefficient de $x^n$ est $\frac{(-1)^n}{n!} \neq 0$.
 > 2. Les quatre sous-questions :
 >    1. $h_n(x) = x^n\sum_{j=0}^N\frac{(-1)^jx^j}{j!} + o(x^{n+N}) = \sum_{j=0}^N\frac{(-1)^j}{j!}x^{n+j} + o(x^{n+N})$.
 >    2. $h_n$ est $\mathcal{C}^\infty$ : par l'exercice précédent, on dérive $n$ fois le DL, avec $(x^{n+j})^{(n)} = \frac{(n + j)!}{j!}x^j$ :
