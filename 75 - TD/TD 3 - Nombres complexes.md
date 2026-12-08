@@ -11,6 +11,8 @@ chapitre: "Exo7 Algèbre, chapitre 3"
 > - Lis toujours **À surveiller**.
 > - Difficulté : ★ application directe · ★★ demande une idée · ★★★ niveau concours.
 
+**Thème** : [[10 - Thèmes/10 - Nombres complexes|Thème 10 — Nombres complexes]].
+
 **Cours** : [[15 - Notes de cours/10 - Nombres complexes/01 - Module, argument et exponentielle complexe|Module, argument, exponentielle]] · [[15 - Notes de cours/10 - Nombres complexes/02 - Racines n-ièmes de l'unité|Racines n-ièmes]] · [[15 - Notes de cours/10 - Nombres complexes/03 - Trigonométrie|Trigonométrie]] · [[15 - Notes de cours/10 - Nombres complexes/04 - Équation du second degré|Second degré]] · [[15 - Notes de cours/10 - Nombres complexes/05 - Complexes et géométrie plane|Géométrie]] · livre Exo7 Algèbre, chapitre 3.
 
 ## Rappels essentiels
@@ -520,7 +522,7 @@ Montrer que pour $u, v \in \mathbb{C}$, $|u + v|^2 + |u - v|^2 = 2(|u|^2 + |v|^2
 *Exo7, fiche « Nombres complexes », exercice 14.*
 
 Soit $(A_0, A_1, A_2, A_3, A_4)$ un pentagone régulier de centre $O$, inscrit dans le cercle unité, avec $A_0$ d'affixe $1$ et les sommets numérotés dans le sens direct.
-1. Donner les affixes $\omega_0, \ldots, \omega_4$ des points $A_0, \ldots, A_4$. Montrer que $\omega_k = \omega_1^k$ pour $k \in \{0, 1, 2, 3, 4\}$. Montrer que $1 + \omega_1 + \omega_1^2 + \omega_1^3 + \omega_1^4 = 0$.
+1. Donner les affixes $\omega_0, \ldots, \omega_4$ des points $A_0, \ldots, A_4$. Montrer que $\omega_k = \omega_1^k$ pour $0 \leqslant k \leqslant 4$. Montrer que $1 + \omega_1 + \omega_1^2 + \omega_1^3 + \omega_1^4 = 0$.
 2. En déduire que $\cos\frac{2\pi}{5}$ est l'une des solutions de l'équation $4z^2 + 2z - 1 = 0$. En déduire la valeur de $\cos\frac{2\pi}{5}$.
 3. On considère le point $B$ d'affixe $-1$. Calculer la longueur $BA_2$ en fonction de $\sin\frac\pi{10}$, puis de $\sqrt5$ (on remarquera que $\sin\frac\pi{10} = \cos\frac{2\pi}{5}$).
 4. On considère le point $I$ d'affixe $\frac i2$, le cercle $\mathcal{C}$ de centre $I$ de rayon $\frac12$ et enfin le point $J$ d'intersection de $\mathcal{C}$ avec le segment $[BI]$. Calculer la longueur $BI$ puis la longueur $BJ$.

@@ -258,7 +258,8 @@ Montrer :
 > 2. Notons $\mathcal{P}(n)$ : $\sum_{k=1}^{n} k^2 = \frac{n(n+1)(2n+1)}{6}$.
 > - **Initialisation** : $\sum_{k=1}^{1} k^2 = 1$ et $\frac{1 \cdot 2 \cdot 3}{6} = 1$.
 > - **Hérédité** : soit $n \in \mathbb{N}^*$ tel que $\mathcal{P}(n)$. Alors
-> $$\sum_{k=1}^{n+1} k^2 = \frac{n(n+1)(2n+1)}{6} + (n+1)^2 = \frac{(n+1)\big(n(2n+1) + 6(n+1)\big)}{6} = \frac{(n+1)(2n^2 + 7n + 6)}{6} = \frac{(n+1)(n+2)(2n+3)}{6},$$
+> $$\sum_{k=1}^{n+1} k^2 = \frac{n(n+1)(2n+1)}{6} + (n+1)^2 = \frac{(n+1)\big(n(2n+1) + 6(n+1)\big)}{6},$$
+> $$\text{soit} \quad \sum_{k=1}^{n+1} k^2 = \frac{(n+1)(2n^2 + 7n + 6)}{6} = \frac{(n+1)(n+2)(2n+3)}{6},$$
 > qui est bien $\frac{(n+1)\big((n+1)+1\big)\big(2(n+1)+1\big)}{6}$ : $\mathcal{P}(n+1)$ est vraie.
 > - **Conclusion** : par récurrence, $\mathcal{P}(n)$ est vraie pour tout $n \in \mathbb{N}^*$.
 

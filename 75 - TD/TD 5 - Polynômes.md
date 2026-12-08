@@ -11,6 +11,8 @@ chapitre: "Exo7 Algèbre, chapitre 5"
 > - Lis toujours **À surveiller**.
 > - Difficulté : ★ application directe · ★★ demande une idée · ★★★ niveau concours.
 
+**Thème** : [[10 - Thèmes/05 - Polynômes|Thème 5 — Polynômes]].
+
 **Cours** : [[15 - Notes de cours/05 - Polynômes/01 - Arithmétique des polynômes|Arithmétique des polynômes]] · [[15 - Notes de cours/05 - Polynômes/02 - Racines et multiplicité|Racines et multiplicité]] · [[15 - Notes de cours/05 - Polynômes/03 - Factorisation dans R[X] et C[X]|Factorisation]] · livre Exo7 Algèbre, chapitre 5.
 
 ## Rappels essentiels

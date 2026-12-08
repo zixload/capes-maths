@@ -20,7 +20,7 @@ Or $\binom{n}{k}$ est le nombre de parties à $k$ éléments d'un ensemble $E$ �
 
 *Complément :* les deux sommes ensemble valent $2^n$ (le nombre total de parties), donc chacune vaut $2^{n-1}$.
 
-*Exemple :* $E = \{1, 2, 3\}$ : parties paires $\varnothing, \{1,2\}, \{1,3\}, \{2,3\}$ ; parties impaires $\{1\}, \{2\}, \{3\}, \{1,2,3\}$ : 4 de chaque.
+*Exemple :* $E = \{1, 2, 3\}$ : parties paires $\varnothing$, $\{1,2\}$, $\{1,3\}$, $\{2,3\}$ ; parties impaires $\{1\}$, $\{2\}$, $\{3\}$, $\{1,2,3\}$ : 4 de chaque.
 
 ## À surveiller
 - L'hypothèse $n \geq 1$ : pour $n = 0$, $(-1+1)^0 = 1$ (et $E = \varnothing$ a une seule partie, de cardinal pair).

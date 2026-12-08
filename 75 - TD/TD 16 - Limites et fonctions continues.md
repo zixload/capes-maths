@@ -11,6 +11,8 @@ chapitre: "Exo7 Analyse, chapitre 3"
 > - Lis toujours **À surveiller**.
 > - Difficulté : ★ application directe · ★★ demande une idée · ★★★ niveau concours.
 
+**Thème** : [[10 - Thèmes/11 - Fonctions d'une variable réelle|Thème 11 — Fonctions d'une variable réelle]] · même thème : TD 17, TD 18, TD 22.
+
 **Cours** : [[15 - Notes de cours/11 - Fonctions d'une variable réelle/01 - Continuité et théorème des valeurs intermédiaires|Continuité et théorème des valeurs intermédiaires]] · livre Exo7 Analyse, chapitre 3.
 
 ## Rappels essentiels

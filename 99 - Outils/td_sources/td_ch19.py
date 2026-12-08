@@ -14,6 +14,8 @@ chapitre: "Exo7 Analyse, chapitre 6"
 > - Lis toujours **À surveiller**.
 > - Difficulté : ★ application directe · ★★ demande une idée · ★★★ niveau concours.
 
+**Thème** : [[10 - Thèmes/12 - Calcul intégral et équations différentielles|Thème 12 — Calcul intégral et équations différentielles]] · même thème : TD 21.
+
 **Cours** : [[15 - Notes de cours/12 - Calcul intégral et équations différentielles/01 - Intégrale sur un segment et sommes de Riemann|Intégrale sur un segment et sommes de Riemann]] · [[15 - Notes de cours/12 - Calcul intégral et équations différentielles/02 - Primitives, intégration par parties et changement de variable|Primitives, intégration par parties et changement de variable]] · livre Exo7 Analyse, chapitre 6.
 
 ## Rappels essentiels

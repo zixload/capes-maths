@@ -12,6 +12,8 @@ chapitre: "Exo7 Algèbre, chapitre 1"
 > - Coche **Fait**, puis refais l'exercice **sans regarder trois jours plus tard**.
 > - Difficulté : ★ application directe du cours · ★★ demande une idée · ★★★ niveau concours.
 
+**Thème** : [[10 - Thèmes/08 - Raisonnement et vocabulaire ensembliste|Thème 8 — Raisonnement et vocabulaire ensembliste]] · même thème : TD 2.
+
 **Cours** : [[15 - Notes de cours/08 - Raisonnement et vocabulaire ensembliste/01 - Logique et quantificateurs|Logique et quantificateurs]] · [[15 - Notes de cours/08 - Raisonnement et vocabulaire ensembliste/02 - Types de raisonnement|Types de raisonnement]] · [[15 - Notes de cours/08 - Raisonnement et vocabulaire ensembliste/Fiches raisonnements/00 - Choisir son raisonnement|Choisir son raisonnement]] · livre Exo7 Algèbre, chapitre 1.
 
 ## Rappels essentiels
@@ -764,7 +766,8 @@ Montrer :
 > 2. Notons $\mathcal{P}(n)$ : $\sum_{k=1}^{n} k^2 = \frac{n(n+1)(2n+1)}{6}$.
 > - **Initialisation** : $\sum_{k=1}^{1} k^2 = 1$ et $\frac{1 \cdot 2 \cdot 3}{6} = 1$.
 > - **Hérédité** : soit $n \in \mathbb{N}^*$ tel que $\mathcal{P}(n)$. Alors
-> $$\sum_{k=1}^{n+1} k^2 = \frac{n(n+1)(2n+1)}{6} + (n+1)^2 = \frac{(n+1)\big(n(2n+1) + 6(n+1)\big)}{6} = \frac{(n+1)(2n^2 + 7n + 6)}{6} = \frac{(n+1)(n+2)(2n+3)}{6},$$
+> $$\sum_{k=1}^{n+1} k^2 = \frac{n(n+1)(2n+1)}{6} + (n+1)^2 = \frac{(n+1)\big(n(2n+1) + 6(n+1)\big)}{6},$$
+> $$\text{soit} \quad \sum_{k=1}^{n+1} k^2 = \frac{(n+1)(2n^2 + 7n + 6)}{6} = \frac{(n+1)(n+2)(2n+3)}{6},$$
 > qui est bien $\frac{(n+1)\big((n+1)+1\big)\big(2(n+1)+1\big)}{6}$ : $\mathcal{P}(n+1)$ est vraie.
 > - **Conclusion** : par récurrence, $\mathcal{P}(n)$ est vraie pour tout $n \in \mathbb{N}^*$.
 

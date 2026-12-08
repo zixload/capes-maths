@@ -14,6 +14,8 @@ chapitre: "Exo7 Algèbre, chapitre 2"
 > - Lis toujours **À surveiller**.
 > - Difficulté : ★ application directe · ★★ demande une idée · ★★★ niveau concours.
 
+**Thème** : [[10 - Thèmes/08 - Raisonnement et vocabulaire ensembliste|Thème 8 — Raisonnement et vocabulaire ensembliste]] · même thème : TD 1 · touche aussi : thème 14 (Dénombrement).
+
 **Cours** : [[15 - Notes de cours/08 - Raisonnement et vocabulaire ensembliste/03 - Ensembles et applications|Ensembles et applications]] · [[15 - Notes de cours/08 - Raisonnement et vocabulaire ensembliste/04 - Relations d'ordre et d'équivalence|Relations d'ordre et d'équivalence]] · [[15 - Notes de cours/14 - Dénombrement/01 - Cardinaux, listes et combinaisons|Dénombrement]] · livre Exo7 Algèbre, chapitre 2.
 
 ## Rappels essentiels

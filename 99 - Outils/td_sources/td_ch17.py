@@ -14,6 +14,8 @@ chapitre: "Exo7 Analyse, chapitre 4"
 > - Lis toujours **À surveiller**.
 > - Difficulté : ★ application directe · ★★ demande une idée · ★★★ niveau concours.
 
+**Thème** : [[10 - Thèmes/11 - Fonctions d'une variable réelle|Thème 11 — Fonctions d'une variable réelle]] · même thème : TD 16, TD 18, TD 22.
+
 **Cours** : livre Exo7 Analyse, chapitre 4 (le coffre n'a pas encore de note de cours sur ce chapitre). Comme le livre, ce TD utilise les dérivées de terminale et la formule de la dérivée d'une réciproque, démontrée au chapitre 5.
 
 ## Rappels essentiels

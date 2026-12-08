@@ -6,7 +6,20 @@ tags: [capes, entrainement]
 
 *Liste du 26/11/2026. Chapitres couverts (livre Exo7 Algèbre) : **1** Logique et raisonnements · **2** Ensembles et applications · **7** Systèmes linéaires · **8** Matrices. Le chapitre 9 (ℝⁿ, applications linéaires) n'est pas encore compté.*
 
-**TD par chapitre (PDF, le format préféré)** : [[75 - TD/TD 1 - Logique et raisonnements.pdf|TD 1]] · [[75 - TD/TD 2 - Ensembles et applications.pdf|TD 2]] · [[75 - TD/TD 3 - Nombres complexes.pdf|TD 3]] · [[75 - TD/TD 4 - Arithmétique.pdf|TD 4]] · [[75 - TD/TD 5 - Polynômes.pdf|TD 5]] · [[75 - TD/TD 6 - Groupes.pdf|TD 6]] · [[75 - TD/TD 7 - Systèmes linéaires.pdf|TD 7]] · [[75 - TD/TD 8 - Matrices.pdf|TD 8]] · [[75 - TD/TD 9 - L'espace vectoriel Rn.pdf|TD 9]] · [[75 - TD/TD 10 - Espaces vectoriels.pdf|TD 10]] · [[75 - TD/TD 11 - Dimension finie.pdf|TD 11]] · [[75 - TD/TD 12 - Matrices et applications linéaires.pdf|TD 12]] · [[75 - TD/TD 13 - Déterminants.pdf|TD 13]] · [[75 - TD/TD 14 - Les nombres réels.pdf|TD 14]] · [[75 - TD/TD 15 - Les suites.pdf|TD 15]] · [[75 - TD/TD 16 - Limites et fonctions continues.pdf|TD 16]] · [[75 - TD/TD 17 - Fonctions usuelles.pdf|TD 17]] · [[75 - TD/TD 18 - Dérivée d'une fonction.pdf|TD 18]] · [[75 - TD/TD 19 - Intégrales.pdf|TD 19]] · [[75 - TD/TD 20 - Développements limités.pdf|TD 20]]
+**TD par thème du programme (PDF, le format préféré)** :
+
+- [[10 - Thèmes/01 - Algèbre linéaire|Thème 1 — Algèbre linéaire]] : [[75 - TD/TD 7 - Systèmes linéaires.pdf|TD 7]] · [[75 - TD/TD 9 - L'espace vectoriel Rn.pdf|TD 9]] · [[75 - TD/TD 10 - Espaces vectoriels.pdf|TD 10]] · [[75 - TD/TD 11 - Dimension finie.pdf|TD 11]] · aussi TD 12 (en partie)
+- [[10 - Thèmes/02 - Matrices et déterminants|Thème 2 — Matrices et déterminants]] : [[75 - TD/TD 8 - Matrices.pdf|TD 8]] · [[75 - TD/TD 12 - Matrices et applications linéaires.pdf|TD 12]] · [[75 - TD/TD 13 - Déterminants.pdf|TD 13]]
+- [[10 - Thèmes/04 - Arithmétique des entiers|Thème 4 — Arithmétique des entiers]] : [[75 - TD/TD 4 - Arithmétique.pdf|TD 4]]
+- [[10 - Thèmes/05 - Polynômes|Thème 5 — Polynômes]] : [[75 - TD/TD 5 - Polynômes.pdf|TD 5]]
+- [[10 - Thèmes/06 - Groupes|Thème 6 — Groupes]] : [[75 - TD/TD 6 - Groupes.pdf|TD 6]]
+- [[10 - Thèmes/08 - Raisonnement et vocabulaire ensembliste|Thème 8 — Raisonnement et vocabulaire ensembliste]] : [[75 - TD/TD 1 - Logique et raisonnements.pdf|TD 1]] · [[75 - TD/TD 2 - Ensembles et applications.pdf|TD 2]]
+- [[10 - Thèmes/09 - Nombres réels et suites réelles|Thème 9 — Nombres réels et suites réelles]] : [[75 - TD/TD 14 - Les nombres réels.pdf|TD 14]] · [[75 - TD/TD 15 - Les suites.pdf|TD 15]]
+- [[10 - Thèmes/10 - Nombres complexes|Thème 10 — Nombres complexes]] : [[75 - TD/TD 3 - Nombres complexes.pdf|TD 3]]
+- [[10 - Thèmes/11 - Fonctions d'une variable réelle|Thème 11 — Fonctions d'une variable réelle]] : [[75 - TD/TD 16 - Limites et fonctions continues.pdf|TD 16]] · [[75 - TD/TD 17 - Fonctions usuelles.pdf|TD 17]] · [[75 - TD/TD 18 - Dérivée d'une fonction.pdf|TD 18]] · [[75 - TD/TD 22 - Courbes paramétrées.pdf|TD 22]]
+- [[10 - Thèmes/12 - Calcul intégral et équations différentielles|Thème 12 — Calcul intégral et équations différentielles]] : [[75 - TD/TD 19 - Intégrales.pdf|TD 19]] · [[75 - TD/TD 21 - Équations différentielles.pdf|TD 21]]
+- [[10 - Thèmes/13 - Analyse asymptotique|Thème 13 — Analyse asymptotique]] : [[75 - TD/TD 20 - Développements limités.pdf|TD 20]]
+- [[10 - Thèmes/14 - Dénombrement|Thème 14 — Dénombrement]] : aussi TD 2 (en partie)
 
 **Bloqué sur une question ?** [[08 - Réflexes par type de question|Réflexes par type de question]] : quoi tenter, dans l'ordre, selon ce qu'on demande.
 

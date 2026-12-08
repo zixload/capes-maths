@@ -11,6 +11,8 @@ chapitre: "Exo7 Algèbre, chapitre 2"
 > - Lis toujours **À surveiller**.
 > - Difficulté : ★ application directe · ★★ demande une idée · ★★★ niveau concours.
 
+**Thème** : [[10 - Thèmes/08 - Raisonnement et vocabulaire ensembliste|Thème 8 — Raisonnement et vocabulaire ensembliste]] · même thème : TD 1 · touche aussi : thème 14 (Dénombrement).
+
 **Cours** : [[15 - Notes de cours/08 - Raisonnement et vocabulaire ensembliste/03 - Ensembles et applications|Ensembles et applications]] · [[15 - Notes de cours/08 - Raisonnement et vocabulaire ensembliste/04 - Relations d'ordre et d'équivalence|Relations d'ordre et d'équivalence]] · [[15 - Notes de cours/14 - Dénombrement/01 - Cardinaux, listes et combinaisons|Dénombrement]] · livre Exo7 Algèbre, chapitre 2.
 
 ## Rappels essentiels
@@ -518,7 +520,7 @@ Que donne la formule du binôme pour $a = -1$, $b = +1$ ? En déduire que dans u
 >
 > *Complément :* les deux sommes ensemble valent $2^n$ (le nombre total de parties), donc chacune vaut $2^{n-1}$.
 >
-> *Exemple :* $E = \{1, 2, 3\}$ : parties paires $\varnothing, \{1,2\}, \{1,3\}, \{2,3\}$ ; parties impaires $\{1\}, \{2\}, \{3\}, \{1,2,3\}$ : 4 de chaque.
+> *Exemple :* $E = \{1, 2, 3\}$ : parties paires $\varnothing$, $\{1,2\}$, $\{1,3\}$, $\{2,3\}$ ; parties impaires $\{1\}$, $\{2\}$, $\{3\}$, $\{1,2,3\}$ : 4 de chaque.
 
 > [!warning]- À surveiller
 > - L'hypothèse $n \geq 1$ : pour $n = 0$, $(-1+1)^0 = 1$ (et $E = \varnothing$ a une seule partie, de cardinal pair).
@@ -969,7 +971,8 @@ Pour $A, B$ deux parties d'un ensemble fini $E$, on note $A \Delta B = (A \cup B
 
 > [!success]- Corrigé
 > On découpe $A \cup B$ en trois parties deux à deux disjointes : $A \setminus (A \cap B)$, $B \setminus (A \cap B)$ et $A \cap B$. Comme $\operatorname{Card}(S \setminus R) = \operatorname{Card} S - \operatorname{Card} R$ quand $R \subset S$ :
-> $$\operatorname{Card}(A \cup B) = (\operatorname{Card} A - \operatorname{Card}(A \cap B)) + (\operatorname{Card} B - \operatorname{Card}(A \cap B)) + \operatorname{Card}(A \cap B) = \operatorname{Card} A + \operatorname{Card} B - \operatorname{Card}(A \cap B).$$
+> $$\operatorname{Card}(A \cup B) = (\operatorname{Card} A - \operatorname{Card}(A \cap B)) + (\operatorname{Card} B - \operatorname{Card}(A \cap B)) + \operatorname{Card}(A \cap B),$$
+> $$\text{soit} \quad \operatorname{Card}(A \cup B) = \operatorname{Card} A + \operatorname{Card} B - \operatorname{Card}(A \cap B).$$
 > Puis, comme $A \cap B \subset A \cup B$ :
 > $$\operatorname{Card}(A \Delta B) = \operatorname{Card}(A \cup B) - \operatorname{Card}(A \cap B) = \operatorname{Card} A + \operatorname{Card} B - 2\operatorname{Card}(A \cap B).$$
 

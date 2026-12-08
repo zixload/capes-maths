@@ -11,6 +11,8 @@ chapitre: "Exo7 Analyse, chapitre 7"
 > - Lis toujours **À surveiller**.
 > - Difficulté : ★ application directe · ★★ demande une idée · ★★★ niveau concours.
 
+**Thème** : [[10 - Thèmes/13 - Analyse asymptotique|Thème 13 — Analyse asymptotique]].
+
 **Cours** : [[15 - Notes de cours/13 - Analyse asymptotique/02 - Développements limités|Développements limités]] · [[15 - Notes de cours/13 - Analyse asymptotique/01 - Relations de comparaison|Relations de comparaison]] · [[15 - Notes de cours/12 - Calcul intégral et équations différentielles/03 - Formule de Taylor avec reste intégral|Formule de Taylor avec reste intégral]] · livre Exo7 Analyse, chapitre 7.
 
 ## Rappels essentiels

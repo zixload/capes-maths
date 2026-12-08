@@ -11,6 +11,8 @@ chapitre: "Exo7 Algèbre, chapitre 8"
 > - Lis toujours **À surveiller**.
 > - Difficulté : ★ application directe · ★★ demande une idée · ★★★ niveau concours.
 
+**Thème** : [[10 - Thèmes/02 - Matrices et déterminants|Thème 2 — Matrices et déterminants]] · même thème : TD 12, TD 13.
+
 **Cours** : [[15 - Notes de cours/02 - Matrices et déterminants/01 - Calcul matriciel et matrices inversibles|Calcul matriciel et matrices inversibles]] · livre Exo7 Algèbre, chapitre 8.
 
 ## Rappels essentiels
@@ -112,7 +114,8 @@ Quels produits de deux de ces matrices sont possibles ? Les calculer.
 > - $AB = \begin{pmatrix} -4 & 6 & 6 \\ 12 & 2 & 0 \end{pmatrix}$ ; $AC = \begin{pmatrix} 4 & -6 \\ 60 & 4 \end{pmatrix}$ ; $AD = \begin{pmatrix} 6 \\ 22 \end{pmatrix}$.
 > - $B^2 = \begin{pmatrix} 4 & 3 & 0 \\ 0 & 1 & 0 \\ -2 & 6 & 9 \end{pmatrix}$ ; $BC = \begin{pmatrix} 13 & 6 \\ -3 & 2 \\ 37 & -15 \end{pmatrix}$ ; $BD = \begin{pmatrix} 12 \\ 2 \\ 9 \end{pmatrix}$.
 > - $CA = \begin{pmatrix} 12 & 8 & -16 \\ 12 & -14 & 6 \\ 30 & -30 & 10 \end{pmatrix}$.
-> - $EB = \begin{pmatrix} 2x + 2z & x + y - 2z & -3z \end{pmatrix}$ ; $EC = \begin{pmatrix} 8x - 3y - 5z & 2x + 2y + 5z \end{pmatrix}$ ; $ED = \begin{pmatrix} 5x + 2y - z \end{pmatrix}$.
+> - $EB = \begin{pmatrix} 2x + 2z & x + y - 2z & -3z \end{pmatrix}$.
+> - $EC = \begin{pmatrix} 8x - 3y - 5z & 2x + 2y + 5z \end{pmatrix}$ ; $ED = \begin{pmatrix} 5x + 2y - z \end{pmatrix}$.
 > - $DE = \begin{pmatrix} 5x & 5y & 5z \\ 2x & 2y & 2z \\ -x & -y & -z \end{pmatrix}$.
 >
 > Exemple : coefficient $(1,1)$ de $AB$ = ligne 1 de $A$ · colonne 1 de $B$ = $0 \times 2 + 2 \times 0 + (-2) \times 2 = -4$.

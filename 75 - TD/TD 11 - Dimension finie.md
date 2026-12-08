@@ -11,6 +11,8 @@ chapitre: "Exo7 Algèbre, chapitre 11"
 > - Lis toujours **À surveiller**.
 > - Difficulté : ★ application directe · ★★ demande une idée · ★★★ niveau concours.
 
+**Thème** : [[10 - Thèmes/01 - Algèbre linéaire|Thème 1 — Algèbre linéaire]] · même thème : TD 7, TD 9, TD 10.
+
 **Cours** : [[15 - Notes de cours/01 - Algèbre linéaire/03 - Familles libres, génératrices et bases|Familles libres, génératrices et bases]] · [[15 - Notes de cours/01 - Algèbre linéaire/04 - Dimension finie|Dimension finie]] · livre Exo7 Algèbre, chapitre 11.
 
 ## Rappels essentiels

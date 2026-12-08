@@ -15,6 +15,8 @@ chapitre: "Exo7 Algèbre, chapitre 1"
 > - Coche **Fait**, puis refais l'exercice **sans regarder trois jours plus tard**.
 > - Difficulté : ★ application directe du cours · ★★ demande une idée · ★★★ niveau concours.
 
+**Thème** : [[10 - Thèmes/08 - Raisonnement et vocabulaire ensembliste|Thème 8 — Raisonnement et vocabulaire ensembliste]] · même thème : TD 2.
+
 **Cours** : [[15 - Notes de cours/08 - Raisonnement et vocabulaire ensembliste/01 - Logique et quantificateurs|Logique et quantificateurs]] · [[15 - Notes de cours/08 - Raisonnement et vocabulaire ensembliste/02 - Types de raisonnement|Types de raisonnement]] · [[15 - Notes de cours/08 - Raisonnement et vocabulaire ensembliste/Fiches raisonnements/00 - Choisir son raisonnement|Choisir son raisonnement]] · livre Exo7 Algèbre, chapitre 1.
 
 ## Rappels essentiels

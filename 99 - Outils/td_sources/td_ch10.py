@@ -14,6 +14,8 @@ chapitre: "Exo7 Algèbre, chapitre 10"
 > - Lis toujours **À surveiller**.
 > - Difficulté : ★ application directe · ★★ demande une idée · ★★★ niveau concours.
 
+**Thème** : [[10 - Thèmes/01 - Algèbre linéaire|Thème 1 — Algèbre linéaire]] · même thème : TD 7, TD 9, TD 11.
+
 **Cours** : [[15 - Notes de cours/01 - Algèbre linéaire/02 - Espaces vectoriels et sous-espaces|Espaces vectoriels et sous-espaces]] · [[15 - Notes de cours/01 - Algèbre linéaire/05 - Applications linéaires et rang|Applications linéaires]] · [[15 - Notes de cours/01 - Algèbre linéaire/06 - Homothéties, projections et symétries|Projections et symétries]] · livre Exo7 Algèbre, chapitre 10.
 
 ## Rappels essentiels

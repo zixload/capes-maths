@@ -231,7 +231,8 @@ Pour $A, B$ deux parties d'un ensemble fini $E$, on note $A \Delta B = (A \cup B
 
 > [!success]- Corrigé
 > On découpe $A \cup B$ en trois parties deux à deux disjointes : $A \setminus (A \cap B)$, $B \setminus (A \cap B)$ et $A \cap B$. Comme $\operatorname{Card}(S \setminus R) = \operatorname{Card} S - \operatorname{Card} R$ quand $R \subset S$ :
-> $$\operatorname{Card}(A \cup B) = (\operatorname{Card} A - \operatorname{Card}(A \cap B)) + (\operatorname{Card} B - \operatorname{Card}(A \cap B)) + \operatorname{Card}(A \cap B) = \operatorname{Card} A + \operatorname{Card} B - \operatorname{Card}(A \cap B).$$
+> $$\operatorname{Card}(A \cup B) = (\operatorname{Card} A - \operatorname{Card}(A \cap B)) + (\operatorname{Card} B - \operatorname{Card}(A \cap B)) + \operatorname{Card}(A \cap B),$$
+> $$\text{soit} \quad \operatorname{Card}(A \cup B) = \operatorname{Card} A + \operatorname{Card} B - \operatorname{Card}(A \cap B).$$
 > Puis, comme $A \cap B \subset A \cup B$ :
 > $$\operatorname{Card}(A \Delta B) = \operatorname{Card}(A \cup B) - \operatorname{Card}(A \cap B) = \operatorname{Card} A + \operatorname{Card} B - 2\operatorname{Card}(A \cap B).$$
 
