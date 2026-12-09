@@ -8,9 +8,10 @@ tags: [capes]
 
 > [!note] Où reprendre
 > **Fichier** : [[30 - Cours gratuits/01 - Exo7 - Algèbre (cours L1).pdf|01 - Exo7 - Algèbre (cours L1)]]
-> **Position** : chapitres 1 et 2 lus en entier et réécrits dans le cahier (10/11) ; chapitre 7 Systèmes linéaires **lu en entier** (12/11 → 17/11) ; chapitre 8 Matrices **lu en entier** (18/11), **réécrit jusqu'au § 2.7** (03/12) → reprendre au § 3.1, page PDF 113
-> **À faire d'abord** : exercices m7 (aucun corrigé dans Ardoise au 18/11) puis m8 ; fiches en retard depuis le 13/11
-> **Prochain chapitre** : L'espace vectoriel ℝⁿ (Exo7 Algèbre, chapitre 9, p. 123 du livre), **lu seulement dans les transports** (décision du 18/11)
+> **À partir du 16/12** : suivre le [[11 - Planning du 16 décembre aux écrits|Planning du 16 décembre aux écrits]] (une ligne par jour, cocher le soir) ; jusque-là, au moins 1 h par jour sur « À faire d'abord »
+> **Position** : chapitres 1 et 2 lus en entier et réécrits dans le cahier (10/11) ; chapitre 7 Systèmes linéaires **lu en entier** (12/11 → 17/11) ; chapitre 8 Matrices **lu et réécrit en entier** (09/12) ; chapitre 9 ℝⁿ **lu en entier** (08/12), pas encore réécrit
+> **À faire d'abord** (09/12) : [[75 - TD/TD 8 - Matrices.pdf|TD 8 Matrices]] → réécrire le ch. 9 ℝⁿ → [[75 - TD/TD 9 - L'espace vectoriel Rn.pdf|TD 9]] (Parties 1, 2, puis annale 2017 A-B) ; 3 questions de contrôle sur ℝⁿ ci-dessous
+> **Prochain chapitre** : Espaces vectoriels (Exo7 Algèbre, chapitre 10, p. 137 du livre), seulement quand le TD 9 est fait
 > **Au bureau (à partir du 18/11)** : uniquement les exercices des 4 chapitres vus (1, 2, 7, 8) ; pas de nouveau chapitre au bureau tant que ce n'est pas fait
 > **En cours** : les 43 exercices d'Ardoise (ch. 1 et 2, mini-exercices compris) : chacun une fois, refaire le lendemain ceux en orange/rouge, environ 2 séances, sans viser 100 %
 > **Chaque jour** : onglet Fiches d'Ardoise → « Révision du jour » (10-15 min, avant les exercices)
@@ -38,6 +39,16 @@ tags: [capes]
 | 05/11/2026 | 1 h 02 | Algèbre 1 h 02 |
 
 ## Séances
+
+### 09/12/2026
+- **Fait** : cours de matrices réécrit en entier ; chapitre 9 (ℝⁿ) lu en entier la veille.
+- **Plan** : TD 8, puis réécriture du ch. 9, puis TD 9 ; le chapitre Espaces vectoriels attend que ℝⁿ soit solide.
+- **Questions de contrôle sur ℝⁿ (de tête)** :
+	1. Pourquoi une application linéaire vérifie $f(0) = 0$ ? Pourquoi $x \mapsto x + 1$ n'est donc pas linéaire ?
+	2. Matrice de la projection de ℝ² sur l'axe des abscisses ; matrice de la rotation d'angle $\theta$.
+	3. Si $A = \operatorname{Mat}(f)$ et $B = \operatorname{Mat}(g)$, la matrice de $g \circ f$ est-elle $AB$ ou $BA$ ? Pourquoi ?
+- **Toujours en attente** : « la matrice diagonale (0, 2) est-elle nilpotente ? » ; annale 2013 épreuve 2 problème 1, reprendre à la question 1 de la partie A.
+- **Repères** : [[09 - Priorités des TD d'après les annales|Priorités des TD]] (algèbre linéaire = priorité 2, base de la réduction).
 
 ### 04/12/2026 (à côté du programme)
 - **Cours exp/ln pour un ami** (niveau première, `Documents\cours-log-exp\cours-exp-ln.pdf`, 7 pages ; v1 de 16 pages gardée).

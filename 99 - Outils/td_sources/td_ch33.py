@@ -14,7 +14,7 @@ chapitre: "Exo7, fiche Action de groupe (M. Emsalem, P. Dèbes) ; CAPES 2012 et 
 > - Lis toujours **À surveiller**.
 > - Difficulté : ★ application directe · ★★ demande une idée · ★★★ niveau concours.
 
-**Thème** : [[10 - Thèmes/06 - Groupes|Thème 6 — Groupes]] · même thème : TD 6.
+**Thème** : [[10 - Thèmes/06 - Groupes|Thème 6 — Groupes]] · même thème : TD 6 · en partie : TD 34.
 
 **Cours** : [[15 - Notes de cours/06 - Groupes/04 - Groupe symétrique|Groupe symétrique]] · [[15 - Notes de cours/06 - Groupes/05 - Actions de groupes et groupes d'isométries|Actions de groupes et groupes d'isométries]] · fiche Exo7 « Action de groupe » (dossier 30 - Cours gratuits, n° 06).
 

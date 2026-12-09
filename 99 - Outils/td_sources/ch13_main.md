@@ -196,6 +196,35 @@ $$\left\{\begin{aligned} ty + z &= 1 \\ 2x + ty &= 2 \\ -y + tz &= 3. \end{align
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
+**§ 6 — Complément du programme 2027 : déterminant d'un endomorphisme**
+
+### Exercice @N ★★
+*Exercice classique : le programme demande le déterminant d'un endomorphisme, pas seulement d'une matrice.*
+
+Soit $E$ un espace vectoriel de dimension finie $n$ et $f \in \mathcal{L}(E)$.
+1. Soient $\mathcal{B}$ et $\mathcal{B}'$ deux bases de $E$. Montrer que $\det\operatorname{Mat}_{\mathcal{B}}(f) = \det\operatorname{Mat}_{\mathcal{B}'}(f)$. Ce nombre est le **déterminant de $f$**, noté $\det f$.
+2. Montrer que $\det(g \circ f) = \det g \times \det f$, et que $f$ est bijective si et seulement si $\det f \neq 0$.
+3. Calculer le déterminant de $f : P \mapsto P + P'$ sur $\mathbb{R}_2[X]$.
+4. Calculer le déterminant de la transposition $T : M \mapsto {}^tM$ sur $\mathcal{M}_2(\mathbb{R})$, puis sur $\mathcal{M}_n(\mathbb{R})$.
+
+> [!tip]- Indication
+> 4. Dans la base $(E_{11}, E_{12}, E_{21}, E_{22})$, $T$ échange deux vecteurs et fixe les deux autres. Pour $n$ quelconque, penser aux matrices symétriques et antisymétriques.
+
+> [!success]- Corrigé
+> 1. Avec $P$ la matrice de passage, $A' = P^{-1}AP$, et $\det A' = \det(P)^{-1}\det A\det P = \det A$.
+> 2. Dans une même base, la matrice de $g \circ f$ est le produit des matrices, d'où la formule. $f$ est bijective si et seulement si sa matrice est inversible, c'est-à-dire de déterminant non nul.
+> 3. Dans la base $(1, X, X^2)$ : $f(1) = 1$, $f(X) = X + 1$, $f(X^2) = X^2 + 2X$, donc
+> $$\operatorname{Mat}(f) = \begin{pmatrix} 1 & 1 & 0 \\ 0 & 1 & 2 \\ 0 & 0 & 1 \end{pmatrix}, \qquad \det f = 1.$$
+>    En particulier $f$ est bijective : toute équation $P + P' = Q$ a une unique solution dans $\mathbb{R}_2[X]$.
+> 4. $T$ fixe $E_{11}$ et $E_{22}$ et échange $E_{12}$ et $E_{21}$ : sa matrice est une matrice de permutation d'une transposition, $\det T = -1$. Pour $n$ quelconque, $\mathcal{M}_n = \mathcal{S}_n \oplus \mathcal{A}_n$ ; dans une base adaptée, $T$ est diagonale avec $\frac{n(n+1)}{2}$ coefficients $1$ (matrices symétriques) et $\frac{n(n-1)}{2}$ coefficients $-1$ (antisymétriques). Donc $\det T = (-1)^{n(n-1)/2}$.
+
+> [!warning]- À surveiller
+> - On peut calculer $\det f$ dans **n'importe quelle** base : choisir la plus commode (souvent une base de vecteurs propres, ou une base qui rend la matrice triangulaire).
+> - Le déterminant d'un endomorphisme n'a de sens qu'en **dimension finie**, et pour $f : E \to E$ (même espace au départ et à l'arrivée).
+
+- [ ] Fait
+- [ ] Refait sans regarder (J+3)
+
 ## Partie 2 — Entraînement
 
 *La fiche Exo7 « Calculs de déterminants » (fic00161) en entier, puis deux exercices classiques rédigés pour toi. Les corrigés d'Exo7 sont parfois refaits par un autre chemin, plus court.*

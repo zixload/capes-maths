@@ -239,11 +239,40 @@ $$\left\{\begin{aligned} ty + z &= 1 \\ 2x + ty &= 2 \\ -y + tz &= 3. \end{align
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
+**§ 6 — Complément du programme 2027 : déterminant d'un endomorphisme**
+
+### Exercice 10 ★★
+*Exercice classique : le programme demande le déterminant d'un endomorphisme, pas seulement d'une matrice.*
+
+Soit $E$ un espace vectoriel de dimension finie $n$ et $f \in \mathcal{L}(E)$.
+1. Soient $\mathcal{B}$ et $\mathcal{B}'$ deux bases de $E$. Montrer que $\det\operatorname{Mat}_{\mathcal{B}}(f) = \det\operatorname{Mat}_{\mathcal{B}'}(f)$. Ce nombre est le **déterminant de $f$**, noté $\det f$.
+2. Montrer que $\det(g \circ f) = \det g \times \det f$, et que $f$ est bijective si et seulement si $\det f \neq 0$.
+3. Calculer le déterminant de $f : P \mapsto P + P'$ sur $\mathbb{R}_2[X]$.
+4. Calculer le déterminant de la transposition $T : M \mapsto {}^tM$ sur $\mathcal{M}_2(\mathbb{R})$, puis sur $\mathcal{M}_n(\mathbb{R})$.
+
+> [!tip]- Indication
+> 4. Dans la base $(E_{11}, E_{12}, E_{21}, E_{22})$, $T$ échange deux vecteurs et fixe les deux autres. Pour $n$ quelconque, penser aux matrices symétriques et antisymétriques.
+
+> [!success]- Corrigé
+> 1. Avec $P$ la matrice de passage, $A' = P^{-1}AP$, et $\det A' = \det(P)^{-1}\det A\det P = \det A$.
+> 2. Dans une même base, la matrice de $g \circ f$ est le produit des matrices, d'où la formule. $f$ est bijective si et seulement si sa matrice est inversible, c'est-à-dire de déterminant non nul.
+> 3. Dans la base $(1, X, X^2)$ : $f(1) = 1$, $f(X) = X + 1$, $f(X^2) = X^2 + 2X$, donc
+> $$\operatorname{Mat}(f) = \begin{pmatrix} 1 & 1 & 0 \\ 0 & 1 & 2 \\ 0 & 0 & 1 \end{pmatrix}, \qquad \det f = 1.$$
+>    En particulier $f$ est bijective : toute équation $P + P' = Q$ a une unique solution dans $\mathbb{R}_2[X]$.
+> 4. $T$ fixe $E_{11}$ et $E_{22}$ et échange $E_{12}$ et $E_{21}$ : sa matrice est une matrice de permutation d'une transposition, $\det T = -1$. Pour $n$ quelconque, $\mathcal{M}_n = \mathcal{S}_n \oplus \mathcal{A}_n$ ; dans une base adaptée, $T$ est diagonale avec $\frac{n(n+1)}{2}$ coefficients $1$ (matrices symétriques) et $\frac{n(n-1)}{2}$ coefficients $-1$ (antisymétriques). Donc $\det T = (-1)^{n(n-1)/2}$.
+
+> [!warning]- À surveiller
+> - On peut calculer $\det f$ dans **n'importe quelle** base : choisir la plus commode (souvent une base de vecteurs propres, ou une base qui rend la matrice triangulaire).
+> - Le déterminant d'un endomorphisme n'a de sens qu'en **dimension finie**, et pour $f : E \to E$ (même espace au départ et à l'arrivée).
+
+- [ ] Fait
+- [ ] Refait sans regarder (J+3)
+
 ## Partie 2 — Entraînement
 
 *La fiche Exo7 « Calculs de déterminants » (fic00161) en entier, puis deux exercices classiques rédigés pour toi. Les corrigés d'Exo7 sont parfois refaits par un autre chemin, plus court.*
 
-### Exercice 10 ★
+### Exercice 11 ★
 *Exo7, fiche « Calculs de déterminants », exercice 1 (matrices de taille 2 et 3).*
 
 Calculer les déterminants des matrices suivantes :
@@ -258,7 +287,7 @@ $$\begin{pmatrix} 7 & 11 \\ -8 & 4 \end{pmatrix}, \qquad \begin{pmatrix} 1 & 0 &
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 11 ★★
+### Exercice 12 ★★
 *Exo7, fiche « Calculs de déterminants », exercice 1 (matrices de taille 4).*
 
 Calculer les déterminants des matrices suivantes :
@@ -282,7 +311,7 @@ $$\begin{pmatrix} 0 & 1 & 2 & 3 \\ 1 & 2 & 3 & 0 \\ 2 & 3 & 0 & 1 \\ 3 & 0 & 1 &
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 12 ★
+### Exercice 13 ★
 *Exo7, fiche « Calculs de déterminants », exercice 2.*
 
 1. Calculer l'aire du parallélogramme construit sur les vecteurs $\vec u = (2, 3)$ et $\vec v = (1, 4)$.
@@ -297,7 +326,7 @@ $$\begin{pmatrix} 0 & 1 & 2 & 3 \\ 1 & 2 & 3 & 0 \\ 2 & 3 & 0 & 1 \\ 3 & 0 & 1 &
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 13 ★★
+### Exercice 14 ★★
 *Exo7, fiche « Calculs de déterminants », exercice 3, n° 1 à 4.*
 
 Calculer les déterminants des matrices suivantes :
@@ -321,7 +350,7 @@ $$\begin{pmatrix} a & b & c \\ c & a & b \\ b & c & a \end{pmatrix}, \qquad \beg
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 14 ★★★
+### Exercice 15 ★★★
 *Exo7, fiche « Calculs de déterminants », exercice 3, n° 5 à 7.*
 
 Calculer les déterminants suivants :
@@ -348,7 +377,7 @@ $$\Delta_5 = \begin{vmatrix} a & a & b & 0 \\ a & a & 0 & b \\ c & 0 & a & a \\ 
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 15 ★★
+### Exercice 16 ★★
 *Exo7, fiche « Calculs de déterminants », exercice 4.*
 
 Calculer les déterminants $n \times n$ suivants ($n \geqslant 2$) :
@@ -374,7 +403,7 @@ $$\Delta_1 = \begin{vmatrix} a_1 & a_2 & \cdots & a_n \\ a_1 & a_1 & \ddots & \v
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 16 ★★
+### Exercice 17 ★★
 *Exo7, fiche « Calculs de déterminants », exercice 5.*
 
 Soit $(a_0, \ldots, a_{n-1}) \in \mathbb{C}^n$ et $x \in \mathbb{C}$. Calculer le déterminant $\Delta_n$ de taille $n$ qui a des $x$ sur la diagonale (sauf le dernier coefficient diagonal, $x + a_{n-1}$), des $-1$ juste sous la diagonale, la dernière colonne $(a_0, a_1, \ldots, a_{n-2}, x + a_{n-1})$, et des $0$ ailleurs :
@@ -396,7 +425,7 @@ $$\Delta_n = \begin{vmatrix} x & 0 & \cdots & 0 & a_0 \\ -1 & x & \ddots & \vdot
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 17 ★★
+### Exercice 18 ★★
 *Exo7, fiche « Calculs de déterminants », exercice 6.*
 
 Soit $a$ un réel et $n \geqslant 2$. On note $\Delta_n$ le déterminant de taille $n$ qui a des $a$ sur la diagonale, la dernière colonne $(n - 1, n - 2, \ldots, 1, a)$, la dernière ligne $(n - 1, n - 2, \ldots, 1, a)$, et des $0$ ailleurs :
@@ -418,7 +447,7 @@ $$\Delta_n = \begin{vmatrix} a & 0 & \cdots & 0 & n - 1 \\ 0 & a & \ddots & \vdo
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 18 ★★
+### Exercice 19 ★★
 *Exo7, fiche « Calculs de déterminants », exercice 7 : déterminant de Vandermonde.*
 
 Montrer que, pour $n \geqslant 2$ et $t_1, \ldots, t_n \in \mathbb{K}$,
@@ -442,7 +471,7 @@ $$V(t_1, \ldots, t_n) = \begin{vmatrix} 1 & t_1 & t_1^2 & \cdots & t_1^{n-1} \\ 
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 19 ★
+### Exercice 20 ★
 *Exercice classique (rédigé pour toi).*
 
 1. Une matrice $A \in \mathcal{M}_n(\mathbb{R})$ est **antisymétrique** si ${}^tA = -A$. Montrer que si $n$ est impair, $\det A = 0$. Est-ce encore vrai pour $n$ pair ?
@@ -458,7 +487,7 @@ $$V(t_1, \ldots, t_n) = \begin{vmatrix} 1 & t_1 & t_1^2 & \cdots & t_1^{n-1} \\ 
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 20 ★★
+### Exercice 21 ★★
 *Exercice classique (rédigé pour toi).*
 
 Soit $A \in \mathcal{M}_n(\mathbb{Z})$ (coefficients entiers). Montrer que $A$ est inversible **et** que $A^{-1}$ est à coefficients entiers si et seulement si $\det A \in \{-1, 1\}$. Application : inverser $\begin{pmatrix} 2 & 3 \\ 1 & 2 \end{pmatrix}$, et dire pourquoi l'inverse de $\begin{pmatrix} 2 & 0 \\ 0 & 1 \end{pmatrix}$ n'est pas à coefficients entiers.
@@ -481,7 +510,7 @@ Soit $A \in \mathcal{M}_n(\mathbb{Z})$ (coefficients entiers). Montrer que $A$ e
 
 **CAPES 2016, épreuve 1, problème 1, partie D : déterminant de Vandermonde (questions I et III).** Sujet complet : [[20 - Annales PDF/2016 - Épreuve 1.pdf|2016, épreuve 1]], page 3. Au TD 12 (question D.II), on a montré que la matrice de Vandermonde $A$, de coefficients $a_{ij} = a_i^{\,j-1}$ ($n \geqslant 2$, $a_1, \ldots, a_n$ réels), est inversible si et seulement si les $a_k$ sont deux à deux distincts. Voici la « seconde méthode » du sujet.
 
-### Exercice 21 ★★ (annale 2016, questions D.I et D.III)
+### Exercice 22 ★★ (annale 2016, questions D.I et D.III)
 1. *(D.I)* Calculer le déterminant de $A$ lorsque $n = 2$ et $n = 3$.
 2. *(D.III)* On considère le polynôme $P(X) = (X - a_1)\cdots(X - a_{n-1})$.
    - (2.1) Montrer qu'il existe des réels $\lambda_0, \ldots, \lambda_{n-2}$ tels que $P(X) = X^{n-1} + \lambda_{n-2}X^{n-2} + \cdots + \lambda_1X + \lambda_0$.
@@ -510,7 +539,7 @@ Soit $A \in \mathcal{M}_n(\mathbb{Z})$ (coefficients entiers). Montrer que $A$ e
 $$(S) : \quad \gamma + a_i\beta + a_i^2\alpha = b_i \quad (i = 1, 2, 3).$$
 On a montré (questions I.2 et I.3.a) que si deux des $a_i$ sont égaux, $(S)$ n'a pas de solution, et que si les $a_i$ sont deux à deux distincts, $(S)$ a une unique solution $(\gamma, \beta, \alpha)$.
 
-### Exercice 22 ★★★ (annale 2016, questions E.I.3.b à E.II.2)
+### Exercice 23 ★★★ (annale 2016, questions E.I.3.b à E.II.2)
 1. *(I.3.b)* On suppose les $a_i$ deux à deux distincts. Exprimer $\alpha$ sous forme d'un quotient de déterminants.
 2. *(I.3.c)* Montrer que les conditions suivantes sont équivalentes : (i) $\alpha = 0$ ; (ii) le déterminant ci-dessous est nul ; (iii) $A_1$, $A_2$, $A_3$ sont alignés.
    $$\begin{vmatrix} a_2 - a_1 & b_2 - b_1 \\ a_3 - a_1 & b_3 - b_1 \end{vmatrix}$$
@@ -541,7 +570,7 @@ On a montré (questions I.2 et I.3.a) que si deux des $a_i$ sont égaux, $(S)$ n
 
 **CAPES 2016, épreuve 1, problème 2, partie A : calcul d'un déterminant et applications (questions I, II.1 à II.3).** Sujet complet : [[20 - Annales PDF/2016 - Épreuve 1.pdf|2016, épreuve 1]], pages 4-5. Pour $n \geqslant 1$, $A_n$ est la matrice de taille $n$ qui a des $2$ sur la diagonale, des $-1$ juste au-dessus et juste au-dessous de la diagonale, et des $0$ ailleurs. On note $D_n = \det A_n$.
 
-### Exercice 23 ★★★ (annale 2016, problème 2, questions A.I et A.II.1 à A.II.3)
+### Exercice 24 ★★★ (annale 2016, problème 2, questions A.I et A.II.1 à A.II.3)
 1. *(I)* 
    - (1.1) Calculer $D_1$, $D_2$ et $D_3$.
    - (1.2) Montrer que pour tout $n \geqslant 3$, $D_n = 2D_{n-1} - D_{n-2}$.

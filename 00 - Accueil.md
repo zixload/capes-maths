@@ -49,4 +49,4 @@ tags: [capes]
 | 15 | [[15 - Probabilités\|Probabilités]] | Écrit 1 | Probabilités | Basse | Fort |
 | 16 | [[16 - Programmes collège et lycée\|Programmes collège et lycée]] | Écrit 2 et oraux | Collège-lycée | Haute | Moyen |
 
-Voir aussi : [[06 - Journal de progression|Journal de progression]] · [[04 - Méthode de travail|Méthode de travail]] · [[05 - Index des exercices-types|Index des exercices-types]] · [[01 - Plan de révision|Plan de révision]] · [[02 - Annales|Annales]] · [[03 - Ressources|Ressources]] · [[40 - Programmes officiels/Programme du CAPES - session 2027.pdf|Programme officiel 2027]]
+Voir aussi : [[11 - Planning du 16 décembre aux écrits|Planning du 16 décembre aux écrits]] · [[09 - Priorités des TD d'après les annales|Priorités des TD d'après les annales]] · [[06 - Journal de progression|Journal de progression]] · [[04 - Méthode de travail|Méthode de travail]] · [[05 - Index des exercices-types|Index des exercices-types]] · [[01 - Plan de révision|Plan de révision]] · [[02 - Annales|Annales]] · [[03 - Ressources|Ressources]] · [[40 - Programmes officiels/Programme du CAPES - session 2027.pdf|Programme officiel 2027]]

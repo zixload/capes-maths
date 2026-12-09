@@ -14,7 +14,7 @@ chapitre: "Exo7 Algèbre, chapitre 4"
 > - Lis toujours **À surveiller**.
 > - Difficulté : ★ application directe · ★★ demande une idée · ★★★ niveau concours.
 
-**Thème** : [[10 - Thèmes/04 - Arithmétique des entiers|Thème 4 — Arithmétique des entiers]].
+**Thème** : [[10 - Thèmes/04 - Arithmétique des entiers|Thème 4 — Arithmétique des entiers]] · même thème : TD 34.
 
 **Cours** : [[15 - Notes de cours/04 - Arithmétique des entiers/01 - Divisibilité, PGCD, PPCM et algorithme d'Euclide|Divisibilité, PGCD, Euclide]] · [[15 - Notes de cours/04 - Arithmétique des entiers/02 - Nombres premiers|Nombres premiers]] · [[15 - Notes de cours/04 - Arithmétique des entiers/04 - Congruences et anneaux Z-nZ|Congruences]] · [[15 - Notes de cours/04 - Arithmétique des entiers/05 - Restes chinois et petit théorème de Fermat|Fermat]] · livre Exo7 Algèbre, chapitre 4.
 

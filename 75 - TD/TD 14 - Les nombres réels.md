@@ -258,13 +258,37 @@ $$A = \Big\{(-1)^n\frac{n}{n + 1} \;\Big|\; n \in \mathbb{N}\Big\}, \qquad B = \
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
+**§ 5 — Complément du programme 2027 : construction de ℤ**
+
+### Exercice 10 ★★
+*Exercice classique : le programme mentionne la construction de $\mathbb{N}$, $\mathbb{Z}$ et $\mathbb{Q}$ ; voici celle de $\mathbb{Z}$ à partir de $\mathbb{N}$.*
+
+Sur $\mathbb{N}^2$, on pose $(a, b) \sim (c, d)$ si $a + d = b + c$. L'idée : le couple $(a, b)$ représente « $a - b$ ».
+1. Montrer que $\sim$ est une relation d'équivalence. On note $\mathbb{Z}$ l'ensemble des classes, et $[a, b]$ la classe de $(a, b)$.
+2. Montrer que toute classe contient un unique couple de la forme $(n, 0)$ ou $(0, n)$, avec $n \in \mathbb{N}$ (et $(0, 0)$ pour les deux formes à la fois).
+3. Montrer que $[a, b] + [c, d] = [a + c, b + d]$ ne dépend pas des couples choisis dans les classes.
+4. Montrer que $n \mapsto [n, 0]$ est injective et compatible avec l'addition, et que $[b, a]$ est l'opposé de $[a, b]$.
+
+> [!success]- Corrigé
+> 1. Réflexive : $a + b = b + a$. Symétrique : immédiat. Transitive : si $a + d = b + c$ et $c + f = d + e$, en additionnant, $a + d + c + f = b + c + d + e$, puis en simplifiant par $c + d$ (licite dans $\mathbb{N}$) : $a + f = b + e$.
+> 2. Si $a \geqslant b$, $(a, b) \sim (a - b, 0)$ ; si $a < b$, $(a, b) \sim (0, b - a)$. Unicité : $(n, 0) \sim (m, 0)$ donne $n = m$, et $(n, 0) \sim (0, m)$ donne $n + m = 0$, soit $n = m = 0$.
+> 3. Si $(a, b) \sim (a', b')$ et $(c, d) \sim (c', d')$, alors en additionnant $a + b' = b + a'$ et $c + d' = d + c'$ : $(a + c) + (b' + d') = (b + d) + (a' + c')$, c'est-à-dire $(a + c, b + d) \sim (a' + c', b' + d')$.
+> 4. $[n, 0] = [m, 0]$ donne $n = m$ ; $[n, 0] + [m, 0] = [n + m, 0]$. Enfin $[a, b] + [b, a] = [a + b, a + b] = [0, 0]$, le neutre. On identifie $n$ à $[n, 0]$ et on note $-n = [0, n]$ : on retrouve $\mathbb{Z} = \{\dots, -2, -1, 0, 1, 2, \dots\}$.
+
+> [!warning]- À surveiller
+> - Le point délicat est toujours le même : une opération sur des classes doit être **bien définie**, c'est-à-dire ne pas dépendre des représentants (question 3).
+> - $\mathbb{Q}$ se construit de la même façon sur $\mathbb{Z} \times \mathbb{Z}^*$ avec $(a, b) \sim (c, d)$ si $ad = bc$ : le couple $(a, b)$ représente $\frac ab$.
+
+- [ ] Fait
+- [ ] Refait sans regarder (J+3)
+
 ## Partie 2 — Entraînement
 
 *La fiche Exo7 « Propriétés de ℝ » (fic00009) en entier, puis un exercice classique sur la partie entière rédigé pour toi.*
 
 **§ A — Les rationnels**
 
-### Exercice 10 ★
+### Exercice 11 ★
 *Exo7, fiche « Propriétés de ℝ », exercice 1.*
 
 1. Démontrer que si $r \in \mathbb{Q}$ et $x \notin \mathbb{Q}$, alors $r + x \notin \mathbb{Q}$, et si $r \neq 0$, alors $r \cdot x \notin \mathbb{Q}$.
@@ -282,7 +306,7 @@ $$A = \Big\{(-1)^n\frac{n}{n + 1} \;\Big|\; n \in \mathbb{N}\Big\}, \qquad B = \
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 11 ★
+### Exercice 12 ★
 *Exo7, fiche « Propriétés de ℝ », exercice 2.*
 
 Montrer que $\dfrac{\ln 3}{\ln 2}$ est irrationnel.
@@ -296,7 +320,7 @@ Montrer que $\dfrac{\ln 3}{\ln 2}$ est irrationnel.
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 12 ★
+### Exercice 13 ★
 *Exo7, fiche « Propriétés de ℝ », exercice 3.*
 
 1. Soit $N_n = 0{,}1997\,1997\ldots1997$ ($n$ fois le bloc $1997$). Mettre $N_n$ sous la forme $\frac{p}{q}$ avec $p, q \in \mathbb{N}^*$.
@@ -320,7 +344,7 @@ Montrer que $\dfrac{\ln 3}{\ln 2}$ est irrationnel.
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 13 ★★
+### Exercice 14 ★★
 *Exo7, fiche « Propriétés de ℝ », exercice 4.*
 
 Soit $p(x) = \sum_{i=0}^{n} a_ix^i$, où tous les $a_i$ sont des entiers.
@@ -346,7 +370,7 @@ Soit $p(x) = \sum_{i=0}^{n} a_ix^i$, où tous les $a_i$ sont des entiers.
 
 **§ B — Maximum, minimum, borne supérieure**
 
-### Exercice 14 ★
+### Exercice 15 ★
 *Exo7, fiche « Propriétés de ℝ », exercice 5.*
 
 Le maximum de deux nombres $x, y$ (c'est-à-dire le plus grand des deux) est noté $\max(x, y)$, et le plus petit est noté $\min(x, y)$. Démontrer que
@@ -361,7 +385,7 @@ Trouver une formule pour $\max(x, y, z)$.
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 15 ★
+### Exercice 16 ★
 *Exo7, fiche « Propriétés de ℝ », exercice 6.*
 
 Déterminer la borne supérieure et la borne inférieure (si elles existent) de $A = \{u_n \mid n \in \mathbb{N}\}$, où $u_n = 2^n$ si $n$ est pair et $u_n = 2^{-n}$ sinon.
@@ -373,7 +397,7 @@ Déterminer la borne supérieure et la borne inférieure (si elles existent) de 
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 16 ★★
+### Exercice 17 ★★
 *Exo7, fiche « Propriétés de ℝ », exercice 7.*
 
 Déterminer (s'ils existent) les majorants, les minorants, la borne supérieure, la borne inférieure, le plus grand élément et le plus petit élément des ensembles suivants :
@@ -393,7 +417,7 @@ $$[0, 1] \cap \mathbb{Q}, \qquad ]0, 1[\, \cap\, \mathbb{Q}, \qquad \mathbb{N}, 
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 17 ★★
+### Exercice 18 ★★
 *Exo7, fiche « Propriétés de ℝ », exercice 8.*
 
 Soient $A$ et $B$ deux parties bornées non vides de $\mathbb{R}$. On note $A + B = \{a + b \mid (a, b) \in A \times B\}$.
@@ -413,7 +437,7 @@ Soient $A$ et $B$ deux parties bornées non vides de $\mathbb{R}$. On note $A + 
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 18 ★★
+### Exercice 19 ★★
 *Exo7, fiche « Propriétés de ℝ », exercice 9.*
 
 Soient $A$ et $B$ deux parties bornées non vides de $\mathbb{R}$. Vrai ou faux ?
@@ -440,7 +464,7 @@ Soient $A$ et $B$ deux parties bornées non vides de $\mathbb{R}$. Vrai ou faux 
 
 **§ C — Divers**
 
-### Exercice 19 ★★
+### Exercice 20 ★★
 *Exo7, fiche « Propriétés de ℝ », exercice 10.*
 
 Soit $x$ un réel.
@@ -465,7 +489,7 @@ Soit $x$ un réel.
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 20 ★★★
+### Exercice 21 ★★★
 *Exo7, fiche « Propriétés de ℝ », exercice 11.*
 
 Soit $f : \mathbb{R} \to \mathbb{R}$ telle que $f(x + y) = f(x) + f(y)$ pour tous $x, y \in \mathbb{R}$. Montrer que :
@@ -491,7 +515,7 @@ Soit $f : \mathbb{R} \to \mathbb{R}$ telle que $f(x + y) = f(x) + f(y)$ pour tou
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 21 ★★
+### Exercice 22 ★★
 *Exercice classique (rédigé pour toi).*
 
 1. Soit $x \in \mathbb{R}$. Montrer que $E(-x) = -E(x)$ si $x \in \mathbb{Z}$ et $E(-x) = -E(x) - 1$ sinon.
@@ -520,7 +544,7 @@ Soit $f : \mathbb{R} \to \mathbb{R}$ telle que $f(x + y) = f(x) + f(y)$ pour tou
 
 **CAPES 2013, épreuve 1, problème 1, partie A : quelques exemples de nombres irrationnels (questions 1 à 3).** Sujet complet : [[20 - Annales PDF/2013 - Épreuve 1.pdf|2013, épreuve 1]], page 1. La question 4 (irrationalité de $e$) utilise les séries : elle viendra avec le chapitre sur les suites.
 
-### Exercice 22 ★★ (annale 2013, questions A.1 à A.3)
+### Exercice 23 ★★ (annale 2013, questions A.1 à A.3)
 1. Soit $n$ un entier naturel. Démontrer que si $\sqrt n$ n'est pas entier, alors il est irrationnel.
 2. En déduire que si $p$ désigne un nombre premier, alors $\sqrt p$ est irrationnel.
 3. Démontrer que le nombre $\dfrac{\ln 2}{\ln 3}$ est irrationnel.
@@ -544,7 +568,7 @@ Soit $f : \mathbb{R} \to \mathbb{R}$ telle que $f(x + y) = f(x) + f(y)$ pour tou
 
 **CAPES 2014 (session exceptionnelle), épreuve 2, problème 2, partie A : nombres décimaux (questions 1 à 3).** Sujet complet : [[20 - Annales PDF/2014 exceptionnelle - Épreuve 2.pdf|2014 exceptionnelle, épreuve 2]], page 3. Un réel $x$ est dit **décimal** s'il existe un entier $n$ tel que $10^nx \in \mathbb{Z}$ ; on note $\mathbb{D}$ l'ensemble des décimaux. La suite du problème (questions 4 et 5, développement décimal illimité) utilise les séries.
 
-### Exercice 23 ★★ (annale 2014 exceptionnelle, épreuve 2, questions A.1 à A.3)
+### Exercice 24 ★★ (annale 2014 exceptionnelle, épreuve 2, questions A.1 à A.3)
 1. Démontrer que $\mathbb{Z} \subset \mathbb{D} \subset \mathbb{Q}$ et que ces inclusions sont strictes.
 2. Démontrer que l'ensemble $\mathbb{D}$ est stable pour l'addition et la multiplication.
 3. Soit $x$ un nombre rationnel positif. On pose $x = \frac{a}{b}$, avec $a$ et $b$ entiers naturels premiers entre eux et $b \neq 0$.
@@ -574,7 +598,7 @@ Soit $f : \mathbb{R} \to \mathbb{R}$ telle que $f(x + y) = f(x) + f(y)$ pour tou
 
 **CAPES 2018, épreuve 1, partie C : nombres dyadiques (questions VII à IX), et questions XIII et XIV adaptées.** Sujet complet : [[20 - Annales PDF/2018 - Épreuve 1.pdf|2018, épreuve 1]], pages 3 à 5. L'ensemble $D_2 = \big\{\frac{a}{2^p} \mid a \in \mathbb{Z}, p \in \mathbb{N}\big\}$ est l'ensemble des **nombres dyadiques** ; $D_2^+$ est l'ensemble des dyadiques positifs ou nuls. On admet le résultat de la partie B du sujet : tout entier $N \geqslant 1$ s'écrit de façon unique $N = \sum_{k=0}^{n-1} d_k2^k$ avec $d_k \in \{0, 1\}$ et $d_{n-1} = 1$ (écriture en base deux). Dans le sujet, XIII et XIV s'appuient sur la partie D (séries) ; on en donne ici une version directe.
 
-### Exercice 24 ★★★ (annale 2018, questions VII à IX, XIII et XIV adaptées)
+### Exercice 25 ★★★ (annale 2018, questions VII à IX, XIII et XIV adaptées)
 1. *(VII)* Montrer que $\mathbb{Z}$ est strictement inclus dans $D_2$ et que $D_2$ est strictement inclus dans $\mathbb{Q}$.
 2. *(VIII)* Soit $x \in D_2^+ \setminus \mathbb{N}$. On veut démontrer qu'il existe un unique entier $n \geqslant 1$ et une unique suite $(a_0, a_1, \ldots, a_n)$, avec $a_0 \in \mathbb{N}$ et $(a_1, \ldots, a_n) \in \{0, 1\}^n$, tels que
    $$x = \sum_{k=0}^{n} a_k2^{-k}, \quad \text{avec } a_n \neq 0.$$
@@ -610,7 +634,7 @@ Soit $f : \mathbb{R} \to \mathbb{R}$ telle que $f(x + y) = f(x) + f(y)$ pour tou
 
 **CAPES 2020, épreuve 2, problème 2, partie A.III : un rapport particulier (questions 2 et 3).** Sujet complet : [[20 - Annales PDF/2020 - Épreuve 2.pdf|2020, épreuve 2]], page 9. Dans un pentagone régulier $ABCDE$, on note $\varphi = \frac{AC}{AB}$ ; la question III.1, de géométrie, établit que $\varphi = 1 + \frac{1}{\varphi}$. On l'admet ici.
 
-### Exercice 25 ★ (annale 2020, épreuve 2, questions A.III.2 et A.III.3)
+### Exercice 26 ★ (annale 2020, épreuve 2, questions A.III.2 et A.III.3)
 1. Calculer la valeur de $\varphi$.
 2. Démontrer que $\varphi$ est un nombre irrationnel.
 

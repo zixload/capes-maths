@@ -90,7 +90,7 @@ Soient $m, n \geqslant 2$ premiers entre eux. On considère $f : \mathbb{Z}/mn\m
 >    Pour $360 = 2^3 \cdot 3^2 \cdot 5$ : $\varphi(360) = 4 \times 6 \times 4 = 96$.
 
 > [!warning]- À surveiller
-> - L'hypothèse $m \wedge n = 1$ sert au point clé « $m \mid x$ et $n \mid x$ entraîne $mn \mid x$ » : sans elle, c'est faux ($4$ et $6$ divisent $12$, pas $24$… ni $12$ n'est multiple de $24$).
+> - L'hypothèse $m \wedge n = 1$ sert au point clé « $m \mid x$ et $n \mid x$ entraîne $mn \mid x$ » : sans elle, c'est faux : $4$ et $6$ divisent $12$, mais $4 \times 6 = 24$ ne divise pas $12$.
 > - $\varphi$ n'est **pas** multiplicative sans cette hypothèse : $\varphi(4) = 2 \neq \varphi(2)^2 = 1$.
 
 - [ ] Fait
@@ -122,7 +122,7 @@ Soient $m, n \geqslant 2$ premiers entre eux. On considère $f : \mathbb{Z}/mn\m
 
 1. Montrer que l'ordre de $\bar k$ dans $(\mathbb{Z}/n\mathbb{Z}, +)$ est $\frac{n}{k \wedge n}$. En déduire que $\bar k$ engendre $\mathbb{Z}/n\mathbb{Z}$ si et seulement si $k \wedge n = 1$.
 2. Donner l'ordre de chaque élément de $\mathbb{Z}/12\mathbb{Z}$.
-3. Pour $d \mid n$, montrer que $\mathbb{Z}/n\mathbb{Z}$ a exactement $\varphi(d)$ éléments d'ordre $d$. En déduire que $\sum_{d \mid n}\varphi(d) = n$, et le vérifier pour $n = 12$.
+3. Soit $d$ un diviseur de $n$. Montrer que $\mathbb{Z}/n\mathbb{Z}$ a exactement $\varphi(d)$ éléments d'ordre $d$. En déduire que $\sum_{d \mid n}\varphi(d) = n$, et le vérifier pour $n = 12$.
 
 > [!success]- Corrigé
 > 1. Notons $g = k \wedge n$, $k = gk'$ et $n = gn'$ avec $k' \wedge n' = 1$. Alors $j\bar k = \bar0$ si et seulement si $n \mid jk$, soit $n' \mid jk'$, soit $n' \mid j$ (Gauss). L'ordre est donc $n' = \frac ng$. $\bar k$ engendre le groupe si et seulement si son ordre est $n$, c'est-à-dire $g = 1$.

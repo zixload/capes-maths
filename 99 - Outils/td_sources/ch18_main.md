@@ -159,6 +159,27 @@ $$f_4(x) = \Big(\ln\Big(\frac{1 + x}{1 - x}\Big)\Big)^{\frac13}, \quad f_5(x) = 
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
+**§ 5 — Complément du programme 2027 : fonctions à valeurs complexes**
+
+### Exercice @N ★★
+*Exercice classique : le programme demande l'extension de la dérivation aux fonctions à valeurs complexes, et ce qui ne s'étend pas.*
+
+Une fonction $f = u + iv : I \to \mathbb{C}$ (avec $u = \operatorname{Re}f$, $v = \operatorname{Im}f$) est dérivable si $u$ et $v$ le sont, et alors $f' = u' + iv'$.
+1. Pour $a = \alpha + i\beta \in \mathbb{C}$, montrer que $t \mapsto e^{at} = e^{\alpha t}(\cos\beta t + i\sin\beta t)$ est dérivable de dérivée $t \mapsto ae^{at}$.
+2. Soit $f(t) = e^{it}$ sur $[0, 2\pi]$. Vérifier que $f(0) = f(2\pi)$, mais que $f'$ ne s'annule pas. Que dire du théorème de Rolle pour les fonctions à valeurs complexes ?
+3. On admet l'inégalité des accroissements finis : si $|f'| \leqslant M$ sur $[a, b]$, alors $|f(b) - f(a)| \leqslant M(b - a)$. La vérifier sur $f(t) = e^{it}$, et en déduire que $|\sin x| \leqslant |x|$ pour tout réel $x$.
+
+> [!success]- Corrigé
+> 1. $u(t) = e^{\alpha t}\cos\beta t$ et $v(t) = e^{\alpha t}\sin\beta t$ sont dérivables, avec $u' = e^{\alpha t}(\alpha\cos\beta t - \beta\sin\beta t)$ et $v' = e^{\alpha t}(\alpha\sin\beta t + \beta\cos\beta t)$. On vérifie que $u' + iv' = (\alpha + i\beta)e^{\alpha t}(\cos\beta t + i\sin\beta t) = ae^{at}$.
+> 2. $f(0) = 1 = f(2\pi)$, et $f'(t) = ie^{it}$ est de module $1$ : elle ne s'annule jamais. **Le théorème de Rolle est faux** pour les fonctions à valeurs complexes (de même que l'égalité des accroissements finis).
+> 3. $|f'(t)| = 1$, donc $|e^{ib} - e^{ia}| \leqslant |b - a|$. Avec $a = -x$ et $b = x$ : $|e^{ix} - e^{-ix}| = 2|\sin x| \leqslant 2|x|$.
+
+> [!warning]- À surveiller
+> - Ce qui s'étend aux fonctions à valeurs complexes : les règles de calcul des dérivées et l'**inégalité** des accroissements finis. Ce qui ne s'étend pas : Rolle, l'**égalité** des accroissements finis, et tout ce qui utilise l'ordre (monotonie, signe de $f'$).
+
+- [ ] Fait
+- [ ] Refait sans regarder (J+3)
+
 ## Partie 2 — Entraînement
 
 *La fiche Exo7 « Fonctions dérivables » (fic00013) en entier.*

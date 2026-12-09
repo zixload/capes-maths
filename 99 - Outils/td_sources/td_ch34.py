@@ -14,7 +14,7 @@ chapitre: "Exo7, fiches Congruence et Lemme chinois (V. Gritsenko, J.-F. Barraud
 > - Lis toujours **À surveiller**.
 > - Difficulté : ★ application directe · ★★ demande une idée · ★★★ niveau concours.
 
-**Thème** : [[10 - Thèmes/04 - Arithmétique des entiers|Thème 4 — Arithmétique des entiers]] · même thème : TD 4.
+**Thème** : [[10 - Thèmes/04 - Arithmétique des entiers|Thème 4 — Arithmétique des entiers]] · même thème : TD 4 · touche aussi : thème 6 (Groupes), thème 10 (Nombres complexes).
 
 **Cours** : [[15 - Notes de cours/04 - Arithmétique des entiers/03 - Sous-groupes de Z|Sous-groupes de ℤ]] · [[15 - Notes de cours/04 - Arithmétique des entiers/04 - Congruences et anneaux Z-nZ|Congruences et anneaux ℤ/nℤ]] · [[15 - Notes de cours/04 - Arithmétique des entiers/05 - Restes chinois et petit théorème de Fermat|Restes chinois et petit théorème de Fermat]] · [[15 - Notes de cours/06 - Groupes/03 - Ordre d'un élément et indicatrice d'Euler|Ordre d'un élément et indicatrice d'Euler]] · [[15 - Notes de cours/10 - Nombres complexes/02 - Racines n-ièmes de l'unité|Racines n-ièmes de l'unité]] · fiches Exo7 « Congruence » et « Lemme chinois » (dossier 30 - Cours gratuits, n° 02 et 03).
 

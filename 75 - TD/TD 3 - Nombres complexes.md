@@ -11,7 +11,7 @@ chapitre: "Exo7 Algèbre, chapitre 3"
 > - Lis toujours **À surveiller**.
 > - Difficulté : ★ application directe · ★★ demande une idée · ★★★ niveau concours.
 
-**Thème** : [[10 - Thèmes/10 - Nombres complexes|Thème 10 — Nombres complexes]].
+**Thème** : [[10 - Thèmes/10 - Nombres complexes|Thème 10 — Nombres complexes]] · en partie : TD 34.
 
 **Cours** : [[15 - Notes de cours/10 - Nombres complexes/01 - Module, argument et exponentielle complexe|Module, argument, exponentielle]] · [[15 - Notes de cours/10 - Nombres complexes/02 - Racines n-ièmes de l'unité|Racines n-ièmes]] · [[15 - Notes de cours/10 - Nombres complexes/03 - Trigonométrie|Trigonométrie]] · [[15 - Notes de cours/10 - Nombres complexes/04 - Équation du second degré|Second degré]] · [[15 - Notes de cours/10 - Nombres complexes/05 - Complexes et géométrie plane|Géométrie]] · livre Exo7 Algèbre, chapitre 3.
 

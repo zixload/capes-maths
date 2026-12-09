@@ -220,6 +220,30 @@ $$A = \Big\{(-1)^n\frac{n}{n + 1} \;\Big|\; n \in \mathbb{N}\Big\}, \qquad B = \
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
+**§ 5 — Complément du programme 2027 : construction de ℤ**
+
+### Exercice @N ★★
+*Exercice classique : le programme mentionne la construction de $\mathbb{N}$, $\mathbb{Z}$ et $\mathbb{Q}$ ; voici celle de $\mathbb{Z}$ à partir de $\mathbb{N}$.*
+
+Sur $\mathbb{N}^2$, on pose $(a, b) \sim (c, d)$ si $a + d = b + c$. L'idée : le couple $(a, b)$ représente « $a - b$ ».
+1. Montrer que $\sim$ est une relation d'équivalence. On note $\mathbb{Z}$ l'ensemble des classes, et $[a, b]$ la classe de $(a, b)$.
+2. Montrer que toute classe contient un unique couple de la forme $(n, 0)$ ou $(0, n)$, avec $n \in \mathbb{N}$ (et $(0, 0)$ pour les deux formes à la fois).
+3. Montrer que $[a, b] + [c, d] = [a + c, b + d]$ ne dépend pas des couples choisis dans les classes.
+4. Montrer que $n \mapsto [n, 0]$ est injective et compatible avec l'addition, et que $[b, a]$ est l'opposé de $[a, b]$.
+
+> [!success]- Corrigé
+> 1. Réflexive : $a + b = b + a$. Symétrique : immédiat. Transitive : si $a + d = b + c$ et $c + f = d + e$, en additionnant, $a + d + c + f = b + c + d + e$, puis en simplifiant par $c + d$ (licite dans $\mathbb{N}$) : $a + f = b + e$.
+> 2. Si $a \geqslant b$, $(a, b) \sim (a - b, 0)$ ; si $a < b$, $(a, b) \sim (0, b - a)$. Unicité : $(n, 0) \sim (m, 0)$ donne $n = m$, et $(n, 0) \sim (0, m)$ donne $n + m = 0$, soit $n = m = 0$.
+> 3. Si $(a, b) \sim (a', b')$ et $(c, d) \sim (c', d')$, alors en additionnant $a + b' = b + a'$ et $c + d' = d + c'$ : $(a + c) + (b' + d') = (b + d) + (a' + c')$, c'est-à-dire $(a + c, b + d) \sim (a' + c', b' + d')$.
+> 4. $[n, 0] = [m, 0]$ donne $n = m$ ; $[n, 0] + [m, 0] = [n + m, 0]$. Enfin $[a, b] + [b, a] = [a + b, a + b] = [0, 0]$, le neutre. On identifie $n$ à $[n, 0]$ et on note $-n = [0, n]$ : on retrouve $\mathbb{Z} = \{\dots, -2, -1, 0, 1, 2, \dots\}$.
+
+> [!warning]- À surveiller
+> - Le point délicat est toujours le même : une opération sur des classes doit être **bien définie**, c'est-à-dire ne pas dépendre des représentants (question 3).
+> - $\mathbb{Q}$ se construit de la même façon sur $\mathbb{Z} \times \mathbb{Z}^*$ avec $(a, b) \sim (c, d)$ si $ad = bc$ : le couple $(a, b)$ représente $\frac ab$.
+
+- [ ] Fait
+- [ ] Refait sans regarder (J+3)
+
 ## Partie 2 — Entraînement
 
 *La fiche Exo7 « Propriétés de ℝ » (fic00009) en entier, puis un exercice classique sur la partie entière rédigé pour toi.*

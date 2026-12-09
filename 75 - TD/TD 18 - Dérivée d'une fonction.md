@@ -196,13 +196,34 @@ $$f_4(x) = \Big(\ln\Big(\frac{1 + x}{1 - x}\Big)\Big)^{\frac13}, \quad f_5(x) = 
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
+**§ 5 — Complément du programme 2027 : fonctions à valeurs complexes**
+
+### Exercice 9 ★★
+*Exercice classique : le programme demande l'extension de la dérivation aux fonctions à valeurs complexes, et ce qui ne s'étend pas.*
+
+Une fonction $f = u + iv : I \to \mathbb{C}$ (avec $u = \operatorname{Re}f$, $v = \operatorname{Im}f$) est dérivable si $u$ et $v$ le sont, et alors $f' = u' + iv'$.
+1. Pour $a = \alpha + i\beta \in \mathbb{C}$, montrer que $t \mapsto e^{at} = e^{\alpha t}(\cos\beta t + i\sin\beta t)$ est dérivable de dérivée $t \mapsto ae^{at}$.
+2. Soit $f(t) = e^{it}$ sur $[0, 2\pi]$. Vérifier que $f(0) = f(2\pi)$, mais que $f'$ ne s'annule pas. Que dire du théorème de Rolle pour les fonctions à valeurs complexes ?
+3. On admet l'inégalité des accroissements finis : si $|f'| \leqslant M$ sur $[a, b]$, alors $|f(b) - f(a)| \leqslant M(b - a)$. La vérifier sur $f(t) = e^{it}$, et en déduire que $|\sin x| \leqslant |x|$ pour tout réel $x$.
+
+> [!success]- Corrigé
+> 1. $u(t) = e^{\alpha t}\cos\beta t$ et $v(t) = e^{\alpha t}\sin\beta t$ sont dérivables, avec $u' = e^{\alpha t}(\alpha\cos\beta t - \beta\sin\beta t)$ et $v' = e^{\alpha t}(\alpha\sin\beta t + \beta\cos\beta t)$. On vérifie que $u' + iv' = (\alpha + i\beta)e^{\alpha t}(\cos\beta t + i\sin\beta t) = ae^{at}$.
+> 2. $f(0) = 1 = f(2\pi)$, et $f'(t) = ie^{it}$ est de module $1$ : elle ne s'annule jamais. **Le théorème de Rolle est faux** pour les fonctions à valeurs complexes (de même que l'égalité des accroissements finis).
+> 3. $|f'(t)| = 1$, donc $|e^{ib} - e^{ia}| \leqslant |b - a|$. Avec $a = -x$ et $b = x$ : $|e^{ix} - e^{-ix}| = 2|\sin x| \leqslant 2|x|$.
+
+> [!warning]- À surveiller
+> - Ce qui s'étend aux fonctions à valeurs complexes : les règles de calcul des dérivées et l'**inégalité** des accroissements finis. Ce qui ne s'étend pas : Rolle, l'**égalité** des accroissements finis, et tout ce qui utilise l'ordre (monotonie, signe de $f'$).
+
+- [ ] Fait
+- [ ] Refait sans regarder (J+3)
+
 ## Partie 2 — Entraînement
 
 *La fiche Exo7 « Fonctions dérivables » (fic00013) en entier.*
 
 **§ A — Calculs**
 
-### Exercice 9 ★
+### Exercice 10 ★
 *Exo7, fiche « Fonctions dérivables », exercice 1.*
 
 Déterminer $a, b \in \mathbb{R}$ de manière à ce que la fonction $f$ définie sur $\mathbb{R}_+$ par $f(x) = \sqrt x$ si $0 \leqslant x \leqslant 1$ et $f(x) = ax^2 + bx + 1$ si $x > 1$ soit dérivable sur $\mathbb{R}_+^*$.
@@ -219,7 +240,7 @@ Déterminer $a, b \in \mathbb{R}$ de manière à ce que la fonction $f$ définie
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 10 ★★
+### Exercice 11 ★★
 *Exo7, fiche « Fonctions dérivables », exercice 2.*
 
 Soit $f : \mathbb{R}^* \to \mathbb{R}$ définie par $f(x) = x^2\sin\frac1x$. Montrer que $f$ est prolongeable par continuité en $0$ ; on note encore $f$ la fonction prolongée. Montrer que $f$ est dérivable sur $\mathbb{R}$ mais que $f'$ n'est pas continue en $0$.
@@ -233,7 +254,7 @@ Soit $f : \mathbb{R}^* \to \mathbb{R}$ définie par $f(x) = x^2\sin\frac1x$. Mon
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 11 ★★
+### Exercice 12 ★★
 *Exo7, fiche « Fonctions dérivables », exercice 3.*
 
 Étudier la dérivabilité des fonctions suivantes :
@@ -255,7 +276,7 @@ Soit $f : \mathbb{R}^* \to \mathbb{R}$ définie par $f(x) = x^2\sin\frac1x$. Mon
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 12 ★★
+### Exercice 13 ★★
 *Exo7, fiche « Fonctions dérivables », exercice 4.*
 
 Soit $n \geqslant 2$ un entier fixé et $f : \mathbb{R}_+ \to \mathbb{R}$ définie par $f(x) = \dfrac{1 + x^n}{(1 + x)^n}$.
@@ -284,7 +305,7 @@ Soit $n \geqslant 2$ un entier fixé et $f : \mathbb{R}_+ \to \mathbb{R}$ défin
 
 **§ B — Théorème de Rolle et accroissements finis**
 
-### Exercice 13 ★★
+### Exercice 14 ★★
 *Exo7, fiche « Fonctions dérivables », exercice 5.*
 
 Montrer que le polynôme $X^n + aX + b$ ($a$ et $b$ réels, $n \geqslant 2$) admet au plus trois racines réelles.
@@ -301,7 +322,7 @@ Montrer que le polynôme $X^n + aX + b$ ($a$ et $b$ réels, $n \geqslant 2$) adm
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 14 ★★★
+### Exercice 15 ★★★
 *Exo7, fiche « Fonctions dérivables », exercice 6.*
 
 Montrer que le polynôme $P_n$ défini par $P_n(t) = \Big[\big(1 - t^2\big)^n\Big]^{(n)}$ est un polynôme de degré $n$ dont les racines sont réelles, simples, et appartiennent à $[-1, 1]$.
@@ -322,7 +343,7 @@ Montrer que le polynôme $P_n$ défini par $P_n(t) = \Big[\big(1 - t^2\big)^n\Bi
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 15 ★
+### Exercice 16 ★
 *Exo7, fiche « Fonctions dérivables », exercice 7.*
 
 Dans l'application du théorème des accroissements finis à la fonction $f(x) = \alpha x^2 + \beta x + \gamma$ sur l'intervalle $[a, b]$, préciser le nombre « $c$ » de $]a, b[$. Donner une interprétation géométrique.
@@ -333,7 +354,7 @@ Dans l'application du théorème des accroissements finis à la fonction $f(x) =
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 16 ★★
+### Exercice 17 ★★
 *Exo7, fiche « Fonctions dérivables », exercice 8.*
 
 Soient $x$ et $y$ réels avec $0 < x < y$.
@@ -355,7 +376,7 @@ Soient $x$ et $y$ réels avec $0 < x < y$.
 
 **§ C — Divers**
 
-### Exercice 17 ★
+### Exercice 18 ★
 *Exo7, fiche « Fonctions dérivables », exercice 9.*
 
 Déterminer les extremums de $f(x) = x^4 - x^3 + 1$ sur $\mathbb{R}$.
@@ -369,7 +390,7 @@ Déterminer les extremums de $f(x) = x^4 - x^3 + 1$ sur $\mathbb{R}$.
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 18 ★★★
+### Exercice 19 ★★★
 *Exo7, fiche « Fonctions dérivables », exercice 10.*
 
 Soient $f, g : [a, b] \to \mathbb{R}$ deux fonctions continues sur $[a, b]$ ($a < b$) et dérivables sur $]a, b[$. On suppose que $g'(x) \neq 0$ pour tout $x \in \, ]a, b[$.
@@ -393,7 +414,7 @@ Soient $f, g : [a, b] \to \mathbb{R}$ deux fonctions continues sur $[a, b]$ ($a 
 - [ ] Fait
 - [ ] Refait sans regarder (J+3)
 
-### Exercice 19 ★★★
+### Exercice 20 ★★★
 *Exo7, fiche « Fonctions dérivables », exercice 11.*
 
 On considère $f : \mathbb{R} \to \mathbb{R}$ définie par $f(t) = e^{1/t}$ si $t < 0$ et $f(t) = 0$ si $t \geqslant 0$.
@@ -434,7 +455,7 @@ On considère $f : \mathbb{R} \to \mathbb{R}$ définie par $f(t) = e^{1/t}$ si $
 
 **CAPES 2011, épreuve 1, problème 2, partie III : un théorème de Darboux (question III.2).** Sujet complet : [[20 - Annales PDF/2011 - Épreuve 1.pdf|2011, épreuve 1]], page 5. Rappel du TD 16 : une fonction $f$ définie sur un intervalle $I$ possède la **propriété $\mathcal{P}$** si pour tous $a < b$ dans $I$ et tout $\lambda$ compris entre $f(a)$ et $f(b)$, il existe $c \in [a, b]$ tel que $f(c) = \lambda$. Les fonctions continues la possèdent (TVI), mais pas seulement : $\sin\frac1x$ prolongée par $0$ la possède aussi.
 
-### Exercice 20 ★★★ (annale 2011, question III.2)
+### Exercice 21 ★★★ (annale 2011, question III.2)
 Soit $f$ une fonction dérivable sur un intervalle $I$ d'intérieur non vide, et $a < b$ dans $I$. On se propose de montrer que **$f'$ vérifie $\mathcal{P}$**. On suppose $f'(a) < f'(b)$, on considère $\lambda \in \, ]f'(a), f'(b)[$ et la fonction $g$ définie sur $I$ par $g(x) = f(x) - \lambda x$.
 1. Justifier qu'il existe $c \in [a, b]$ tel que $g(c) = \inf_{x \in [a, b]} g(x)$.
 2. Montrer que $c \neq a$ et $c \neq b$.
@@ -459,7 +480,7 @@ Soit $f$ une fonction dérivable sur un intervalle $I$ d'intérieur non vide, et
 
 **CAPES 2016, épreuve 1, problème 1, partie B : erreur d'interpolation (questions I à III).** Sujet complet : [[20 - Annales PDF/2016 - Épreuve 1.pdf|2016, épreuve 1]], page 2. Soient $n \geqslant 2$ et $a_1, \ldots, a_n$ des réels deux à deux distincts. La partie A (algèbre linéaire, avec les polynômes de Lagrange) montre que pour toute fonction $f$, il existe un **unique** polynôme $P \in \mathbb{R}_{n-1}[X]$ tel que $P(a_k) = f(a_k)$ pour tout $k$ : c'est le **polynôme d'interpolation** de $f$ aux points $a_1, \ldots, a_n$. On l'admet ici. Soit $[a, b]$ un segment, $f$ de classe $\mathcal{C}^n$ sur $[a, b]$, et $a \leqslant a_1 < \cdots < a_n \leqslant b$.
 
-### Exercice 21 ★★★ (annale 2016, épreuve 1, questions B.I à B.III)
+### Exercice 22 ★★★ (annale 2016, épreuve 1, questions B.I à B.III)
 1. (I) Questions sur une fonction $g$ définie sur $[a, b]$.
    - (1.1) Question de cours : énoncer le théorème de Rolle.
    - (1.2) On suppose que $g$ est $n$ fois dérivable sur $[a, b]$ et s'annule en au moins $n + 1$ points distincts de $[a, b]$. Montrer que la dérivée $n$-ième $g^{(n)}$ s'annule en au moins un point de $[a, b]$.
@@ -498,7 +519,7 @@ $$\max_{x \in [a, b]} |f(x) - P(x)| \leqslant \dfrac{1}{n!}\max_{x \in [a, b]}|f
 
 **CAPES 2016, épreuve 1, problème 1, partie C : un exemple (questions I à III).** Même sujet, pages 2-3. On approche de deux manières la fonction $f : x \mapsto \sin x$ sur $[0, \pi]$, à l'aide de la partie B.
 
-### Exercice 22 ★★ (annale 2016, épreuve 1, questions C.I à C.III)
+### Exercice 23 ★★ (annale 2016, épreuve 1, questions C.I à C.III)
 1. (I, première méthode) Soit $P$ le polynôme d'interpolation de $f$ aux points d'abscisses $0$, $\frac\pi2$, $\pi$.
    - (1.1) Calculer $P$.
    - (1.2) En utilisant les résultats de la partie B, montrer que pour tout $x \in [0, \pi]$, $|f(x) - P(x)| \leqslant \max_{t \in [0, \pi]}\dfrac{\big|t\big(t - \frac\pi2\big)(t - \pi)\big|}{6}$.

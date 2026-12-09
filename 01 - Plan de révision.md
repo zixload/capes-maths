@@ -4,6 +4,8 @@ tags: [capes]
 
 # Plan de révision (novembre 2026 → mars 2027)
 
+> [!warning] Remplacé à partir du 16 décembre par le [[11 - Planning du 16 décembre aux écrits|Planning du 16 décembre aux écrits]].
+
 Journée type : le matin le cours (refaire les démonstrations sans regarder), l'après-midi les exercices (20–30 min de recherche avant tout corrigé), le soir une fiche de synthèse d'une page.
 
 ## Cette semaine
