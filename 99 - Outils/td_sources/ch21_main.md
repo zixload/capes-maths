@@ -430,13 +430,13 @@ On veut résoudre sur $]0, +\infty[$ l'équation $(E)$ : $y'(x) - \frac{y(x)}{x}
 On admet que $I$ contient $[0, +\infty[$ et que $0 < N(t) < K$ pour tout $t \in I$.
 
 2. Étude qualitative.
-   1. Démontrer que $N$ est strictement croissante sur $I$.
-   2. En déduire que $N$ admet une limite finie $\ell$ en $+\infty$.
-   3. Démontrer que $\ell = K$. On pourra raisonner par l'absurde.
+   - (2.1) Démontrer que $N$ est strictement croissante sur $I$.
+   - (2.2) En déduire que $N$ admet une limite finie $\ell$ en $+\infty$.
+   - (2.3) Démontrer que $\ell = K$. On pourra raisonner par l'absurde.
 3. Expression de $N$. On pose $g(t) = \frac{1}{N(t)}$ pour $t \in I$.
-   1. Démontrer que $g$ est solution sur $I$ de $(E')$ : $y' = -ry + \frac rK$.
-   2. Résoudre $(E')$, puis déterminer une expression de $N$ sur $I$.
-   3. Retrouver la limite de $N$ en $+\infty$.
+   - (3.1) Démontrer que $g$ est solution sur $I$ de $(E')$ : $y' = -ry + \frac rK$.
+   - (3.2) Résoudre $(E')$, puis déterminer une expression de $N$ sur $I$.
+   - (3.3) Retrouver la limite de $N$ en $+\infty$.
 
 > [!tip]- Indication
 > 2.3. Si $\ell < K$, minorer $N'(t)$ par une constante strictement positive pour $t \geqslant 0$.
@@ -465,8 +465,8 @@ On admet que $I$ contient $[0, +\infty[$ et que $0 < N(t) < K$ pour tout $t \in 
 
 ### Exercice @N ★★ (annale 2014 normale, épreuve 1, partie B)
 1. Étude de l'équation homogène $E_H$ : $y'' + by = 0$.
-   1. Déterminer $\mathrm{Sol}(E_H)$ suivant les valeurs de $b$.
-   2. Déterminer les valeurs de $b$ pour lesquelles toutes les fonctions de $\mathrm{Sol}(E_H)$ sont bornées.
+   - (1.1) Déterminer $\mathrm{Sol}(E_H)$ suivant les valeurs de $b$.
+   - (1.2) Déterminer les valeurs de $b$ pour lesquelles toutes les fonctions de $\mathrm{Sol}(E_H)$ sont bornées.
 2. On suppose que $b = 1$ et on définit $g$ sur $\mathbb{R}$ par $g(x) = \int_0^x f(t)\sin(x - t)\,dt$. Démontrer que $g$ est une solution particulière de $E$ et en déduire la solution générale de $E$. On pourra transformer l'expression $\sin(x - t)$.
 
 > [!success]- Corrigé
@@ -565,9 +565,9 @@ On applique la méthode d'Euler à $(\mathcal{E})$ sur $[0, 3]$, et on note $T_n
 
 ### Exercice @N ★★ (annale 2016, épreuve 2, partie C)
 1. Dans cette question, $n$ est fixé.
-   1. Donner deux réels $a$ et $b$ tels que $y_{k+1} = ay_k + b$ pour tout $k \in [\![0, n - 1]\!]$.
-   2. Déterminer le réel $\ell$ tel que $\ell = a\ell + b$.
-   3. En considérant la suite $(y_k - \ell)$, exprimer $y_n = T_n(3)$ en fonction de $n$.
+   - (1.1) Donner deux réels $a$ et $b$ tels que $y_{k+1} = ay_k + b$ pour tout $k \in [\![0, n - 1]\!]$.
+   - (1.2) Déterminer le réel $\ell$ tel que $\ell = a\ell + b$.
+   - (1.3) En considérant la suite $(y_k - \ell)$, exprimer $y_n = T_n(3)$ en fonction de $n$.
 2. Calculer $\lim_{n \to +\infty} T_n(3)$ et comparer avec la partie B.
 3. Déterminer un équivalent de $|T(3) - T_n(3)|$ quand $n \to +\infty$.
 

@@ -461,16 +461,17 @@ Soit $f$ une fonction dérivable sur un intervalle $I$ d'intérieur non vide, et
 
 ### Exercice 21 ★★★ (annale 2016, épreuve 1, questions B.I à B.III)
 1. (I) Questions sur une fonction $g$ définie sur $[a, b]$.
-   1. Question de cours : énoncer le théorème de Rolle.
-   2. On suppose que $g$ est $n$ fois dérivable sur $[a, b]$ et s'annule en au moins $n + 1$ points distincts de $[a, b]$. Montrer que la dérivée $n$-ième $g^{(n)}$ s'annule en au moins un point de $[a, b]$.
+   - (1.1) Question de cours : énoncer le théorème de Rolle.
+   - (1.2) On suppose que $g$ est $n$ fois dérivable sur $[a, b]$ et s'annule en au moins $n + 1$ points distincts de $[a, b]$. Montrer que la dérivée $n$-ième $g^{(n)}$ s'annule en au moins un point de $[a, b]$.
 2. (II) On fixe $c \in [a, b]$, distinct de $a_1, \ldots, a_n$, et on définit sur $[a, b]$ la fonction $g_c(x) = f(x) - P(x) - \big(f(c) - P(c)\big)\prod_{k=1}^n \dfrac{x - a_k}{c - a_k}$.
-   1. Montrer que $g_c$ s'annule en au moins $n + 1$ points distincts de $[a, b]$.
-   2. Montrer que $g_c$ est $n$ fois dérivable sur $[a, b]$, puis que $g_c^{(n)}$ s'annule en au moins un point de $[a, b]$.
-   3. Soit $h_c(x) = \prod_{k=1}^n \frac{x - a_k}{c - a_k}$ pour $x \in \mathbb{R}$. En remarquant que $h_c$ est un polynôme de degré $n$, donner une expression de $h_c^{(n)}$, puis de $g_c^{(n)}$.
+   - (2.1) Montrer que $g_c$ s'annule en au moins $n + 1$ points distincts de $[a, b]$.
+   - (2.2) Montrer que $g_c$ est $n$ fois dérivable sur $[a, b]$, puis que $g_c^{(n)}$ s'annule en au moins un point de $[a, b]$.
+   - (2.3) Soit $h_c(x) = \prod_{k=1}^n \frac{x - a_k}{c - a_k}$ pour $x \in \mathbb{R}$. En remarquant que $h_c$ est un polynôme de degré $n$, donner une expression de $h_c^{(n)}$, puis de $g_c^{(n)}$.
 3. (III) Conclusions.
-   1. Déduire des questions précédentes qu'il existe un réel $\zeta \in [a, b]$ tel que $f(c) - P(c) = \dfrac{f^{(n)}(\zeta)}{n!}\prod_{k=1}^n (c - a_k)$.
-   2. Montrer que ce résultat reste vrai si $c$ est égal à l'un des $a_k$.
-   3. En déduire que $\max_{x \in [a, b]} |f(x) - P(x)| \leqslant \dfrac{1}{n!}\max_{x \in [a, b]}|f^{(n)}(x)| \times \max_{x \in [a, b]}\prod_{k=1}^n |x - a_k|$.
+   - (3.1) Déduire des questions précédentes qu'il existe un réel $\zeta \in [a, b]$ tel que $f(c) - P(c) = \dfrac{f^{(n)}(\zeta)}{n!}\prod_{k=1}^n (c - a_k)$.
+   - (3.2) Montrer que ce résultat reste vrai si $c$ est égal à l'un des $a_k$.
+   - (3.3) En déduire que :
+$$\max_{x \in [a, b]} |f(x) - P(x)| \leqslant \dfrac{1}{n!}\max_{x \in [a, b]}|f^{(n)}(x)| \times \max_{x \in [a, b]}\prod_{k=1}^n |x - a_k|.$$
 
 > [!tip]- Indication
 > 1.2. Rolle donne une racine de $g'$ entre deux racines consécutives de $g$ : récurrence sur l'ordre de dérivation. 2.3. Seul le terme de plus haut degré de $h_c$ survit à $n$ dérivations.
@@ -499,14 +500,14 @@ Soit $f$ une fonction dérivable sur un intervalle $I$ d'intérieur non vide, et
 
 ### Exercice 22 ★★ (annale 2016, épreuve 1, questions C.I à C.III)
 1. (I, première méthode) Soit $P$ le polynôme d'interpolation de $f$ aux points d'abscisses $0$, $\frac\pi2$, $\pi$.
-   1. Calculer $P$.
-   2. En utilisant les résultats de la partie B, montrer que pour tout $x \in [0, \pi]$, $|f(x) - P(x)| \leqslant \max_{t \in [0, \pi]}\dfrac{\big|t\big(t - \frac\pi2\big)(t - \pi)\big|}{6}$.
-   3. En déduire que pour tout $x \in [0, \pi]$, $|f(x) - P(x)| \leqslant \dfrac{\pi^3\sqrt3}{216}$.
+   - (1.1) Calculer $P$.
+   - (1.2) En utilisant les résultats de la partie B, montrer que pour tout $x \in [0, \pi]$, $|f(x) - P(x)| \leqslant \max_{t \in [0, \pi]}\dfrac{\big|t\big(t - \frac\pi2\big)(t - \pi)\big|}{6}$.
+   - (1.3) En déduire que pour tout $x \in [0, \pi]$, $|f(x) - P(x)| \leqslant \dfrac{\pi^3\sqrt3}{216}$.
 2. (II, seconde méthode) Soit $n \geqslant 1$. Pour $k \in [\![0, n - 1]\!]$, $P_k$ est le polynôme de degré $\leqslant 1$ qui interpole $f$ aux points $\frac{k\pi}{n}$ et $\frac{(k + 1)\pi}{n}$. On note $Q_n$ la fonction affine par morceaux égale à $P_k$ sur $\big[\frac{k\pi}{n}, \frac{(k + 1)\pi}{n}\big[$ pour $k \leqslant n - 2$, et à $P_{n-1}$ sur $\big[\frac{(n - 1)\pi}{n}, \pi\big]$.
-   1. Calculer $Q_1$ et $Q_2$. Tracer la courbe représentative de $Q_2$.
-   2. Justifier que $Q_n$ est continue sur $[0, \pi]$.
-   3. Soit $k \in [\![0, n - 1]\!]$. Montrer que pour tout $x \in \big[\frac{k\pi}{n}, \frac{(k + 1)\pi}{n}\big]$, $\Big|\Big(x - \dfrac{k\pi}{n}\Big)\Big(x - \dfrac{(k + 1)\pi}{n}\Big)\Big| \leqslant \dfrac{\pi^2}{4n^2}$.
-   4. Montrer que pour tout $x \in [0, \pi]$, $|f(x) - Q_n(x)| \leqslant \dfrac{\pi^2}{8n^2}$.
+   - (2.1) Calculer $Q_1$ et $Q_2$. Tracer la courbe représentative de $Q_2$.
+   - (2.2) Justifier que $Q_n$ est continue sur $[0, \pi]$.
+   - (2.3) Soit $k \in [\![0, n - 1]\!]$. Montrer que pour tout $x \in \big[\frac{k\pi}{n}, \frac{(k + 1)\pi}{n}\big]$, $\Big|\Big(x - \dfrac{k\pi}{n}\Big)\Big(x - \dfrac{(k + 1)\pi}{n}\Big)\Big| \leqslant \dfrac{\pi^2}{4n^2}$.
+   - (2.4) Montrer que pour tout $x \in [0, \pi]$, $|f(x) - Q_n(x)| \leqslant \dfrac{\pi^2}{8n^2}$.
 3. (III) Parmi ces deux méthodes d'approximation, quelle est la meilleure ? Justifier la réponse.
 
 > [!tip]- Indication

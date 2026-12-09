@@ -561,8 +561,8 @@ On se place dans un plan euclidien orienté $\mathcal{P}$, muni d'un repère ort
 ### Exercice @N ★★★ (annale 2019)
 1. *(I, question de cours)* L'affixe de $\Omega$ est $\omega$, celle de $\vec u$ est $z_{\vec u}$. Soit $M$ d'affixe $z$. Déterminer l'affixe $z'$ de l'image de $M$ par $t_{\vec u}$, et l'affixe $z''$ de l'image de $M$ par $r_{\Omega,\theta}$.
 2. *(II)* Soient $a$ un nombre complexe de module $1$ et $b$ un nombre complexe. On considère l'application $f$ qui à tout point d'affixe $z$ associe le point d'affixe $az + b$.
-   1. Montrer que si $a = 1$, $f$ est une translation dont on précisera le vecteur.
-   2. On suppose $a \neq 1$. Montrer que $f$ possède un unique point fixe $\Omega$, dont on précisera l'affixe $\omega$ ; montrer que l'image de $M$ d'affixe $z$ a pour affixe $a(z - \omega) + \omega$ ; en déduire que $f$ est une rotation dont on précisera le centre et l'angle.
+   - (2.1) Montrer que si $a = 1$, $f$ est une translation dont on précisera le vecteur.
+   - (2.2) On suppose $a \neq 1$. Montrer que $f$ possède un unique point fixe $\Omega$, dont on précisera l'affixe $\omega$ ; montrer que l'image de $M$ d'affixe $z$ a pour affixe $a(z - \omega) + \omega$ ; en déduire que $f$ est une rotation dont on précisera le centre et l'angle.
 3. *(III)* Soient $a_1, a_2$ de module $1$ et $b_1, b_2$ complexes ; $f_1 : z \mapsto a_1z + b_1$ et $f_2 : z \mapsto a_2z + b_2$. Calculer l'affixe de $f(M)$ pour $f = f_1 \circ f_2$, puis montrer que $f$ est une translation ou une rotation.
 4. *(IV)* Soient $r_1$ la rotation de centre d'affixe $1$ et d'angle $\frac\pi2$, et $r_2$ la rotation de centre d'affixe $0$ et d'angle $-\frac\pi2$. Déterminer la nature et les éléments caractéristiques de $r_1 \circ r_2$ et $r_2 \circ r_1$.
 
@@ -590,10 +590,10 @@ Un polygone $M_0 \ldots M_{n-1}$ ($n \geqslant 3$) est **régulier** s'il existe
 1. *(IX.1)* Résoudre dans $\mathbb{C}$ l'équation $z^n = 1$.
 2. *(IX.2)* Montrer que les points d'affixe les solutions de $z^n = 1$ forment un polygone régulier.
 3. *(XIII)* On suppose $n = 5$ ; on pose $\omega = e^{2i\pi/5}$ et $\alpha = \omega + \bar\omega$.
-   1. Justifier que $\alpha = 2\cos\frac{2\pi}{5}$.
-   2. Montrer que $1 + \omega + \omega^2 + \omega^3 + \omega^4 = 0$.
-   3. Montrer que $\alpha = \omega + \omega^4$ et que $\alpha^2 = \omega^2 + \omega^3 + 2$.
-   4. En déduire que $-1 + \alpha + \alpha^2 = 0$, puis que $\cos\frac{2\pi}{5} = \frac{-1 + \sqrt5}{4}$.
+   - (3.1) Justifier que $\alpha = 2\cos\frac{2\pi}{5}$.
+   - (3.2) Montrer que $1 + \omega + \omega^2 + \omega^3 + \omega^4 = 0$.
+   - (3.3) Montrer que $\alpha = \omega + \omega^4$ et que $\alpha^2 = \omega^2 + \omega^3 + 2$.
+   - (3.4) En déduire que $-1 + \alpha + \alpha^2 = 0$, puis que $\cos\frac{2\pi}{5} = \frac{-1 + \sqrt5}{4}$.
 
 > [!success]- Corrigé
 > 1. $z^n = 1$ impose $|z| = 1$ ; avec $z = e^{i\theta}$ : $n\theta \equiv 0 \pmod{2\pi}$. Solutions : $z_k = e^{2ik\pi/n}$, $k \in ⟦0, n - 1⟧$ ($n$ solutions distinctes).

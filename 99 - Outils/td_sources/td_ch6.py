@@ -14,7 +14,7 @@ chapitre: "Exo7 Algèbre, chapitre 6"
 > - Lis toujours **À surveiller**.
 > - Difficulté : ★ application directe · ★★ demande une idée · ★★★ niveau concours.
 
-**Thème** : [[10 - Thèmes/06 - Groupes|Thème 6 — Groupes]].
+**Thème** : [[10 - Thèmes/06 - Groupes|Thème 6 — Groupes]] · même thème : TD 33.
 
 **Cours** : [[15 - Notes de cours/06 - Groupes/01 - Groupes, sous-groupes et morphismes|Groupes, sous-groupes, morphismes]] · [[15 - Notes de cours/06 - Groupes/02 - Groupes monogènes et cycliques|Groupes cycliques]] · [[15 - Notes de cours/06 - Groupes/03 - Ordre d'un élément et indicatrice d'Euler|Ordre d'un élément]] · [[15 - Notes de cours/06 - Groupes/04 - Groupe symétrique|Groupe symétrique]] · livre Exo7 Algèbre, chapitre 6.
 

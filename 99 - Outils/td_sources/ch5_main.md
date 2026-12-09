@@ -470,8 +470,8 @@ Soit $n \geqslant 2$ et $a_1, \ldots, a_n$ des réels deux à deux distincts. Po
 ### Exercice @N ★★★ (annale 2016)
 1. *(A.I)* Soit $k \in ⟦1, n⟧$. Montrer que $L_k$ est l'unique polynôme $P$ de $\mathbb{R}_{n-1}[X]$ tel que pour tout $i \in ⟦1, n⟧$, $P(a_i) = 0$ si $i \neq k$ et $P(a_k) = 1$.
 2. *(A.III)* Soit $f$ une fonction de $\mathbb{R}$ dans $\mathbb{R}$.
-   1. Montrer qu'il existe un unique polynôme $P \in \mathbb{R}_{n-1}[X]$ tel que pour tout $k \in ⟦1, n⟧$, $P(a_k) = f(a_k)$ (**polynôme d'interpolation** de $f$ aux points $a_1, \ldots, a_n$).
-   2. Exprimer ce polynôme à l'aide des $L_1, \ldots, L_n$ et des valeurs de $f$ en $a_1, \ldots, a_n$.
+   - (2.1) Montrer qu'il existe un unique polynôme $P \in \mathbb{R}_{n-1}[X]$ tel que pour tout $k \in ⟦1, n⟧$, $P(a_k) = f(a_k)$ (**polynôme d'interpolation** de $f$ aux points $a_1, \ldots, a_n$).
+   - (2.2) Exprimer ce polynôme à l'aide des $L_1, \ldots, L_n$ et des valeurs de $f$ en $a_1, \ldots, a_n$.
 3. *(C.I.1)* Calculer le polynôme d'interpolation de $f : x \mapsto \sin x$ aux points d'abscisses $0, \frac\pi2, \pi$.
 
 > [!tip]- Indications

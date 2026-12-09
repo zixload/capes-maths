@@ -14,7 +14,7 @@ chapitre: "Exo7 Algèbre, chapitre 13"
 > - Lis toujours **À surveiller**.
 > - Difficulté : ★ application directe · ★★ demande une idée · ★★★ niveau concours.
 
-**Thème** : [[10 - Thèmes/02 - Matrices et déterminants|Thème 2 — Matrices et déterminants]] · même thème : TD 8, TD 12.
+**Thème** : [[10 - Thèmes/02 - Matrices et déterminants|Thème 2 — Matrices et déterminants]] · même thème : TD 8, TD 12 · en partie : TD 31.
 
 **Cours** : [[15 - Notes de cours/02 - Matrices et déterminants/04 - Déterminants|Déterminants]] · livre Exo7 Algèbre, chapitre 13.
 

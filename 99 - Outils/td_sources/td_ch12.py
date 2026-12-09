@@ -14,7 +14,7 @@ chapitre: "Exo7 Algèbre, chapitre 12"
 > - Lis toujours **À surveiller**.
 > - Difficulté : ★ application directe · ★★ demande une idée · ★★★ niveau concours.
 
-**Thème** : [[10 - Thèmes/02 - Matrices et déterminants|Thème 2 — Matrices et déterminants]] · même thème : TD 8, TD 13 · touche aussi : thème 1 (Algèbre linéaire).
+**Thème** : [[10 - Thèmes/02 - Matrices et déterminants|Thème 2 — Matrices et déterminants]] · même thème : TD 8, TD 13 · en partie : TD 31 · touche aussi : thème 1 (Algèbre linéaire).
 
 **Cours** : [[15 - Notes de cours/01 - Algèbre linéaire/05 - Applications linéaires et rang|Applications linéaires et rang]] · [[15 - Notes de cours/02 - Matrices et déterminants/02 - Matrices et applications linéaires, changement de base|Matrices et applications linéaires, changement de base]] · livre Exo7 Algèbre, chapitre 12.
 

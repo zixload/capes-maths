@@ -11,7 +11,7 @@ chapitre: "Exo7 Algèbre, chapitre 10"
 > - Lis toujours **À surveiller**.
 > - Difficulté : ★ application directe · ★★ demande une idée · ★★★ niveau concours.
 
-**Thème** : [[10 - Thèmes/01 - Algèbre linéaire|Thème 1 — Algèbre linéaire]] · même thème : TD 7, TD 9, TD 11.
+**Thème** : [[10 - Thèmes/01 - Algèbre linéaire|Thème 1 — Algèbre linéaire]] · même thème : TD 7, TD 9, TD 11, TD 31 · en partie : TD 12.
 
 **Cours** : [[15 - Notes de cours/01 - Algèbre linéaire/02 - Espaces vectoriels et sous-espaces|Espaces vectoriels et sous-espaces]] · [[15 - Notes de cours/01 - Algèbre linéaire/05 - Applications linéaires et rang|Applications linéaires]] · [[15 - Notes de cours/01 - Algèbre linéaire/06 - Homothéties, projections et symétries|Projections et symétries]] · livre Exo7 Algèbre, chapitre 10.
 
@@ -558,11 +558,11 @@ On note $E_a$ l'ensemble des suites vérifiant (1). Pour $u \in E_a$ et $n \in \
 ### Exercice 21 ★★ (annale 2021, parties A et B)
 1. *(II)* Démontrer que, pour tout réel $a$, les suites constantes appartiennent à $E_a$.
 2. *(Partie B : $a = 0$.)* On cherche l'ensemble $E_0$ des suites vérifiant $u_{n+3} = 3u_{n+2} - 2u_{n+1}$ pour tout $n \in \mathbb{N}$. *(III)* Soit $u \in E_0$, et soit $e$ la suite définie par $e_0 = 1$ et $e_n = 0$ pour $n \geqslant 1$.
-   1. Vérifier que $e \in E_0$.
-   2. Soit $\lambda \in \mathbb{R}$ ; on pose $v_n = u_n - \lambda e_n$. Démontrer qu'il existe un réel $\lambda$ tel que $v_2 = 3v_1 - 2v_0$, et que pour cette valeur de $\lambda$ on a $v_{n+2} = 3v_{n+1} - 2v_n$ pour tout $n \in \mathbb{N}$.
-   3. Démontrer qu'il existe deux réels $\alpha$ et $\beta$ tels que $v_0 = \alpha + \beta$ et $v_1 = \alpha + 2\beta$.
-   4. Démontrer que pour tout $n \in \mathbb{N}$, $v_n = \alpha + \beta 2^n$.
-   5. Démontrer que la suite $u$ est combinaison linéaire des suites $(e_n)$, $(2^n)$ et $(1)$ (la suite constante égale à $1$).
+   - (2.1) Vérifier que $e \in E_0$.
+   - (2.2) Soit $\lambda \in \mathbb{R}$ ; on pose $v_n = u_n - \lambda e_n$. Démontrer qu'il existe un réel $\lambda$ tel que $v_2 = 3v_1 - 2v_0$, et que pour cette valeur de $\lambda$ on a $v_{n+2} = 3v_{n+1} - 2v_n$ pour tout $n \in \mathbb{N}$.
+   - (2.3) Démontrer qu'il existe deux réels $\alpha$ et $\beta$ tels que $v_0 = \alpha + \beta$ et $v_1 = \alpha + 2\beta$.
+   - (2.4) Démontrer que pour tout $n \in \mathbb{N}$, $v_n = \alpha + \beta 2^n$.
+   - (2.5) Démontrer que la suite $u$ est combinaison linéaire des suites $(e_n)$, $(2^n)$ et $(1)$ (la suite constante égale à $1$).
 3. *(IV)* Réciproquement, démontrer que toute suite de cette forme appartient à $E_0$.
 4. *(V)* Déterminer l'ensemble $E_0$. Comment s'appelle le raisonnement mobilisé dans les questions III et IV ?
 
@@ -590,10 +590,10 @@ On note $E_a$ l'ensemble des suites vérifiant (1). Pour $u \in E_a$ et $n \in \
 ### Exercice 22 ★★★ (annale 2021, partie C)
 On étudie le cas $a = 3$ : $E_3$ est l'ensemble des suites vérifiant $u_{n+3} = 6u_{n+2} - 11u_{n+1} + 6u_n$. On pose $A = \begin{pmatrix} 6 & -11 & 6 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}$.
 1. *(VI)* Soit $u \in E_3$.
-   1. Pour tout $n \in \mathbb{N}$, trouver une relation entre $U_{n+1}$, $A$ et $U_n$. En déduire que $U_n = A^nU_0$.
-   2. On considère $P = \begin{pmatrix} 1 & 4 & 9 \\ 1 & 2 & 3 \\ 1 & 1 & 1 \end{pmatrix}$. Démontrer que $P$ est inversible, puis que $P^{-1}AP$ est une matrice diagonale $D$, que l'on déterminera.
-   3. Démontrer que $A^n = PD^nP^{-1}$ pour tout $n \in \mathbb{N}$.
-   4. En déduire qu'il existe trois réels $x, y, z$ tels que $u_n = x + y \times 2^n + z \times 3^n$ pour tout $n$, et que $x, y, z$ s'expriment chacun linéairement en fonction de $u_0, u_1, u_2$.
+   - (1.1) Pour tout $n \in \mathbb{N}$, trouver une relation entre $U_{n+1}$, $A$ et $U_n$. En déduire que $U_n = A^nU_0$.
+   - (1.2) On considère $P = \begin{pmatrix} 1 & 4 & 9 \\ 1 & 2 & 3 \\ 1 & 1 & 1 \end{pmatrix}$. Démontrer que $P$ est inversible, puis que $P^{-1}AP$ est une matrice diagonale $D$, que l'on déterminera.
+   - (1.3) Démontrer que $A^n = PD^nP^{-1}$ pour tout $n \in \mathbb{N}$.
+   - (1.4) En déduire qu'il existe trois réels $x, y, z$ tels que $u_n = x + y \times 2^n + z \times 3^n$ pour tout $n$, et que $x, y, z$ s'expriment chacun linéairement en fonction de $u_0, u_1, u_2$.
 2. *(VII-VIII)* Démontrer que toute combinaison linéaire des suites $(1)$, $(2^n)$, $(3^n)$ appartient à $E_3$. Déterminer $E_3$.
 3. *(IX-X)* Soit $u$ la suite de $E_3$ telle que $U_0 = \begin{pmatrix} 1 \\ 0 \\ 1 \end{pmatrix}$. Déterminer $u_n$ pour tout $n$, puis la limite de $(u_n)$.
 

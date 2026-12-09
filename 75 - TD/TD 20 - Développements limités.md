@@ -493,12 +493,12 @@ Calculer $\ell = \lim_{x \to +\infty}\Big(\frac{\ln(x + 1)}{\ln x}\Big)^x$. Donn
 
 ### Exercice 23 ★★ (annale 2016, épreuve 1, questions B.I et B.II)
 1. (I) Formule de Taylor avec reste intégral.
-   1. Justifier que $f(b) = f(a) + \int_a^b f'(t)\,dt$.
-   2. Montrer que si $n \geqslant 2$, alors $f(b) = f(a) + f'(a)(b - a) + \int_a^b f''(t)(b - t)\,dt$.
-   3. Montrer que $f(b) = \sum_{k=0}^{n-1}\frac{f^{(k)}(a)}{k!}(b - a)^k + \int_a^b \frac{f^{(n)}(t)}{(n - 1)!}(b - t)^{n-1}\,dt$.
+   - (1.1) Justifier que $f(b) = f(a) + \int_a^b f'(t)\,dt$.
+   - (1.2) Montrer que si $n \geqslant 2$, alors $f(b) = f(a) + f'(a)(b - a) + \int_a^b f''(t)(b - t)\,dt$.
+   - (1.3) Montrer que $f(b) = \sum_{k=0}^{n-1}\frac{f^{(k)}(a)}{k!}(b - a)^k + \int_a^b \frac{f^{(n)}(t)}{(n - 1)!}(b - t)^{n-1}\,dt$.
 2. (II) Inégalité de Taylor-Lagrange.
-   1. Justifier l'existence de $M_n = \max_{x \in [a, b]}|f^{(n)}(x)|$.
-   2. Démontrer que $\Big|f(b) - \sum_{k=0}^{n-1}\frac{f^{(k)}(a)}{k!}(b - a)^k\Big| \leqslant M_n\frac{(b - a)^n}{n!}$.
+   - (2.1) Justifier l'existence de $M_n = \max_{x \in [a, b]}|f^{(n)}(x)|$.
+   - (2.2) Démontrer que $\Big|f(b) - \sum_{k=0}^{n-1}\frac{f^{(k)}(a)}{k!}(b - a)^k\Big| \leqslant M_n\frac{(b - a)^n}{n!}$.
 
 > [!tip]- Indication
 > I.2 et I.3. Intégration par parties en dérivant $f^{(k)}$ et en primitivant $\frac{(b - t)^{k-1}}{(k-1)!}$ en $-\frac{(b - t)^k}{k!}$ ; puis récurrence sur l'ordre.
@@ -569,10 +569,10 @@ $$\Big|\frac{f(x + h) + f(x - h) - 2f(x)}{h^2} - f''(x)\Big| \leqslant \frac{Mh^
 ### Exercice 26 ★★★ (annale 2011, épreuve 1, questions II.1 et II.3)
 1. En utilisant la formule de Leibniz, montrer que $L_n(x) = \sum_{p=0}^n (-1)^p\binom np\frac{x^p}{p!}$ : $L_n$ est un polynôme de degré $n$.
 2. On fixe $n \in \mathbb{N}$ et on considère $N \in \mathbb{N}$ tel que $N \geqslant n$.
-   1. Déterminer le DL à l'ordre $n + N$ en $0$ de $h_n$.
-   2. En déduire le DL à l'ordre $N$ en $0$ de $h_n^{(n)}$.
-   3. Montrer que $L_n(x) = \sum_{p=0}^N c_px^p + o(x^N)$, où $c_p = \frac{1}{p!}\sum_{k=0}^p (-1)^k\binom{n + k}{k}\binom pk$ pour tout $p \in [\![0, N]\!]$.
-   4. En déduire que pour tout $p \in \mathbb{N}$ : $\sum_{k=0}^p (-1)^k\binom{n + k}{k}\binom pk$ vaut $(-1)^p\binom np$ si $0 \leqslant p \leqslant n$, et $0$ si $p > n$.
+   - (2.1) Déterminer le DL à l'ordre $n + N$ en $0$ de $h_n$.
+   - (2.2) En déduire le DL à l'ordre $N$ en $0$ de $h_n^{(n)}$.
+   - (2.3) Montrer que $L_n(x) = \sum_{p=0}^N c_px^p + o(x^N)$, où $c_p = \frac{1}{p!}\sum_{k=0}^p (-1)^k\binom{n + k}{k}\binom pk$ pour tout $p \in [\![0, N]\!]$.
+   - (2.4) En déduire que pour tout $p \in \mathbb{N}$ : $\sum_{k=0}^p (-1)^k\binom{n + k}{k}\binom pk$ vaut $(-1)^p\binom np$ si $0 \leqslant p \leqslant n$, et $0$ si $p > n$.
 
 > [!tip]- Indication
 > 2.2. $h_n$ est de classe $\mathcal{C}^\infty$ : exercice précédent. 2.3. Multiplie par le DL de $e^x$. 2.4. Unicité du DL.

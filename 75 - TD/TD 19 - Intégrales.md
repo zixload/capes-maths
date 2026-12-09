@@ -11,7 +11,7 @@ chapitre: "Exo7 Analyse, chapitre 6"
 > - Lis toujours **À surveiller**.
 > - Difficulté : ★ application directe · ★★ demande une idée · ★★★ niveau concours.
 
-**Thème** : [[10 - Thèmes/12 - Calcul intégral et équations différentielles|Thème 12 — Calcul intégral et équations différentielles]] · même thème : TD 21.
+**Thème** : [[10 - Thèmes/12 - Calcul intégral et équations différentielles|Thème 12 — Calcul intégral et équations différentielles]] · même thème : TD 21, TD 24.
 
 **Cours** : [[15 - Notes de cours/12 - Calcul intégral et équations différentielles/01 - Intégrale sur un segment et sommes de Riemann|Intégrale sur un segment et sommes de Riemann]] · [[15 - Notes de cours/12 - Calcul intégral et équations différentielles/02 - Primitives, intégration par parties et changement de variable|Primitives, intégration par parties et changement de variable]] · livre Exo7 Analyse, chapitre 6.
 
@@ -560,8 +560,8 @@ On se propose de démontrer, avec la seule définition de l'intégrale, que ces 
 ### Exercice 26 ★★ (annale 2014 exceptionnelle, questions A.1 à A.4)
 1. Démontrer que : $\forall \varepsilon > 0$, $\exists \eta > 0$, $\forall (x, y) \in [a, b]^2$, $|x - y| \leqslant \eta \Rightarrow |f(x) - f(y)| \leqslant \frac{\varepsilon}{b - a}$.
 2. Soit $\varepsilon > 0$.
-   1. Démontrer qu'il existe $N \in \mathbb{N}$ tel que : $\forall n \geqslant N$, $\forall k \in [\![0, n - 1]\!]$, $\forall t \in [x_k, x_{k+1}]$, $|f(t) - f(x_k)| \leqslant \frac{\varepsilon}{b - a}$.
-   2. En déduire que pour $n \geqslant N$ et $k \in [\![0, n - 1]\!]$, $\Big|\int_{x_k}^{x_{k+1}}\big(f(t) - f(x_k)\big)\,dt\Big| \leqslant \frac\varepsilon n$, puis que $\Big|\int_a^b f(t)\,dt - (b - a)S_n(f)\Big| \leqslant \varepsilon$.
+   - (2.1) Démontrer qu'il existe $N \in \mathbb{N}$ tel que : $\forall n \geqslant N$, $\forall k \in [\![0, n - 1]\!]$, $\forall t \in [x_k, x_{k+1}]$, $|f(t) - f(x_k)| \leqslant \frac{\varepsilon}{b - a}$.
+   - (2.2) En déduire que pour $n \geqslant N$ et $k \in [\![0, n - 1]\!]$, $\Big|\int_{x_k}^{x_{k+1}}\big(f(t) - f(x_k)\big)\,dt\Big| \leqslant \frac\varepsilon n$, puis que $\Big|\int_a^b f(t)\,dt - (b - a)S_n(f)\Big| \leqslant \varepsilon$.
 3. En déduire que $(S_n(f))$, puis $(R_n(f))$, convergent vers $\frac{1}{b - a}\int_a^b f(t)\,dt$.
 4. Application : soit $u_n = \sum_{j=n+1}^{2n}\frac1j$. Démontrer que $(u_n)$ converge vers $\ln 2$.
 
@@ -586,12 +586,12 @@ On se propose de démontrer, avec la seule définition de l'intégrale, que ces 
 
 ### Exercice 27 ★★ (annale 2014 exceptionnelle, questions A.5 et A.6)
 1. (5) On suppose $f$ de classe $\mathcal{C}^1$ sur $[a, b]$.
-   1. Démontrer qu'il existe un réel $M$ tel que $|f'(t)| \leqslant M$ pour tout $t \in [a, b]$.
-   2. En déduire que pour tout $n \in \mathbb{N}^*$, $k \in [\![0, n - 1]\!]$ et $t \in [x_k, x_{k+1}]$ : $|f(t) - f(x_k)| \leqslant M(t - x_k)$.
-   3. Démontrer que $\Big|\int_{x_k}^{x_{k+1}}\big(f(t) - f(x_k)\big)\,dt\Big| \leqslant \frac{M(b - a)^2}{2n^2}$, puis que $\Big|\int_a^b f(t)\,dt - (b - a)S_n(f)\Big| \leqslant \frac{M(b - a)^2}{2n}$.
+   - (1.1) Démontrer qu'il existe un réel $M$ tel que $|f'(t)| \leqslant M$ pour tout $t \in [a, b]$.
+   - (1.2) En déduire que pour tout $n \in \mathbb{N}^*$, $k \in [\![0, n - 1]\!]$ et $t \in [x_k, x_{k+1}]$ : $|f(t) - f(x_k)| \leqslant M(t - x_k)$.
+   - (1.3) Démontrer que $\Big|\int_{x_k}^{x_{k+1}}\big(f(t) - f(x_k)\big)\,dt\Big| \leqslant \frac{M(b - a)^2}{2n^2}$, puis que $\Big|\int_a^b f(t)\,dt - (b - a)S_n(f)\Big| \leqslant \frac{M(b - a)^2}{2n}$.
 2. (6) Application : valeur approchée de $\int_0^1 e^{-x^2}\,dx$ par la méthode des rectangles. Soit $f(x) = e^{-x^2}$.
-   1. Déterminer un réel $M$ tel que $|f'(x)| \leqslant M$ pour tout $x \in [0, 1]$.
-   2. Soit $\varepsilon > 0$. Écrire un algorithme qui calcule une valeur approchée à $\varepsilon$ près de $\int_0^1 e^{-x^2}\,dx$. Donner une valeur approchée à $10^{-3}$ près de cette intégrale.
+   - (2.1) Déterminer un réel $M$ tel que $|f'(x)| \leqslant M$ pour tout $x \in [0, 1]$.
+   - (2.2) Soit $\varepsilon > 0$. Écrire un algorithme qui calcule une valeur approchée à $\varepsilon$ près de $\int_0^1 e^{-x^2}\,dx$. Donner une valeur approchée à $10^{-3}$ près de cette intégrale.
 
 > [!tip]- Indication
 > 1.2. Inégalité des accroissements finis (TD 18). 2.2. Choisis $n$ pour que le majorant de 1.3 soit $\leqslant \varepsilon$.
@@ -621,8 +621,8 @@ $$r_n = \frac1n\sum_{k=1}^n f\Big(\frac kn\Big), \qquad I(x) = \int_x^1 f(t)\,dt
 $$I\Big(\frac1n\Big) + \frac1nf(1) \leqslant r_n \leqslant I\Big(\frac1n\Big) + \frac1nf\Big(\frac1n\Big).$$
 3. On suppose de plus que $\lim_{x \to 0}I(x) = \ell \in \mathbb{R}$ et $\lim_{x \to 0}xf(x) = 0$. Démontrer que $(r_n)$ converge et préciser sa limite.
 4. On pose $f(x) = \frac{x^2 - 1}{4} - \frac12\ln x$ pour $x \in \, ]0, 1]$.
-   1. Démontrer que pour tout $n \in \mathbb{N}^*$, $r_n = \frac{(n + 1)(2n + 1)}{24n^2} - \frac14 - \frac{1}{2n}\ln\Big(\frac{n!}{n^n}\Big)$.
-   2. En déduire que la suite $\Big(\frac{(n!)^{1/n}}{n}\Big)$ converge, et déterminer sa limite. On rappelle que $x \mapsto x\ln x - x$ est une primitive de $\ln$ sur $\mathbb{R}_+^*$.
+   - (4.1) Démontrer que pour tout $n \in \mathbb{N}^*$, $r_n = \frac{(n + 1)(2n + 1)}{24n^2} - \frac14 - \frac{1}{2n}\ln\Big(\frac{n!}{n^n}\Big)$.
+   - (4.2) En déduire que la suite $\Big(\frac{(n!)^{1/n}}{n}\Big)$ converge, et déterminer sa limite. On rappelle que $x \mapsto x\ln x - x$ est une primitive de $\ln$ sur $\mathbb{R}_+^*$.
 
 > [!tip]- Indication
 > 2. Le terme $k = n$ manque dans la somme de gauche, le terme $k = 1$ dans celle de droite. 4.2. Vérifie d'abord que $f$ est bien décroissante, puis calcule $\lim_0 I$.
@@ -649,11 +649,11 @@ $$I\Big(\frac1n\Big) + \frac1nf(1) \leqslant r_n \leqslant I\Big(\frac1n\Big) + 
 ### Exercice 29 ★★ (annale 2014 exceptionnelle, questions C.1 et C.2)
 1. Démontrer que pour tout $n \in \mathbb{N}^*$ et tout $k \in [\![0, n - 1]\!]$ : $\int_{k\pi/n}^{(k+1)\pi/n}|\sin(nx)|\,dx = \frac2n$.
 2. Soit $f$ continue et croissante sur $[0, \pi]$.
-   1. Démontrer que pour tout $n \in \mathbb{N}^*$ et tout $k \in [\![0, n - 1]\!]$ :
+   - (2.1) Démontrer que pour tout $n \in \mathbb{N}^*$ et tout $k \in [\![0, n - 1]\!]$ :
 $$\frac2nf\Big(\frac{k\pi}{n}\Big) \leqslant \int_{k\pi/n}^{(k+1)\pi/n}f(x)|\sin(nx)|\,dx \leqslant \frac2nf\Big(\frac{(k + 1)\pi}{n}\Big).$$
-   2. En déduire un encadrement de $\int_0^\pi f(x)|\sin(nx)|\,dx$.
-   3. Déterminer $\lim_{n \to +\infty}\int_0^\pi f(x)|\sin(nx)|\,dx$.
-   4. Obtiendrait-on le même résultat pour une fonction $f$ continue et décroissante sur $[0, \pi]$ ?
+   - (2.2) En déduire un encadrement de $\int_0^\pi f(x)|\sin(nx)|\,dx$.
+   - (2.3) Déterminer $\lim_{n \to +\infty}\int_0^\pi f(x)|\sin(nx)|\,dx$.
+   - (2.4) Obtiendrait-on le même résultat pour une fonction $f$ continue et décroissante sur $[0, \pi]$ ?
 
 > [!tip]- Indication
 > 1. $u = nx - k\pi$. 2.3. Reconnais des sommes de Riemann sur $[0, \pi]$.
@@ -677,15 +677,15 @@ $$P_n(x) = \frac{x^n(a - bx)^n}{n!}, \quad P_0(x) = 1, \qquad I_n = \int_0^\pi P
 
 ### Exercice 30 ★★★ (annale 2013, épreuve 1, partie B)
 1. Premières propriétés.
-   1. Pour $n \in \mathbb{N}^*$, exprimer $P_n'$ en fonction de $P_{n-1}$.
-   2. Calculer $\sup_{x \in [0, \pi]}|P_n(x)|$ en fonction de $a$, $b$ et $n$.
-   3. Démontrer que pour tout $n \in \mathbb{N}$ et tout $x \in \mathbb{R}$, $P_n\big(\frac ab - x\big) = P_n(x)$.
-   4. Démontrer que $I_n > 0$ pour tout $n \in \mathbb{N}$.
-   5. Après avoir justifié que $\frac{\pi}{n!}\Big(\frac{a^2}{4b}\Big)^n \to 0$, démontrer que $(I_n)$ converge et déterminer sa limite.
+   - (1.1) Pour $n \in \mathbb{N}^*$, exprimer $P_n'$ en fonction de $P_{n-1}$.
+   - (1.2) Calculer $\sup_{x \in [0, \pi]}|P_n(x)|$ en fonction de $a$, $b$ et $n$.
+   - (1.3) Démontrer que pour tout $n \in \mathbb{N}$ et tout $x \in \mathbb{R}$, $P_n\big(\frac ab - x\big) = P_n(x)$.
+   - (1.4) Démontrer que $I_n > 0$ pour tout $n \in \mathbb{N}$.
+   - (1.5) Après avoir justifié que $\frac{\pi}{n!}\Big(\frac{a^2}{4b}\Big)^n \to 0$, démontrer que $(I_n)$ converge et déterminer sa limite.
 2. Pour $k \in \mathbb{N}$, on note $P_n^{(k)}$ la dérivée $k$-ième de $P_n$. En distinguant les trois cas $0 \leqslant k \leqslant n - 1$, $n \leqslant k \leqslant 2n$ et $k \geqslant 2n + 1$, démontrer que $P_n^{(k)}(0)$ et $P_n^{(k)}\big(\frac ab\big)$ sont des entiers relatifs. (Pour le deuxième cas, on pourra utiliser la relation entre $P_n^{(k)}(0)$ et le coefficient de $x^k$ dans $P_n(x)$.)
 3. Conclusion.
-   1. Démontrer que $I_n$ est un entier relatif pour tout $n \in \mathbb{N}$ (intégrations par parties successives).
-   2. Conclure quant à l'hypothèse $\pi = \frac ab$.
+   - (3.1) Démontrer que $I_n$ est un entier relatif pour tout $n \in \mathbb{N}$ (intégrations par parties successives).
+   - (3.2) Conclure quant à l'hypothèse $\pi = \frac ab$.
 
 > [!tip]- Indication
 > 1.2. Étudie $x \mapsto x(a - bx)$ sur $\big[0, \frac ab\big]$. 1.4. Exercice 3 de la partie 2. 2. Dérive $k$ fois la relation de 1.3. 3.1. Deux intégrations par parties donnent $\int_0^\pi P\sin = P(0) + P(\pi) - \int_0^\pi P''\sin$.

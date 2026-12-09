@@ -404,9 +404,9 @@ Soient $E$ et $F$ de dimensions finies et $\varphi : E \to F$ linéaire. Montrer
 1. *(A.3)* En déduire que $\mathrm{Sol}(E_H)$ est un sous-espace vectoriel de $\mathcal{C}^2(I, \mathbb{R})$ de dimension 2.
 2. *(A.4)* Soit $(y_1, y_2)$ une base de $\mathrm{Sol}(E_H)$ et $p$ une solution particulière de $(E) : y'' + a(t)y' + b(t)y = c(t)$. Démontrer que les solutions de $(E)$ sont les fonctions $y = \alpha_1y_1 + \alpha_2y_2 + p$, avec $(\alpha_1, \alpha_2) \in \mathbb{R}^2$.
 3. *(A.5)* Soient $y_1, y_2$ deux solutions de $(E_H)$, et $w(t) = y_1(t)y'_2(t) - y'_1(t)y_2(t)$ (le **wronskien**).
-   1. Démontrer que $w$ est dérivable sur $I$ et que $w' + a(t)w = 0$.
-   2. En déduire que les deux propriétés suivantes sont équivalentes : $w$ est identiquement nulle ; $w$ s'annule au moins une fois.
-   3. On veut montrer que si $(y_1, y_2)$ est une base de $\mathrm{Sol}(E_H)$, alors $w$ ne s'annule pas sur $I$. Par contraposée, on suppose $w = 0$ ; si $y_1$ est la fonction nulle la famille est liée, sinon on prend $t_0 \in I$ tel que $y_1(t_0) \neq 0$, et on pose $z = y_1(t_0)y_2 - y_2(t_0)y_1$. Démontrer que $z$ est solution de $(E_H)$ avec $z(t_0) = z'(t_0) = 0$, en déduire que $(y_1, y_2)$ est liée, et conclure.
+   - (3.1) Démontrer que $w$ est dérivable sur $I$ et que $w' + a(t)w = 0$.
+   - (3.2) En déduire que les deux propriétés suivantes sont équivalentes : $w$ est identiquement nulle ; $w$ s'annule au moins une fois.
+   - (3.3) On veut montrer que si $(y_1, y_2)$ est une base de $\mathrm{Sol}(E_H)$, alors $w$ ne s'annule pas sur $I$. Par contraposée, on suppose $w = 0$ ; si $y_1$ est la fonction nulle la famille est liée, sinon on prend $t_0 \in I$ tel que $y_1(t_0) \neq 0$, et on pose $z = y_1(t_0)y_2 - y_2(t_0)y_1$. Démontrer que $z$ est solution de $(E_H)$ avec $z(t_0) = z'(t_0) = 0$, en déduire que $(y_1, y_2)$ est liée, et conclure.
 
 > [!tip]- Indication
 > 3.2. Si $A$ est une primitive de $a$ sur $I$, dérive $t \mapsto w(t)e^{A(t)}$.

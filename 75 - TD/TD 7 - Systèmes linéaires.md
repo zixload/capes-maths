@@ -11,7 +11,7 @@ chapitre: "Exo7 Algèbre, chapitre 7"
 > - Lis toujours **À surveiller**.
 > - Difficulté : ★ application directe · ★★ demande une idée · ★★★ niveau concours.
 
-**Thème** : [[10 - Thèmes/01 - Algèbre linéaire|Thème 1 — Algèbre linéaire]] · même thème : TD 9, TD 10, TD 11.
+**Thème** : [[10 - Thèmes/01 - Algèbre linéaire|Thème 1 — Algèbre linéaire]] · même thème : TD 9, TD 10, TD 11, TD 31 · en partie : TD 12.
 
 **Cours** : [[15 - Notes de cours/01 - Algèbre linéaire/01 - Systèmes linéaires et pivot de Gauss|Systèmes linéaires et pivot de Gauss]] · livre Exo7 Algèbre, chapitre 7.
 

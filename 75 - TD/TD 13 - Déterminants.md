@@ -11,7 +11,7 @@ chapitre: "Exo7 Algèbre, chapitre 13"
 > - Lis toujours **À surveiller**.
 > - Difficulté : ★ application directe · ★★ demande une idée · ★★★ niveau concours.
 
-**Thème** : [[10 - Thèmes/02 - Matrices et déterminants|Thème 2 — Matrices et déterminants]] · même thème : TD 8, TD 12.
+**Thème** : [[10 - Thèmes/02 - Matrices et déterminants|Thème 2 — Matrices et déterminants]] · même thème : TD 8, TD 12 · en partie : TD 31.
 
 **Cours** : [[15 - Notes de cours/02 - Matrices et déterminants/04 - Déterminants|Déterminants]] · livre Exo7 Algèbre, chapitre 13.
 
@@ -484,11 +484,11 @@ Soit $A \in \mathcal{M}_n(\mathbb{Z})$ (coefficients entiers). Montrer que $A$ e
 ### Exercice 21 ★★ (annale 2016, questions D.I et D.III)
 1. *(D.I)* Calculer le déterminant de $A$ lorsque $n = 2$ et $n = 3$.
 2. *(D.III)* On considère le polynôme $P(X) = (X - a_1)\cdots(X - a_{n-1})$.
-   1. Montrer qu'il existe des réels $\lambda_0, \ldots, \lambda_{n-2}$ tels que $P(X) = X^{n-1} + \lambda_{n-2}X^{n-2} + \cdots + \lambda_1X + \lambda_0$.
-   2. On note $C_1, \ldots, C_n$ les colonnes de $A$. Montrer que la colonne $C_n + \lambda_{n-2}C_{n-1} + \cdots + \lambda_0C_1$ vaut $\big(0, \ldots, 0, P(a_n)\big)$.
-   3. En déduire que $\det A = P(a_n) \times V_{n-1}$, où $V_{n-1}$ est le déterminant de Vandermonde de $a_1, \ldots, a_{n-1}$ (taille $n - 1$).
-   4. Montrer que $\det A = \prod_{1 \leqslant k < l \leqslant n} (a_l - a_k)$.
-   5. Conclure.
+   - (2.1) Montrer qu'il existe des réels $\lambda_0, \ldots, \lambda_{n-2}$ tels que $P(X) = X^{n-1} + \lambda_{n-2}X^{n-2} + \cdots + \lambda_1X + \lambda_0$.
+   - (2.2) On note $C_1, \ldots, C_n$ les colonnes de $A$. Montrer que la colonne $C_n + \lambda_{n-2}C_{n-1} + \cdots + \lambda_0C_1$ vaut $\big(0, \ldots, 0, P(a_n)\big)$.
+   - (2.3) En déduire que $\det A = P(a_n) \times V_{n-1}$, où $V_{n-1}$ est le déterminant de Vandermonde de $a_1, \ldots, a_{n-1}$ (taille $n - 1$).
+   - (2.4) Montrer que $\det A = \prod_{1 \leqslant k < l \leqslant n} (a_l - a_k)$.
+   - (2.5) Conclure.
 
 > [!success]- Corrigé
 > 1. Pour $n = 2$ : $\begin{vmatrix} 1 & a_1 \\ 1 & a_2 \end{vmatrix} = a_2 - a_1$. Pour $n = 3$ : $L_2 \leftarrow L_2 - L_1$ et $L_3 \leftarrow L_3 - L_1$, puis développement suivant la première colonne :
@@ -543,14 +543,14 @@ On a montré (questions I.2 et I.3.a) que si deux des $a_i$ sont égaux, $(S)$ n
 
 ### Exercice 23 ★★★ (annale 2016, problème 2, questions A.I et A.II.1 à A.II.3)
 1. *(I)* 
-   1. Calculer $D_1$, $D_2$ et $D_3$.
-   2. Montrer que pour tout $n \geqslant 3$, $D_n = 2D_{n-1} - D_{n-2}$.
-   3. En déduire une expression de $D_n$.
-   4. Montrer que pour tout $n \geqslant 1$, $A_n$ est inversible.
+   - (1.1) Calculer $D_1$, $D_2$ et $D_3$.
+   - (1.2) Montrer que pour tout $n \geqslant 3$, $D_n = 2D_{n-1} - D_{n-2}$.
+   - (1.3) En déduire une expression de $D_n$.
+   - (1.4) Montrer que pour tout $n \geqslant 1$, $A_n$ est inversible.
 2. *(II)* Soient $B = (b_1, \ldots, b_n)$ et $U = (u_1, \ldots, u_n)$ deux colonnes de $\mathbb{R}^n$.
-   1. Montrer que $U = A_n^{-1}B$ si et seulement si, pour tout $i \in [\![1, n]\!]$, $2u_i - u_{i-1} - u_{i+1} = b_i$, à condition de poser $u_0 = u_{n+1} = 0$. On suppose désormais $U = A_n^{-1}B$.
-   2. On suppose que $b_i = 1$ pour tout $i$. Montrer que $u_i = \frac{i(n + 1 - i)}{2}$ pour tout $i \in [\![0, n + 1]\!]$. En déduire que $\max(u_1, \ldots, u_n) \leqslant \frac{(n + 1)^2}{8}$.
-   3. On suppose que $b_i \geqslant 0$ pour tout $i$. Soit $j$ le plus grand indice tel que $u_j = \min(u_1, \ldots, u_n)$. En raisonnant par l'absurde, montrer que $j = 1$ ou $j = n$. En déduire que toutes les composantes de $U$ sont positives ou nulles.
+   - (2.1) Montrer que $U = A_n^{-1}B$ si et seulement si, pour tout $i \in [\![1, n]\!]$, $2u_i - u_{i-1} - u_{i+1} = b_i$, à condition de poser $u_0 = u_{n+1} = 0$. On suppose désormais $U = A_n^{-1}B$.
+   - (2.2) On suppose que $b_i = 1$ pour tout $i$. Montrer que $u_i = \frac{i(n + 1 - i)}{2}$ pour tout $i \in [\![0, n + 1]\!]$. En déduire que $\max(u_1, \ldots, u_n) \leqslant \frac{(n + 1)^2}{8}$.
+   - (2.3) On suppose que $b_i \geqslant 0$ pour tout $i$. Soit $j$ le plus grand indice tel que $u_j = \min(u_1, \ldots, u_n)$. En raisonnant par l'absurde, montrer que $j = 1$ ou $j = n$. En déduire que toutes les composantes de $U$ sont positives ou nulles.
 
 > [!tip]- Indication
 > 1.2. Développe suivant la première ligne ; le second déterminant obtenu se développe suivant sa première colonne.

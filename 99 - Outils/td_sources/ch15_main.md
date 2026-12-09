@@ -564,14 +564,14 @@ On suppose que $(a_n)$ est croissante, que $(b_n)$ est décroissante et que $a_n
 
 ### Exercice @N ★★ (annale 2014, épreuve 2, B.1 et B.2)
 1. 
-   1. Soit $x_0 > 0$. Justifier : $x_0$ est un point fixe de $g$ si et seulement si $x_0$ est solution de $f(x) = 0$.
-   2. Soit $t > 0$. Déterminer l'équation de la tangente $T_t$ à la courbe de $f$ au point d'abscisse $t$, et montrer que $g(t)$ est l'abscisse du point d'intersection de $T_t$ avec l'axe des abscisses.
-   3. En vue d'une activité en terminale, interpréter graphiquement ce résultat pour construire une suite convergeant vers la solution positive de $x^2 - \alpha = 0$.
+   - (1.1) Soit $x_0 > 0$. Justifier : $x_0$ est un point fixe de $g$ si et seulement si $x_0$ est solution de $f(x) = 0$.
+   - (1.2) Soit $t > 0$. Déterminer l'équation de la tangente $T_t$ à la courbe de $f$ au point d'abscisse $t$, et montrer que $g(t)$ est l'abscisse du point d'intersection de $T_t$ avec l'axe des abscisses.
+   - (1.3) En vue d'une activité en terminale, interpréter graphiquement ce résultat pour construire une suite convergeant vers la solution positive de $x^2 - \alpha = 0$.
 2. On considère la suite définie par $u_0 > 0$ et $u_{n+1} = \frac12\big(u_n + \frac{\alpha}{u_n}\big)$.
-   1. Montrer que si $u_0 = \sqrt\alpha$, la suite est stationnaire, et que si $u_0 \neq \sqrt\alpha$, alors pour tout $n \geqslant 1$, $u_n$ existe et $u_n > \sqrt\alpha$.
-   2. En déduire que pour tout $n$, $u_{n+1}$ est l'abscisse du point d'intersection avec l'axe des abscisses de la tangente à la courbe de $f$ au point $\big(u_n, f(u_n)\big)$.
-   3. Montrer que $(u_n)$ est décroissante à partir du deuxième terme et converge vers $\sqrt\alpha$.
-   4. Dans le cas $\alpha = 2$, démontrer que pour tout $n \geqslant 1$, $\big|u_{n+1} - \sqrt2\big| \leqslant \frac{\sqrt2}{4}\big|u_n - \sqrt2\big|^2$. En déduire la vitesse de convergence.
+   - (2.1) Montrer que si $u_0 = \sqrt\alpha$, la suite est stationnaire, et que si $u_0 \neq \sqrt\alpha$, alors pour tout $n \geqslant 1$, $u_n$ existe et $u_n > \sqrt\alpha$.
+   - (2.2) En déduire que pour tout $n$, $u_{n+1}$ est l'abscisse du point d'intersection avec l'axe des abscisses de la tangente à la courbe de $f$ au point $\big(u_n, f(u_n)\big)$.
+   - (2.3) Montrer que $(u_n)$ est décroissante à partir du deuxième terme et converge vers $\sqrt\alpha$.
+   - (2.4) Dans le cas $\alpha = 2$, démontrer que pour tout $n \geqslant 1$, $\big|u_{n+1} - \sqrt2\big| \leqslant \frac{\sqrt2}{4}\big|u_n - \sqrt2\big|^2$. En déduire la vitesse de convergence.
 
 > [!tip]- Indication
 > 2.1. Mets $u_{n+1} - \sqrt\alpha$ au même dénominateur : on trouve un carré.
@@ -600,20 +600,20 @@ On suppose que $(a_n)$ est croissante, que $(b_n)$ est décroissante et que $a_n
 
 ### Exercice @N ★★★ (annale 2020, épreuve 2, B.IV à B.VI)
 1. *(IV)* 
-   1. Démontrer que pour tout $n$, $u_n$ est bien défini et strictement positif.
-   2. Donner, sous forme de fractions, les valeurs de $u_1, u_2, u_3, u_4, u_5$.
-   3. Démontrer que pour tout $n$, $u_n$ est un nombre rationnel.
+   - (1.1) Démontrer que pour tout $n$, $u_n$ est bien défini et strictement positif.
+   - (1.2) Donner, sous forme de fractions, les valeurs de $u_1, u_2, u_3, u_4, u_5$.
+   - (1.3) Démontrer que pour tout $n$, $u_n$ est un nombre rationnel.
 2. *(V)* 
-   1. Si on suppose que la suite $(u_n)$ converge, quelle est la valeur de sa limite ?
-   2. Démontrer que $(u_{2n})$ est croissante et majorée par $\varphi$, et que $(u_{2n+1})$ est décroissante et minorée par $\varphi$.
-   3. Démontrer que la suite $(u_n)$ converge et préciser sa limite.
+   - (2.1) Si on suppose que la suite $(u_n)$ converge, quelle est la valeur de sa limite ?
+   - (2.2) Démontrer que $(u_{2n})$ est croissante et majorée par $\varphi$, et que $(u_{2n+1})$ est décroissante et minorée par $\varphi$.
+   - (2.3) Démontrer que la suite $(u_n)$ converge et préciser sa limite.
 3. *(VI)* On définit deux suites $(p_n)$ et $(q_n)$ par $p_0 = q_0 = 1$ et, pour tout $n$, $p_{n+1} = p_n + q_n$ et $q_{n+1} = p_n$.
-   1. Démontrer que pour tout $n$, $p_n$ et $q_n$ sont des entiers strictement positifs.
-   2. Démontrer que pour tout $n$, $p_{n+1}q_n - p_nq_{n+1} = (-1)^n$.
-   3. Démontrer que pour tout $n$, $\frac{p_n}{q_n}$ est la fraction irréductible égale à $u_n$.
-   4. Démontrer que $(p_n)_{n \in \mathbb{N}}$ et $(q_n)_{n \in \mathbb{N}^*}$ sont strictement croissantes.
-   5. Démontrer que pour tout $n \geqslant 2$, $q_{n+1} > 2q_{n-1}$.
-   6. Démontrer que pour tout $n \geqslant 1$, $|u_n - \varphi| < |u_{n+1} - u_n| \leqslant 2^{-n}$.
+   - (3.1) Démontrer que pour tout $n$, $p_n$ et $q_n$ sont des entiers strictement positifs.
+   - (3.2) Démontrer que pour tout $n$, $p_{n+1}q_n - p_nq_{n+1} = (-1)^n$.
+   - (3.3) Démontrer que pour tout $n$, $\frac{p_n}{q_n}$ est la fraction irréductible égale à $u_n$.
+   - (3.4) Démontrer que $(p_n)_{n \in \mathbb{N}}$ et $(q_n)_{n \in \mathbb{N}^*}$ sont strictement croissantes.
+   - (3.5) Démontrer que pour tout $n \geqslant 2$, $q_{n+1} > 2q_{n-1}$.
+   - (3.6) Démontrer que pour tout $n \geqslant 1$, $|u_n - \varphi| < |u_{n+1} - u_n| \leqslant 2^{-n}$.
 
 > [!tip]- Indication
 > 2.2. $f$ est décroissante : utilise $g = f \circ f$, avec $g(x) = \frac{2x + 1}{x + 1}$. 3.6. $|u_{n+1} - u_n| = \frac{1}{q_nq_{n+1}}$ par le 3.2, puis minore $q_nq_{n+1}$ par récurrence avec le 3.5.

@@ -402,12 +402,12 @@ Trouver une équation cartésienne du support des arcs suivants :
 
 ### Exercice 19 ★★ (annale 2020, épreuve 1, questions VIII à X)
 1. (VIII)
-   1. Montrer que, pour $t \in [0, 1]$, $M(t)$ est bien défini.
-   2. Montrer que $\overrightarrow{OM(t)} = \sum_{k=0}^n B_{n,k}(t)\overrightarrow{OP_k}$.
-   3. Démontrer que $P_0$ et $P_n$ appartiennent à la courbe.
+   - (1.1) Montrer que, pour $t \in [0, 1]$, $M(t)$ est bien défini.
+   - (1.2) Montrer que $\overrightarrow{OM(t)} = \sum_{k=0}^n B_{n,k}(t)\overrightarrow{OP_k}$.
+   - (1.3) Démontrer que $P_0$ et $P_n$ appartiennent à la courbe.
 2. (IX) Soit $\Gamma'$ la courbe de Bézier de points de contrôle $(P_n, P_{n-1}, \ldots, P_0)$, de point courant $N(t)$.
-   1. Montrer que $M(t) = N(1 - t)$ pour tout $t \in [0, 1]$.
-   2. Que peut-on en déduire pour $\Gamma$ et $\Gamma'$ ?
+   - (2.1) Montrer que $M(t) = N(1 - t)$ pour tout $t \in [0, 1]$.
+   - (2.2) Que peut-on en déduire pour $\Gamma$ et $\Gamma'$ ?
 3. (X) Montrer que la courbe de Bézier de points de contrôle $(P_0, P_1)$ est le segment $[P_0, P_1]$.
 
 > [!success]- Corrigé
@@ -456,11 +456,11 @@ $$\max_{t \in [0, 1]}\big\|\overrightarrow{M(t)N(t)}\big\| = \binom{n}{i_0}\frac
 
 ### Exercice 21 ★★ (annale 2020, épreuve 1, questions XIV à XVI)
 1. (XIV) Soit $P_0, P_1, P_2$ trois points et $M(t)$ le point courant de $\Gamma\big((P_0, P_1, P_2)\big)$.
-   1. Expliciter $B_{2,0}(t)$, $B_{2,1}(t)$ et $B_{2,2}(t)$.
-   2. On pose $M_{k,0}(t) = P_k$ pour $k \in \{0, 1, 2\}$, $M_{0,1}(t) = \operatorname{bar}\big((M_{0,0}, 1 - t), (M_{1,0}, t)\big)$, $M_{1,1}(t) = \operatorname{bar}\big((M_{1,0}, 1 - t), (M_{2,0}, t)\big)$ et $M_{0,2}(t) = \operatorname{bar}\big((M_{0,1}, 1 - t), (M_{1,1}, t)\big)$. Montrer que $M(t) = M_{0,2}(t)$.
+   - (1.1) Expliciter $B_{2,0}(t)$, $B_{2,1}(t)$ et $B_{2,2}(t)$.
+   - (1.2) On pose $M_{k,0}(t) = P_k$ pour $k \in \{0, 1, 2\}$, $M_{0,1}(t) = \operatorname{bar}\big((M_{0,0}, 1 - t), (M_{1,0}, t)\big)$, $M_{1,1}(t) = \operatorname{bar}\big((M_{1,0}, 1 - t), (M_{2,0}, t)\big)$ et $M_{0,2}(t) = \operatorname{bar}\big((M_{0,1}, 1 - t), (M_{1,1}, t)\big)$. Montrer que $M(t) = M_{0,2}(t)$.
 2. (XV) Pour $n \geqslant 1$ et $t \in [0, 1]$, on pose $M_{k,0}(t) = P_k$, puis $M_{k,l+1}(t) = \operatorname{bar}\big((M_{k,l}(t), 1 - t), (M_{k+1,l}(t), t)\big)$.
-   1. Montrer que $M_{k,l}(t) = \operatorname{bar}\big((P_k, B_{l,0}(t)), (P_{k+1}, B_{l,1}(t)), \ldots, (P_{k+l}, B_{l,l}(t))\big)$.
-   2. Expliquer comment ces points permettent de construire le point $M(t)$ de $\Gamma\big((P_0, \ldots, P_n)\big)$.
+   - (2.1) Montrer que $M_{k,l}(t) = \operatorname{bar}\big((P_k, B_{l,0}(t)), (P_{k+1}, B_{l,1}(t)), \ldots, (P_{k+l}, B_{l,l}(t))\big)$.
+   - (2.2) Expliquer comment ces points permettent de construire le point $M(t)$ de la courbe $\Gamma$.
 3. (XVI) Avec $P_0(0; 0)$, $P_1(1; 1)$, $P_2(2; 1)$ et $P_3(2; 0)$, construire par l'algorithme de Casteljau le point $M\big(\frac12\big)$ de $\Gamma\big((P_0, P_1, P_2, P_3)\big)$.
 
 > [!tip]- Indication

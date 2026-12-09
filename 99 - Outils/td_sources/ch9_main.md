@@ -229,14 +229,14 @@ Le plan $\mathbb{R}^2$ est représenté par des vecteurs colonnes ; $e_1 = \bino
 ### Exercice @N ★★★ (annale 2017, partie A)
 1. *(I)* Soit $\mathcal{C} = (e_1, e_2)$. Montrer que $\mathcal{C}$ est une $\mathbb{Z}$-base de $\mathcal{R}$.
 2. *(II)* Soient $e'_1 = \binom{a_1}{b_1}$ et $e'_2 = \binom{a_2}{b_2}$ deux vecteurs de $\mathbb{R}^2$ ; on note $A = \begin{pmatrix} a_1 & a_2 \\ b_1 & b_2 \end{pmatrix}$.
-   1. Soit $X \in \mathbb{R}^2$ et $x, y \in \mathbb{R}$. Montrer que $X = xe'_1 + ye'_2$ si et seulement si $X = A\binom xy$.
-   2. On suppose que $(e'_1, e'_2)$ est une $\mathbb{Z}$-base de $\mathcal{R}$. (a) Montrer que $a_1, a_2, b_1, b_2 \in \mathbb{Z}$. (b) Montrer qu'il existe $(x_1, x_2, y_1, y_2) \in \mathbb{Z}^4$ tels que $x_1e'_1 + y_1e'_2 = e_1$ et $x_2e'_1 + y_2e'_2 = e_2$. (c) Soit $B = \begin{pmatrix} x_1 & x_2 \\ y_1 & y_2 \end{pmatrix}$ ; montrer que $AB = I_2$. (d) En déduire que $\det A \in \{-1, 1\}$.
-   3. On suppose que $a_1, a_2, b_1, b_2 \in \mathbb{Z}$ et que $\det A \in \{-1, 1\}$. (a) Montrer que $A$ est inversible et que les coefficients de $A^{-1}$ sont des entiers relatifs. (b) Montrer que $(e'_1, e'_2)$ est une $\mathbb{Z}$-base de $\mathcal{R}$.
-   4. Conclure.
+   - (2.1) Soit $X \in \mathbb{R}^2$ et $x, y \in \mathbb{R}$. Montrer que $X = xe'_1 + ye'_2$ si et seulement si $X = A\binom xy$.
+   - (2.2) On suppose que $(e'_1, e'_2)$ est une $\mathbb{Z}$-base de $\mathcal{R}$. (a) Montrer que $a_1, a_2, b_1, b_2 \in \mathbb{Z}$. (b) Montrer qu'il existe $(x_1, x_2, y_1, y_2) \in \mathbb{Z}^4$ tels que $x_1e'_1 + y_1e'_2 = e_1$ et $x_2e'_1 + y_2e'_2 = e_2$. (c) Soit $B = \begin{pmatrix} x_1 & x_2 \\ y_1 & y_2 \end{pmatrix}$ ; montrer que $AB = I_2$. (d) En déduire que $\det A \in \{-1, 1\}$.
+   - (2.3) On suppose que $a_1, a_2, b_1, b_2 \in \mathbb{Z}$ et que $\det A \in \{-1, 1\}$. (a) Montrer que $A$ est inversible et que les coefficients de $A^{-1}$ sont des entiers relatifs. (b) Montrer que $(e'_1, e'_2)$ est une $\mathbb{Z}$-base de $\mathcal{R}$.
+   - (2.4) Conclure.
 3. *(III)* Soit $e'_1 = \binom{a_1}{b_1}$ un vecteur de $\mathcal{R}$.
-   1. Montrer que si $e'_1$ est le premier vecteur d'une $\mathbb{Z}$-base de $\mathcal{R}$, alors $a_1$ et $b_1$ sont premiers entre eux.
-   2. Réciproquement, montrer que si $a_1$ et $b_1$ sont premiers entre eux, alors il existe un vecteur $e'_2$ de $\mathcal{R}$ tel que $(e'_1, e'_2)$ soit une $\mathbb{Z}$-base de $\mathcal{R}$.
-   3. Donner une $\mathbb{Z}$-base de $\mathcal{R}$ dont le premier vecteur est $\binom{7}{10}$.
+   - (3.1) Montrer que si $e'_1$ est le premier vecteur d'une $\mathbb{Z}$-base de $\mathcal{R}$, alors $a_1$ et $b_1$ sont premiers entre eux.
+   - (3.2) Réciproquement, montrer que si $a_1$ et $b_1$ sont premiers entre eux, alors il existe un vecteur $e'_2$ de $\mathcal{R}$ tel que $(e'_1, e'_2)$ soit une $\mathbb{Z}$-base de $\mathcal{R}$.
+   - (3.3) Donner une $\mathbb{Z}$-base de $\mathcal{R}$ dont le premier vecteur est $\binom{7}{10}$.
 
 > [!tip]- Indications
 > II.2.(d) $\det(AB) = \det A\det B$ (vérifié au chapitre 6 en taille 2), et un déterminant de matrice à coefficients entiers est entier. III.1 et III.2 : Bézout (TD 4), avec $\det A = a_1b_2 - a_2b_1$.
@@ -263,10 +263,10 @@ Le plan $\mathbb{R}^2$ est représenté par des vecteurs colonnes ; $e_1 = \bino
 Soit $f : \mathbb{R}^2 \to \mathbb{R}^2$ une application linéaire, de matrice $A$ dans la base canonique.
 1. *(I)* Montrer que $f(\mathcal{R}) \subset \mathcal{R}$ si et seulement si les coefficients de $A$ sont tous des entiers relatifs.
 2. *(II, adapté)* On suppose $f(\mathcal{R}) = \mathcal{R}$.
-   1. Montrer qu'il existe $X_1, X_2 \in \mathcal{R}$ tels que $f(X_1) = e_1$ et $f(X_2) = e_2$ ; en déduire que $A$ est inversible, donc que $f$ est bijective.
-   2. Montrer que $f^{-1}(\mathcal{R}) \subset \mathcal{R}$.
-   3. Justifier que les coefficients de $A^{-1}$ sont tous des entiers relatifs.
-   4. Montrer que $\det A \in \{-1, 1\}$.
+   - (2.1) Montrer qu'il existe $X_1, X_2 \in \mathcal{R}$ tels que $f(X_1) = e_1$ et $f(X_2) = e_2$ ; en déduire que $A$ est inversible, donc que $f$ est bijective.
+   - (2.2) Montrer que $f^{-1}(\mathcal{R}) \subset \mathcal{R}$.
+   - (2.3) Justifier que les coefficients de $A^{-1}$ sont tous des entiers relatifs.
+   - (2.4) Montrer que $\det A \in \{-1, 1\}$.
 3. *(III)* On suppose que les coefficients de $A$ sont des entiers relatifs et que $\det A \in \{-1, 1\}$. Montrer que $(f(e_1), f(e_2))$ est une $\mathbb{Z}$-base de $\mathcal{R}$, puis que $f(\mathcal{R}) = \mathcal{R}$.
 4. *(IV)* Conclure.
 

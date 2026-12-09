@@ -510,9 +510,9 @@ Soit $f : \mathbb{R} \to \mathbb{R}$ telle que $f(x + y) = f(x) + f(y)$ pour tou
 1. Démontrer que $\mathbb{Z} \subset \mathbb{D} \subset \mathbb{Q}$ et que ces inclusions sont strictes.
 2. Démontrer que l'ensemble $\mathbb{D}$ est stable pour l'addition et la multiplication.
 3. Soit $x$ un nombre rationnel positif. On pose $x = \frac{a}{b}$, avec $a$ et $b$ entiers naturels premiers entre eux et $b \neq 0$.
-   1. On suppose qu'il existe $(\alpha, \beta) \in \mathbb{N}^2$ tel que $b = 2^\alpha \times 5^\beta$. Démontrer que $x$ est décimal.
-   2. On suppose que $x$ est un décimal non entier. Démontrer que si $p$ est un diviseur premier de $b$, alors $p \in \{2, 5\}$.
-   3. Déduire des questions précédentes une condition nécessaire et suffisante sur $b$ pour que le rationnel $x$ soit un nombre décimal.
+   - (3.1) On suppose qu'il existe $(\alpha, \beta) \in \mathbb{N}^2$ tel que $b = 2^\alpha \times 5^\beta$. Démontrer que $x$ est décimal.
+   - (3.2) On suppose que $x$ est un décimal non entier. Démontrer que si $p$ est un diviseur premier de $b$, alors $p \in \{2, 5\}$.
+   - (3.3) Déduire des questions précédentes une condition nécessaire et suffisante sur $b$ pour que le rationnel $x$ soit un nombre décimal.
 
 > [!tip]- Indication
 > 3.1. Multiplie le numérateur et le dénominateur pour faire apparaître une puissance de $10$ au dénominateur. 3.2. Écris $10^nx = k \in \mathbb{Z}$, c'est-à-dire $10^na = kb$, et utilise le lemme de Gauss.
@@ -540,9 +540,9 @@ Soit $f : \mathbb{R} \to \mathbb{R}$ telle que $f(x + y) = f(x) + f(y)$ pour tou
 1. *(VII)* Montrer que $\mathbb{Z}$ est strictement inclus dans $D_2$ et que $D_2$ est strictement inclus dans $\mathbb{Q}$.
 2. *(VIII)* Soit $x \in D_2^+ \setminus \mathbb{N}$. On veut démontrer qu'il existe un unique entier $n \geqslant 1$ et une unique suite $(a_0, a_1, \ldots, a_n)$, avec $a_0 \in \mathbb{N}$ et $(a_1, \ldots, a_n) \in \{0, 1\}^n$, tels que
    $$x = \sum_{k=0}^{n} a_k2^{-k}, \quad \text{avec } a_n \neq 0.$$
-   1. On suppose qu'une telle suite existe. Montrer que $a_0 = E(x)$, puis que l'entier $n$ et les $a_k$ sont déterminés de manière unique.
-   2. Montrer l'existence d'un entier $a_0$, d'un entier $p \geqslant 1$ et d'entiers $d_0, \ldots, d_{p-1}$ égaux à $0$ ou $1$, non tous nuls, tels que $x = a_0 + \sum_{k=0}^{p-1} d_k2^{k-p}$.
-   3. Conclure.
+   - (2.1) On suppose qu'une telle suite existe. Montrer que $a_0 = E(x)$, puis que l'entier $n$ et les $a_k$ sont déterminés de manière unique.
+   - (2.2) Montrer l'existence d'un entier $a_0$, d'un entier $p \geqslant 1$ et d'entiers $d_0, \ldots, d_{p-1}$ égaux à $0$ ou $1$, non tous nuls, tels que $x = a_0 + \sum_{k=0}^{p-1} d_k2^{k-p}$.
+   - (2.3) Conclure.
 3. *(IX)* Donner le développement dyadique de $\frac{35}{4}$.
 4. *(XIII adaptée)* Pour $x \in \mathbb{R}$ et $n \in \mathbb{N}$, on pose $r_n = \frac{E(2^nx)}{2^n}$. Montrer que $r_n \in D_2$ et que $r_n \leqslant x < r_n + 2^{-n}$. En déduire que $D_2$ est dense dans $\mathbb{R}$.
 5. *(XIV)* Démontrer que $\mathbb{R} \setminus D_2$ est dense dans $\mathbb{R}$. *Indication du sujet* : on pourra utiliser la question VII.

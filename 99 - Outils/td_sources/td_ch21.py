@@ -14,7 +14,7 @@ chapitre: "Exo7 Analyse, chapitre 9"
 > - Lis toujours **À surveiller**.
 > - Difficulté : ★ application directe · ★★ demande une idée · ★★★ niveau concours.
 
-**Thème** : [[10 - Thèmes/12 - Calcul intégral et équations différentielles|Thème 12 — Calcul intégral et équations différentielles]] · même thème : TD 19.
+**Thème** : [[10 - Thèmes/12 - Calcul intégral et équations différentielles|Thème 12 — Calcul intégral et équations différentielles]] · même thème : TD 19, TD 24.
 
 **Cours** : [[15 - Notes de cours/12 - Calcul intégral et équations différentielles/05 - Équations différentielles linéaires|Équations différentielles linéaires]] · livre Exo7 Analyse, chapitre 9.
 

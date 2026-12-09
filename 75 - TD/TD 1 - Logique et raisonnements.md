@@ -850,9 +850,9 @@ $$\varphi(x + y) = \varphi(x) + \varphi(y), \qquad \varphi(xy) = \varphi(x)\varp
 4. Montrer que pour tout nombre rationnel $r$, $\varphi(r) = r$.
 5. Soient $a$ et $b$ deux nombres réels tels que $a \leqslant b$. Montrer que $\varphi(a) \leqslant \varphi(b)$. On pourra utiliser l'égalité $b - a = \left(\sqrt{b - a}\right)^2$.
 6. Soit $x$ un nombre réel et soit $\varepsilon$ un nombre réel strictement positif.
-   1. Montrer l'existence de deux nombres rationnels $x'$ et $x''$ tels que $x - \varepsilon \leqslant x' \leqslant x \leqslant x'' \leqslant x + \varepsilon$. ⚠️ *(densité de $\mathbb{Q}$ : thème 09, tu peux l'admettre)*
-   2. En déduire que $x - \varepsilon \leqslant \varphi(x) \leqslant x + \varepsilon$.
-   3. En déduire que $\varphi = \mathrm{Id}_{\mathbb{R}}$.
+   - (6.1) Montrer l'existence de deux nombres rationnels $x'$ et $x''$ tels que $x - \varepsilon \leqslant x' \leqslant x \leqslant x'' \leqslant x + \varepsilon$. ⚠️ *(densité de $\mathbb{Q}$ : thème 09, tu peux l'admettre)*
+   - (6.2) En déduire que $x - \varepsilon \leqslant \varphi(x) \leqslant x + \varepsilon$.
+   - (6.3) En déduire que $\varphi = \mathrm{Id}_{\mathbb{R}}$.
 
 > [!tip]- Indications
 > 1. Applique la première relation à $x = y = 0$, puis à $(x - y) + y$.

@@ -438,9 +438,9 @@ Montrer que l'équation $\operatorname{argsh} x + \operatorname{argch} x = 1$ ad
 1. (X) Montrer qu'il existe un unique logarithme $f_a$ tel que $f_a(10) = 1$. Ce logarithme est noté $\operatorname{Log}$ et appelé logarithme décimal.
 2. (XI) Soit $N$ un entier naturel dont l'écriture en base dix possède $n$ chiffres. Déterminer la partie entière de $\operatorname{Log}(N)$.
 3. (XII) Les exercices suivants sont proposés à une classe de terminale. Pour chacun, présenter une rédaction de la solution telle que vous l'exposeriez à la classe.
-   1. Combien le nombre $4^{2019}$ possède-t-il de chiffres ?
-   2. Le niveau sonore $L$ (en dB) s'exprime en fonction de l'intensité $I$ (en $\mathrm{W \cdot m^{-2}}$) par $L = 10\operatorname{Log}\big(\frac{I}{I_0}\big)$, où $I_0 = 10^{-12}\ \mathrm{W \cdot m^{-2}}$ est l'intensité minimale perçue par l'oreille à $1000$ Hz. Calculer le niveau sonore pour une intensité de $10^{-5}\ \mathrm{W \cdot m^{-2}}$. Quel est l'effet sur l'intensité d'une augmentation du niveau sonore de $10$ dB ?
-   3. Une balle lâchée d'une hauteur de $2$ m remonte après chaque rebond à $70\,\%$ de sa hauteur précédente, et cesse de rebondir quand sa hauteur n'excède pas $1$ mm. Au bout de combien de rebonds cela se produira-t-il ?
+   - (3.1) Combien le nombre $4^{2019}$ possède-t-il de chiffres ?
+   - (3.2) Le niveau sonore $L$ (en dB) s'exprime en fonction de l'intensité $I$ (en $\mathrm{W \cdot m^{-2}}$) par $L = 10\operatorname{Log}\big(\frac{I}{I_0}\big)$, où $I_0 = 10^{-12}\ \mathrm{W \cdot m^{-2}}$ est l'intensité minimale perçue par l'oreille à $1000$ Hz. Calculer le niveau sonore pour une intensité de $10^{-5}\ \mathrm{W \cdot m^{-2}}$. Quel est l'effet sur l'intensité d'une augmentation du niveau sonore de $10$ dB ?
+   - (3.3) Une balle lâchée d'une hauteur de $2$ m remonte après chaque rebond à $70\,\%$ de sa hauteur précédente, et cesse de rebondir quand sa hauteur n'excède pas $1$ mm. Au bout de combien de rebonds cela se produira-t-il ?
 
 > [!tip]- Indication
 > 2. Encadre $N$ entre deux puissances de $10$. 3.3. Après $n$ rebonds, la hauteur vaut $2 \times 0{,}7^n$ mètres ; attention au signe de $\ln 0{,}7$.
@@ -491,19 +491,19 @@ On suppose qu'il existe une fonction $f$ dérivable, solution de $(E)$ sur $\mat
 1. Justifier que les suites $(u_n(x))$ et $(v_n(x))$ sont bien définies pour $n > |x|$.
 2. Établir par récurrence l'**inégalité de Bernoulli** : pour tout $a \in \, ]-1, +\infty[$ et tout $n \in \mathbb{N}^*$, $(1 + a)^n \geqslant 1 + na$.
 3. Soit $n > |x|$.
-   1. Démontrer que $u_{n+1}(x) = u_n(x) \times \big(1 + \frac xn\big) \times \Big(\dfrac{1 + \frac{x}{n+1}}{1 + \frac xn}\Big)^{n+1}$.
-   2. En utilisant l'inégalité de Bernoulli, démontrer que $\Big(\dfrac{1 + \frac{x}{n+1}}{1 + \frac xn}\Big)^{n+1} \geqslant \dfrac{1}{1 + \frac xn}$.
-   3. En déduire que la suite $(u_n(x))_{n > |x|}$ est croissante.
+   - (3.1) Démontrer que $u_{n+1}(x) = u_n(x) \times \big(1 + \frac xn\big) \times \Big(\dfrac{1 + \frac{x}{n+1}}{1 + \frac xn}\Big)^{n+1}$.
+   - (3.2) En utilisant l'inégalité de Bernoulli, démontrer que $\Big(\dfrac{1 + \frac{x}{n+1}}{1 + \frac xn}\Big)^{n+1} \geqslant \dfrac{1}{1 + \frac xn}$.
+   - (3.3) En déduire que la suite $(u_n(x))_{n > |x|}$ est croissante.
 4. Démontrer que la suite $(v_n(x))_{n > |x|}$ est décroissante.
 5. Soit $n > |x|$.
-   1. Démontrer que $v_n(x) - u_n(x) = v_n(x)\Big(1 - \big(1 - \frac{x^2}{n^2}\big)^n\Big)$.
-   2. En déduire que $v_n(x) - u_n(x) \geqslant 0$.
-   3. En utilisant l'inégalité de Bernoulli, démontrer que $v_n(x) - u_n(x) \leqslant v_n(x) \times \frac{x^2}{n}$.
+   - (5.1) Démontrer que $v_n(x) - u_n(x) = v_n(x)\Big(1 - \big(1 - \frac{x^2}{n^2}\big)^n\Big)$.
+   - (5.2) En déduire que $v_n(x) - u_n(x) \geqslant 0$.
+   - (5.3) En utilisant l'inégalité de Bernoulli, démontrer que $v_n(x) - u_n(x) \leqslant v_n(x) \times \frac{x^2}{n}$.
 6. Déterminer la limite de $\big(v_n(x) - u_n(x)\big)$. Conclure.
 7. On note $f(x)$ la limite commune des suites $(u_n(x))$ et $(v_n(x))$. On va démontrer que $f$ est solution de $(E)$ et vérifie $f(0) = 1$.
-   1. Démontrer que $f(0) = 1$.
-   2. On admet que $f(a + k) - f(a) \geqslant kf(a)$ pour tous réels $a, k$. Soit $x_0 \in \mathbb{R}$. Établir que pour tout $h \in \, ]-1, 1[$ : $hf(x_0) \leqslant f(x_0 + h) - f(x_0) \leqslant \dfrac{h}{1 - h}f(x_0)$.
-   3. En déduire que $f$ est dérivable en $x_0$, de dérivée $f(x_0)$. Conclure.
+   - (7.1) Démontrer que $f(0) = 1$.
+   - (7.2) On admet que $f(a + k) - f(a) \geqslant kf(a)$ pour tous réels $a, k$. Soit $x_0 \in \mathbb{R}$. Établir que pour tout $h \in \, ]-1, 1[$ : $hf(x_0) \leqslant f(x_0 + h) - f(x_0) \leqslant \dfrac{h}{1 - h}f(x_0)$.
+   - (7.3) En déduire que $f$ est dérivable en $x_0$, de dérivée $f(x_0)$. Conclure.
 
 > [!tip]- Indication
 > 3.2. Le quotient vaut $1 - \frac{x}{(n + 1)(n + x)}$ : applique Bernoulli avec l'exposant $n + 1$. 7.2. Applique l'inégalité admise deux fois : avec $(a, k) = (x_0, h)$, puis avec $(a, k) = (x_0 + h, -h)$.

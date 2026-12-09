@@ -613,10 +613,10 @@ Résoudre l'équation $x^y = y^x$, où $x$ et $y$ sont des entiers strictement p
 ### Exercice 28 ★★ (annale 2011, questions I.3 et II.1)
 1. (I.3) Soit $X$ une partie non vide de $\mathbb{R}$, $(u_n)$ une suite d'éléments de $X$ qui converge vers $\ell \in X$, et $f$ définie sur $X$, continue en $\ell$. Montrer que $\big(f(u_n)\big)$ converge vers $f(\ell)$.
 2. (II.1) On veut démontrer que **si $f$ est continue sur $I$, elle possède la propriété $\mathcal{P}$**. Soient $a < b$ dans $I$. Le cas $f(a) = f(b)$ étant immédiat, on suppose (quitte à remplacer $f$ par $-f$) que $f(a) < f(b)$. Soit $\lambda \in [f(a), f(b)]$. On pose $a_0 = a$, $b_0 = b$ et, pour tout $n$ : si $f\big(\frac{a_n + b_n}{2}\big) < \lambda$, alors $a_{n+1} = \frac{a_n + b_n}{2}$ et $b_{n+1} = b_n$ ; sinon, $a_{n+1} = a_n$ et $b_{n+1} = \frac{a_n + b_n}{2}$.
-   1. Justifier que $a_n \in [a, b]$ et $b_n \in [a, b]$ pour tout $n$.
-   2. Montrer que $b_{n+1} - a_{n+1} = \frac{b_n - a_n}{2}$ pour tout $n$.
-   3. Montrer que les suites $(a_n)$ et $(b_n)$ sont adjacentes.
-   4. Conclure.
+   - (2.1) Justifier que $a_n \in [a, b]$ et $b_n \in [a, b]$ pour tout $n$.
+   - (2.2) Montrer que $b_{n+1} - a_{n+1} = \frac{b_n - a_n}{2}$ pour tout $n$.
+   - (2.3) Montrer que les suites $(a_n)$ et $(b_n)$ sont adjacentes.
+   - (2.4) Conclure.
 
 > [!tip]- Indication
 > 2.1. Montre par récurrence la propriété plus forte $a \leqslant a_n \leqslant b_n \leqslant b$. 2.4. Montre aussi par récurrence que $f(a_n) \leqslant \lambda \leqslant f(b_n)$, puis passe à la limite avec la question 1.
@@ -640,8 +640,8 @@ Résoudre l'équation $x^y = y^x$, où $x$ et $y$ sont des entiers strictement p
 ### Exercice 29 ★★★ (annale 2011, questions II.2 et II.4)
 1. (II.2, un théorème du point fixe) Soient $a < b$ et $f$ une fonction continue sur $[a, b]$ à valeurs dans $[a, b]$. Montrer qu'il existe $c \in [a, b]$ tel que $f(c) = c$.
 2. (II.4) Soit $f$ une fonction continue sur $[0, 1]$ telle que $f(0) = f(1)$.
-   1. Montrer que pour tout entier $n \geqslant 1$, il existe $c_n \in \big[0, 1 - \frac1n\big]$ tel que $f(c_n) = f\big(c_n + \frac1n\big)$. On pourra considérer $f_n(x) = f\big(x + \frac1n\big) - f(x)$ sur $\big[0, 1 - \frac1n\big]$ et écrire $f(1) - f(0)$ en fonction de $f_n$.
-   2. Montrer que si l'on remplace $\frac1n$ par un réel $\alpha \in \, ]0, 1[$ tel que $\frac1\alpha \notin \mathbb{N}$, le résultat n'est plus vrai. On pourra considérer la fonction définie sur $[0, 1]$ par
+   - (2.1) Montrer que pour tout entier $n \geqslant 1$, il existe $c_n \in \big[0, 1 - \frac1n\big]$ tel que $f(c_n) = f\big(c_n + \frac1n\big)$. On pourra considérer $f_n(x) = f\big(x + \frac1n\big) - f(x)$ sur $\big[0, 1 - \frac1n\big]$ et écrire $f(1) - f(0)$ en fonction de $f_n$.
+   - (2.2) Montrer que si l'on remplace $\frac1n$ par un réel $\alpha \in \, ]0, 1[$ tel que $\frac1\alpha \notin \mathbb{N}$, le résultat n'est plus vrai. On pourra considérer la fonction définie sur $[0, 1]$ par
    $$f(x) = \cos\Big(\frac{2\pi x}{\alpha}\Big) - x\Big[\cos\Big(\frac{2\pi}{\alpha}\Big) - 1\Big].$$
 
 > [!tip]- Indication
@@ -696,18 +696,18 @@ $f$ est **lipschitzienne de rapport $k > 0$** si $|f(x) - f(y)| \leqslant k|x - 
 1. Écrire avec des quantificateurs la proposition « $f$ n'est pas uniformément continue sur $I$ ».
 2. Montrer que toute fonction lipschitzienne sur $I$ est uniformément continue sur $I$.
 3. Questions sur $f(x) = \frac{1}{1 + |x|}$.
-   1. Montrer que pour tous réels $x$ et $y$, $\big||y| - |x|\big| \leqslant |y - x|$.
-   2. Montrer que la fonction $f$ définie sur $\mathbb{R}$ par $f(x) = \frac{1}{1 + |x|}$ est uniformément continue sur $\mathbb{R}$.
+   - (3.1) Montrer que pour tous réels $x$ et $y$, $\big||y| - |x|\big| \leqslant |y - x|$.
+   - (3.2) Montrer que la fonction $f$ définie sur $\mathbb{R}$ par $f(x) = \frac{1}{1 + |x|}$ est uniformément continue sur $\mathbb{R}$.
 4. Questions sur $g(x) = \sqrt x$.
-   1. Montrer que pour tous réels positifs $x$ et $y$, $\sqrt{x + y} \leqslant \sqrt x + \sqrt y$ et $\big|\sqrt x - \sqrt y\big| \leqslant \sqrt{|x - y|}$.
-   2. Montrer que $g : x \mapsto \sqrt x$ est uniformément continue sur $\mathbb{R}_+$.
-   3. Montrer que $g$ n'est pas lipschitzienne sur $\mathbb{R}_+$.
+   - (4.1) Montrer que pour tous réels positifs $x$ et $y$, $\sqrt{x + y} \leqslant \sqrt x + \sqrt y$ et $\big|\sqrt x - \sqrt y\big| \leqslant \sqrt{|x - y|}$.
+   - (4.2) Montrer que $g : x \mapsto \sqrt x$ est uniformément continue sur $\mathbb{R}_+$.
+   - (4.3) Montrer que $g$ n'est pas lipschitzienne sur $\mathbb{R}_+$.
 5. Questions sur $h(x) = x^2$.
-   1. En considérant les suites définies par $x_n = \sqrt{n + 1}$ et $y_n = \sqrt n$, montrer que $h : x \mapsto x^2$ n'est pas uniformément continue sur $\mathbb{R}$.
-   2. La fonction $h$ est-elle lipschitzienne sur $\mathbb{R}$ ?
+   - (5.1) En considérant les suites définies par $x_n = \sqrt{n + 1}$ et $y_n = \sqrt n$, montrer que $h : x \mapsto x^2$ n'est pas uniformément continue sur $\mathbb{R}$.
+   - (5.2) La fonction $h$ est-elle lipschitzienne sur $\mathbb{R}$ ?
 6. (Question 7 du sujet.) Deux exemples à trancher.
-   1. Les fonctions polynômes de degré supérieur ou égal à $2$ sont-elles uniformément continues sur $\mathbb{R}$ ?
-   2. La fonction exponentielle est-elle uniformément continue sur $\mathbb{R}$ ?
+   - (6.1) Les fonctions polynômes de degré supérieur ou égal à $2$ sont-elles uniformément continues sur $\mathbb{R}$ ?
+   - (6.2) La fonction exponentielle est-elle uniformément continue sur $\mathbb{R}$ ?
 
 > [!tip]- Indication
 > 4.1. Élève au carré pour la première ; pour la seconde, applique la première à $x - y$ et $y$ (si $x \geqslant y$). 6.1. Pour $\eta > 0$ fixé, $P(x + \eta) - P(x)$ est un polynôme en $x$ de degré $\geqslant 1$.
@@ -740,15 +740,15 @@ $f$ est **lipschitzienne de rapport $k > 0$** si $|f(x) - f(y)| \leqslant k|x - 
 
 ### Exercice 32 ★★★ (annale 2012, questions 6, 8 et 9)
 1. (Question 6) Soit $F$ une application uniformément continue de $\mathbb{R}_+$ dans $\mathbb{R}$. On veut montrer qu'il existe deux réels $a$ et $b$ tels que $F(x) \leqslant ax + b$ pour tout $x \in \mathbb{R}_+$.
-   1. Justifier l'existence d'un réel $\eta_1 > 0$ tel que pour tous $x, y \geqslant 0$, $|x - y| \leqslant \eta_1 \Rightarrow |F(x) - F(y)| \leqslant 1$.
-   2. Soit $x_0 \geqslant 0$, et $n_0$ le plus petit entier $n \geqslant 1$ tel que $\frac{x_0}{n} \leqslant \eta_1$. Justifier l'existence de $n_0$ et montrer que $n_0 \leqslant \frac{x_0}{\eta_1} + 1$.
-   3. Montrer que $|F(x_0) - F(0)| \leqslant \sum_{k=0}^{n_0 - 1} \Big|F\Big(\frac{(k + 1)x_0}{n_0}\Big) - F\Big(\frac{kx_0}{n_0}\Big)\Big|$.
-   4. Conclure.
+   - (1.1) Justifier l'existence d'un réel $\eta_1 > 0$ tel que pour tous $x, y \geqslant 0$, $|x - y| \leqslant \eta_1 \Rightarrow |F(x) - F(y)| \leqslant 1$.
+   - (1.2) Soit $x_0 \geqslant 0$, et $n_0$ le plus petit entier $n \geqslant 1$ tel que $\frac{x_0}{n} \leqslant \eta_1$. Justifier l'existence de $n_0$ et montrer que $n_0 \leqslant \frac{x_0}{\eta_1} + 1$.
+   - (1.3) Montrer que $|F(x_0) - F(0)| \leqslant \sum_{k=0}^{n_0 - 1} \Big|F\Big(\frac{(k + 1)x_0}{n_0}\Big) - F\Big(\frac{kx_0}{n_0}\Big)\Big|$.
+   - (1.4) Conclure.
 2. (Question 8, **théorème de Heine**) Soit $G$ continue sur un segment $I = [a, b]$ ($a < b$). On veut montrer que $G$ est uniformément continue sur $I$ ; on suppose par l'absurde que ce n'est pas le cas.
-   1. Justifier qu'il existe $\varepsilon > 0$ et deux suites $(x_n)_{n \geqslant 1}$ et $(y_n)_{n \geqslant 1}$ d'éléments de $I$ telles que pour tout $n \geqslant 1$ : $|x_n - y_n| \leqslant \frac1n$ et $|G(x_n) - G(y_n)| > \varepsilon$.
-   2. Justifier qu'il existe deux suites extraites $(x_{\sigma(n)})$ et $(y_{\sigma(n)})$ convergentes telles que pour tout $n \geqslant 1$ : $|x_{\sigma(n)} - y_{\sigma(n)}| \leqslant \frac1n$ et $|G(x_{\sigma(n)}) - G(y_{\sigma(n)})| > \varepsilon$.
-   3. Montrer que $\lim x_{\sigma(n)} = \lim y_{\sigma(n)}$.
-   4. Conclure.
+   - (2.1) Justifier qu'il existe $\varepsilon > 0$ et deux suites $(x_n)_{n \geqslant 1}$ et $(y_n)_{n \geqslant 1}$ d'éléments de $I$ telles que pour tout $n \geqslant 1$ : $|x_n - y_n| \leqslant \frac1n$ et $|G(x_n) - G(y_n)| > \varepsilon$.
+   - (2.2) Justifier qu'il existe deux suites extraites $(x_{\sigma(n)})$ et $(y_{\sigma(n)})$ convergentes telles que pour tout $n \geqslant 1$ : $|x_{\sigma(n)} - y_{\sigma(n)}| \leqslant \frac1n$ et $|G(x_{\sigma(n)}) - G(y_{\sigma(n)})| > \varepsilon$.
+   - (2.3) Montrer que $\lim x_{\sigma(n)} = \lim y_{\sigma(n)}$.
+   - (2.4) Conclure.
 3. (Question 9) Soit $J$ un intervalle d'intérieur non vide. Si $G$ est uniformément continue sur tout segment $[a, b]$ inclus dans $J$, est-elle nécessairement uniformément continue sur $J$ ?
 
 > [!tip]- Indication
@@ -778,13 +778,13 @@ $f$ est **lipschitzienne de rapport $k > 0$** si $|f(x) - f(y)| \leqslant k|x - 
 
 ### Exercice 33 ★★ (annale 2014, épreuve 2, questions A.1 à A.3)
 1. Soient $a < b$ et $f$ une fonction à valeurs réelles définie sur $[a, b]$.
-   1. La continuité de $f$ est-elle une condition nécessaire à l'existence d'un point fixe ?
-   2. La continuité de $f$ est-elle une condition suffisante à l'existence d'un point fixe ?
+   - (1.1) La continuité de $f$ est-elle une condition nécessaire à l'existence d'un point fixe ?
+   - (1.2) La continuité de $f$ est-elle une condition suffisante à l'existence d'un point fixe ?
 2. On considère la fonction $f$ définie sur $\mathbb{R}$ par $f(x) = e^{-x}$. Démontrer que $f$ admet un unique point fixe sur $[0, 1]$. On pourra étudier la fonction auxiliaire $g(x) = f(x) - x$.
 3. Soient $a < b$ et $f$ une fonction définie et continue sur $[a, b]$ telle que $f([a, b]) = [a, b]$.
-   1. Démontrer que $f$ possède un point fixe sur $[a, b]$.
-   2. On suppose de plus que $f$ est strictement décroissante sur $[a, b]$. Cette hypothèse supplémentaire est-elle suffisante pour assurer l'unicité du point fixe ?
-   3. On suppose maintenant que $f$ est strictement croissante sur $[a, b]$. Cette hypothèse supplémentaire est-elle suffisante pour assurer l'unicité du point fixe ?
+   - (3.1) Démontrer que $f$ possède un point fixe sur $[a, b]$.
+   - (3.2) On suppose de plus que $f$ est strictement décroissante sur $[a, b]$. Cette hypothèse supplémentaire est-elle suffisante pour assurer l'unicité du point fixe ?
+   - (3.3) On suppose maintenant que $f$ est strictement croissante sur $[a, b]$. Cette hypothèse supplémentaire est-elle suffisante pour assurer l'unicité du point fixe ?
 
 > [!success]- Corrigé
 > 1. On traite les deux sous-questions.

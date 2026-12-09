@@ -608,15 +608,15 @@ La **trace** d'une matrice carrée $A = (a_{ij})$ d'ordre $n$ est $\operatorname
 
 ### Exercice @N ★★ (annale 2016, questions A.II et D.II)
 1. *(A.II)* Les $a_k$ étant deux à deux distincts, on considère l'application $F$ de $\mathbb{R}_{n-1}[X]$ dans $\mathbb{R}^n$ définie par $F(P) = \big(P(a_1), \ldots, P(a_n)\big)$.
-   1. Montrer que $F$ est une application linéaire.
-   2. Soit $(e_1, \ldots, e_n)$ la base canonique de $\mathbb{R}^n$. Pour $k \in [\![1, n]\!]$, montrer qu'il existe $P \in \mathbb{R}_{n-1}[X]$ tel que $F(P) = e_k$.
-   3. Montrer que $F$ est surjective, puis justifier que $F$ est bijective.
+   - (1.1) Montrer que $F$ est une application linéaire.
+   - (1.2) Soit $(e_1, \ldots, e_n)$ la base canonique de $\mathbb{R}^n$. Pour $k \in [\![1, n]\!]$, montrer qu'il existe $P \in \mathbb{R}_{n-1}[X]$ tel que $F(P) = e_k$.
+   - (1.3) Montrer que $F$ est surjective, puis justifier que $F$ est bijective.
 2. *(D.II)* Soient maintenant $a_1, \ldots, a_n$ des réels quelconques (l'application $F$ est définie et linéaire de la même façon), et $A$ la matrice de Vandermonde de coefficients $a_{ij} = a_i^{\,j-1}$ :
    $$A = \begin{pmatrix} 1 & a_1 & a_1^2 & \cdots & a_1^{n-1} \\ 1 & a_2 & a_2^2 & \cdots & a_2^{n-1} \\ \vdots & \vdots & \vdots & & \vdots \\ 1 & a_n & a_n^2 & \cdots & a_n^{n-1} \end{pmatrix}.$$
-   1. Montrer que $A$ est la matrice de l'application linéaire $F$ dans des bases bien choisies.
-   2. En déduire que si les $a_k$ sont deux à deux distincts, $A$ est inversible.
-   3. Qu'en est-il si deux des $a_k$ sont égaux ?
-   4. Conclure.
+   - (2.1) Montrer que $A$ est la matrice de l'application linéaire $F$ dans des bases bien choisies.
+   - (2.2) En déduire que si les $a_k$ sont deux à deux distincts, $A$ est inversible.
+   - (2.3) Qu'en est-il si deux des $a_k$ sont égaux ?
+   - (2.4) Conclure.
 
 > [!tip]- Indication
 > 2.1. Calcule $F(X^{j-1})$ : c'est un vecteur de $\mathbb{R}^n$, à comparer avec la $j$-ième colonne de $A$.
@@ -670,17 +670,17 @@ La **trace** d'une matrice carrée $A = (a_{ij})$ d'ordre $n$ est $\operatorname
 ### Exercice @N ★★★ (annale 2014, questions B.2.2 à B.2.4 et B.4.2 à B.4.4)
 1. On admet qu'il existe $P \in \mathcal{M}_3(\mathbb{R})$ inversible et $a, b, c \in \mathbb{R}$ tels que
    $$P^{-1}AP = B = \begin{pmatrix} 1 & a & b \\ 0 & 1 & c \\ 0 & 0 & 1 \end{pmatrix}.$$
-   1. *(2.2)* Démontrer que $B$ est d'ordre fini.
-   2. *(2.3)* Démontrer par récurrence que, pour tout $k \in \mathbb{N}$,
+   - (1.1) *(2.2)* Démontrer que $B$ est d'ordre fini.
+   - (1.2) *(2.3)* Démontrer par récurrence que, pour tout $k \in \mathbb{N}$,
       $$B^k = \begin{pmatrix} 1 & ka & \frac{k(k-1)}{2}ac + kb \\ 0 & 1 & kc \\ 0 & 0 & 1 \end{pmatrix}.$$
-   3. *(2.4)* En déduire que $A = I_3$.
+   - (1.3) *(2.4)* En déduire que $A = I_3$.
 2. On admet maintenant qu'il existe $Q$ inversible et $a, b, c$ réels tels que
    $$Q^{-1}AQ = C = \begin{pmatrix} -1 & a & b \\ 0 & 1 & c \\ 0 & 0 & 1 \end{pmatrix}.$$
-   1. *(4.2)* Démontrer qu'il existe trois suites réelles $(\alpha_k)$, $(\beta_k)$, $(\gamma_k)$ telles que, pour tout $k \in \mathbb{N}$,
+   - (2.1) *(4.2)* Démontrer qu'il existe trois suites réelles $(\alpha_k)$, $(\beta_k)$, $(\gamma_k)$ telles que, pour tout $k \in \mathbb{N}$,
       $$C^k = \begin{pmatrix} (-1)^k & \alpha_k & \beta_k \\ 0 & 1 & \gamma_k \\ 0 & 0 & 1 \end{pmatrix}.$$
       On définira ces suites par des relations de récurrence.
-   2. *(4.3)* Donner une expression de $\gamma_k$ pour tout $k \geqslant 0$.
-   3. *(4.4)* En déduire que $c = 0$.
+   - (2.2) *(4.3)* Donner une expression de $\gamma_k$ pour tout $k \geqslant 0$.
+   - (2.3) *(4.4)* En déduire que $c = 0$.
 
 > [!tip]- Indication
 > Partout : des matrices semblables ont des puissances semblables, $B^k = P^{-1}A^kP$.

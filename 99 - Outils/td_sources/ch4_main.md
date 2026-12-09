@@ -543,12 +543,12 @@ Soit $X$ l'ensemble des nombres premiers de la forme $4k + 3$ avec $k \in \mathb
 1. *(A.1)* Montrer que pour tout entier $n \geqslant 1$ et tout entier $k \in ⟦1, n⟧$ : $k\binom nk = n\binom{n-1}{k-1}$.
 2. *(A.2)* Montrer que pour tout entier premier $p$ et tout entier $k \in ⟦1, p - 1⟧$, $p$ divise $\binom pk$.
 3. **Théorème de Wilson** (admis) : si $p$ est premier, alors $(p - 1)! \equiv -1 \pmod p$.
-   1. *(B.1)* Vérifier que la propriété est vraie pour $p = 2$.
-   2. *(B.3)* Montrer que la réciproque du théorème de Wilson est vraie.
+   - (3.1) *(B.1)* Vérifier que la propriété est vraie pour $p = 2$.
+   - (3.2) *(B.3)* Montrer que la réciproque du théorème de Wilson est vraie.
 4. *(B.4)* On étudie ce que devient le théorème de Wilson pour les entiers non premiers $n > 4$.
-   1. On suppose que $n > 4$ et que la décomposition de $n$ en facteurs premiers comprend au moins deux facteurs premiers distincts. Montrer que $(n - 1)! \equiv 0 \pmod n$.
-   2. On suppose que $n > 4$ et que $n = p^\alpha$, où $p$ est premier et $\alpha$ un entier strictement supérieur à $2$. Montrer que $(n - 1)! \equiv 0 \pmod n$.
-   3. On suppose que $n > 4$ et que $n = p^2$ où $p$ est premier. Montrer que $1 < 2p < n$ et en déduire que $(n - 1)! \equiv 0 \pmod n$.
+   - (4.1) On suppose que $n > 4$ et que la décomposition de $n$ en facteurs premiers comprend au moins deux facteurs premiers distincts. Montrer que $(n - 1)! \equiv 0 \pmod n$.
+   - (4.2) On suppose que $n > 4$ et que $n = p^\alpha$, où $p$ est premier et $\alpha$ un entier strictement supérieur à $2$. Montrer que $(n - 1)! \equiv 0 \pmod n$.
+   - (4.3) On suppose que $n > 4$ et que $n = p^2$ où $p$ est premier. Montrer que $1 < 2p < n$ et en déduire que $(n - 1)! \equiv 0 \pmod n$.
 
 > [!tip]- Indications
 > 2. Utilise la question 1 et le théorème de Gauss. 3.2. Énonce d'abord la réciproque, puis raisonne par l'absurde avec un diviseur $a$ de $n$, $1 < a < n$. 4. Trouve deux entiers **distincts** de $⟦1, n - 1⟧$ dont le produit est un multiple de $n$.
