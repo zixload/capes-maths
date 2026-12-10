@@ -49,6 +49,8 @@ tags: [capes]
 	3. Si $A = \operatorname{Mat}(f)$ et $B = \operatorname{Mat}(g)$, la matrice de $g \circ f$ est-elle $AB$ ou $BA$ ? Pourquoi ?
 - **Toujours en attente** : « la matrice diagonale (0, 2) est-elle nilpotente ? » ; annale 2013 épreuve 2 problème 1, reprendre à la question 1 de la partie A.
 - **Repères** : [[09 - Priorités des TD d'après les annales|Priorités des TD]] (algèbre linéaire = priorité 2, base de la réduction).
+- **Exercice colinéarité dans ℂ²** ($u = (1, i)$, $v = (i, -1)$, sur cahier) : Q1 et Q2 justes après correction ($u = -i\,v$ ; déterminant nul).
+- **À revoir** : la virgule d'un couple n'est pas un + (il avait écrit $(1, i) = 1 + i$) ; $-i \times i = -i^2 = 1$ mais $(-i)^2 = -1$ ; ne pas mettre ⟺ entre des nombres (chaîne de =) ; $i$ n'est pas une inconnue réelle mais le complexe fixé avec $i^2 = -1$ (Q3 trouvée ensuite : $u \notin \mathbb{R}^2$ car $i \notin \mathbb{R}$ ; dire « n'appartient pas à », pas « pas défini »).
 
 ### 04/12/2026 (à côté du programme)
 - **Cours exp/ln pour un ami** (niveau première, `Documents\cours-log-exp\cours-exp-ln.pdf`, 7 pages ; v1 de 16 pages gardée).
